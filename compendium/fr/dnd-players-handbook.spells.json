@@ -1,28 +1,5 @@
 {
   "label": "Sorts",
-  "mapping": {
-    "range": {
-      "path": "system.range",
-      "converter": "range"
-    },
-    "target": {
-      "path": "system.target",
-      "converter": "target"
-    },
-    "effects": {
-      "path": "effects",
-      "converter": "effects"
-    },
-    "rangeActivities": {
-      "path": "system.activities",
-      "converter": "rangeActivities"
-    },
-    "activities": {
-      "path": "system.activities",
-      "converter": "activities"
-    },
-    "materials": "system.materials.value"
-  },
   "folders": {
     "1st Level": "Niveau 1",
     "2nd Level": "Niveau 2",
@@ -158,6 +135,12 @@
       "activities": {
         "Cast": {
           "name": "Lancé"
+        },
+        "sFpkfZbsgXmgIQFL": {
+          "name": "Transformation initiale"
+        },
+        "jVBz7hcvy2hq3QQO": {
+          "name": "Transformations suivantes"
         }
       }
     },
@@ -210,7 +193,8 @@
         "Antilife Shell": {
           "name": "Coquille Antivie"
         }
-      }
+      },
+      "target": "les artificiels et les morts-vivants ne sont pas affectés"
     },
     "Antimagic Field": {
       "name": "Champ antimagie",
@@ -252,7 +236,8 @@
           "description": "<p>La créature a la condition &amp;Reference[Charmed apply=false]. La créature charmée doit utiliser son mouvement lors de ses tours pour se rapprocher le plus possible de la cible, en empruntant le chemin le plus sûr. Si la créature est à moins de 5 pieds de la cible, elle ne peut pas s'éloigner volontairement. Si la cible inflige des dégâts à la créature charmée, celle-ci peut effectuer un jet de sauvegarde de Sagesse pour mettre fin à l'effet, comme décrit ci-dessous.</p><p><strong>Fin de l'effet.</strong> Si la créature effrayée ou charmée termine son tour à plus de 120 pieds de la cible, elle effectue un jet de sauvegarde de Sagesse. Si l'attaque touche, la créature n'est plus affectée par la cible. Une créature qui réussit ce test devient immunisée contre cet effet pendant 1 minute, après quoi elle peut être affectée à nouveau.</p>"
         }
       },
-      "materials": "un mélange de vinaigre et de miel"
+      "materials": "un mélange de vinaigre et de miel",
+      "target": "de taille TG ou inférieure"
     },
     "Arcane Eye": {
       "name": "œil du mage",
@@ -265,8 +250,12 @@
       "activities": {
         "Cast": {
           "name": "Lancer"
+        },
+        "Bx8jrZfYP0b7kYXV": {
+          "target": "espaces inoccupés de taille G"
         }
-      }
+      },
+      "target": "espaces inoccupés de taille G"
     },
     "Arcane Lock": {
       "name": "Verrou magique",
@@ -341,7 +330,8 @@
           "description": "<p>Le corps de chaque cible est laissé dans un état d'animation suspendue ; elle possède la condition &amp;Reference[Inconsciente apply=false], n'a pas besoin de nourriture ni d'air, et ne vieillit pas.</p>"
         }
       },
-      "materials": "pour chaque cible affectée, une hyacinthe d'une valeur minimale de 1 000 po et un lingot d'argent ouvragé d'une valeur minimale de 100 po, composantes que le sort détruit"
+      "materials": "pour chaque cible affectée, une hyacinthe d'une valeur minimale de 1 000 po et un lingot d'argent ouvragé d'une valeur minimale de 100 po, composantes que le sort détruit",
+      "target": "vous et jusqu’à huit créatures consentantes"
     },
     "Augury": {
       "name": "Augure",
@@ -413,6 +403,12 @@
       "activities": {
         "Damage and Banish": {
           "name": "Dégâts et Bannissement"
+        },
+        "dnd5eactivity000": {
+          "name": "Sauvegarde contre le bannissement"
+        },
+        "CXmmXBTfen6D6LXY": {
+          "name": "Dégâts"
         }
       },
       "effects": {
@@ -420,7 +416,8 @@
           "name": "Banni",
           "description": "<p>La cible est transportée dans un demi-plan inoffensif pour la durée du sort. Pendant ce temps, la cible subit la condition &amp;Reference[Incapacitated apply=false]. Lorsque le sort prend fin, la cible réapparaît dans l'espace qu'elle occupait ou dans le plus proche espace inoccupé si celui-ci est occupé.</p>"
         }
-      }
+      },
+      "condition": "immédiatement après avoir touché une créature avec une arme de corps à corps ou une frappe à mains nues"
     },
     "Banishment": {
       "name": "Bannissement",
@@ -588,7 +585,8 @@
           "name": "Aveuglé",
           "description": "<p>La cible est affectée par la condition Aveuglé jusqu'à la fin du sort. À la fin de chacun de ses tours, la cible aveuglée effectue un jet de sauvegarde [[/save ability=con]]. Si l'attaque touche, le sort prend fin sur elle.</p>"
         }
-      }
+      },
+      "condition": "immédiatement après avoir touché une créature avec une arme de corps à corps ou une frappe à mains nues"
     },
     "Blindness/Deafness": {
       "name": "Cécité/Surdité",
@@ -629,7 +627,24 @@
     },
     "Call Lightning": {
       "name": "Appel de la Foudre",
-      "description": "<p>Un nuage orageux apparaît à un point visible dans la portée, au-dessus de vous, et prend la forme d’un Cylindre de 3 m de haut avec un rayon de 18 m.</p><p>Quand vous lancez le sort, choisissez un point sous le nuage. Un éclair jaillit du nuage vers ce point. Chaque créature dans un rayon de 1,5 mètre autour de ce point doit réussir un jet de sauvegarde de Dextérité, subissant 3d10 dégâts de Foudre en cas d’échec, ou la moitié en cas de réussite.</p><p>Tant que le sort dure, vous pouvez utiliser une action magique pour déclencher un nouvel éclair en ciblant le même point ou un autre.</p><p>Si vous êtes en extérieur dans une tempête lors de l’incantation, vous contrôlez cette tempête au lieu d’en créer une nouvelle. Dans ce cas, les dégâts du sort augmentent de 1d10.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du 3.</p>"
+      "description": "<p>Un nuage orageux apparaît à un point visible dans la portée, au-dessus de vous, et prend la forme d’un Cylindre de 3 m de haut avec un rayon de 18 m.</p><p>Quand vous lancez le sort, choisissez un point sous le nuage. Un éclair jaillit du nuage vers ce point. Chaque créature dans un rayon de 1,5 mètre autour de ce point doit réussir un jet de sauvegarde de Dextérité, subissant 3d10 dégâts de Foudre en cas d’échec, ou la moitié en cas de réussite.</p><p>Tant que le sort dure, vous pouvez utiliser une action magique pour déclencher un nouvel éclair en ciblant le même point ou un autre.</p><p>Si vous êtes en extérieur dans une tempête lors de l’incantation, vous contrôlez cette tempête au lieu d’en créer une nouvelle. Dans ce cas, les dégâts du sort augmentent de 1d10.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du 3.</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Frappe de foudre",
+          "chatFlavor": "L’éclair frappe un point sous le nuage dans un rayon de 1,50 m",
+          "range": "Sous le nuage d’orage",
+          "description": "<p>Faites tomber la foudre sur un point sous le nuage d’orage. Les créatures à 1,50 m ou moins de ce point effectuent le jet de sauvegarde de Dextérité du sort contre 3d10 dégâts de foudre.</p>"
+        },
+        "sPDfCSoPWxrz2niL": {
+          "name": "Lancer un sort",
+          "description": "<p>Invoquez un immense nuage d’orage au-dessus de vous et prenez le contrôle du tonnerre et des éclairs qui s’amoncellent sur le champ de bataille.</p>"
+        },
+        "8DvTC5lYcdKn1Q3r": {
+          "name": "Frappe de foudre (orage)",
+          "range": "Sous le nuage d’orage",
+          "description": "<p>Utilisez cette activité pour une frappe amplifiée par un orage. Les créatures à 1,50 m ou moins du point choisi effectuent le jet de sauvegarde de Dextérité du sort contre 4d10 dégâts de foudre.</p>"
+        }
+      }
     },
     "Calm Emotions": {
       "name": "Apaisement des émotions",
@@ -648,7 +663,8 @@
     "Chain Lightning": {
       "name": "Chaîne d'éclairs",
       "description": "<p>Vous projetez un éclair vers une cible visible dans la portée. Trois éclairs supplémentaires bondissent de cette cible vers trois autres cibles de votre choix, chacune devant être à 9 m ou moins de la première cible. Une cible peut être une créature ou un objet, mais ne peut être touchée que par un seul éclair.</p><p>Chaque cible doit réussir un jet de sauvegarde de Dextérité, subissant 10d8 dégâts de Foudre en cas d’échec, ou la moitié de ces dégâts en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Un éclair supplémentaire peut être dirigé depuis la première cible par niveau d'emplacement au-delà du 6.</p>",
-      "materials": "trois broches en argent"
+      "materials": "trois broches en argent",
+      "target": "les cibles secondaires doivent se trouver à 9 m ou moins de la cible initiale"
     },
     "Charm Monster": {
       "name": "Charme-monstre",
@@ -697,6 +713,11 @@
         "Circle's Power": {
           "name": "Cercle de Pouvoir"
         }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Créer un cercle"
+        }
       }
     },
     "Clairvoyance": {
@@ -721,7 +742,12 @@
     },
     "Cloudkill": {
       "name": "Brume mortelle",
-      "description": "<p>Vous créez une Sphère de brouillard vert-jaune de 6 m de rayon centrée sur un point dans la portée. Le brouillard dure pour toute la durée du sort ou jusqu’à ce qu'un vent puissant (tel que celui de <em>Rafale de Vent</em>) le disperse, mettant fin au sort. La zone du sort est fortement Obscurcie.</p><p>Chaque créature dans la Sphère doit réussir un jet de sauvegarde de Constitution, subissant 5d8 dégâts de Poison en cas d’échec, ou la moitié en cas de réussite. Une créature doit également effectuer ce jet si la Sphère entre dans son espace ou si elle y entre ou termine son tour. Une créature ne fait ce jet qu’une fois par tour.</p><p>La Sphère se déplace de 3 m loin de vous au début de chacun de vos tours.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d8 pour chaque niveau d’emplacement au-delà de 5.</p>"
+      "description": "<p>Vous créez une Sphère de brouillard vert-jaune de 6 m de rayon centrée sur un point dans la portée. Le brouillard dure pour toute la durée du sort ou jusqu’à ce qu'un vent puissant (tel que celui de <em>Rafale de Vent</em>) le disperse, mettant fin au sort. La zone du sort est fortement Obscurcie.</p><p>Chaque créature dans la Sphère doit réussir un jet de sauvegarde de Constitution, subissant 5d8 dégâts de Poison en cas d’échec, ou la moitié en cas de réussite. Une créature doit également effectuer ce jet si la Sphère entre dans son espace ou si elle y entre ou termine son tour. Une créature ne fait ce jet qu’une fois par tour.</p><p>La Sphère se déplace de 3 m loin de vous au début de chacun de vos tours.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d8 pour chaque niveau d’emplacement au-delà de 5.</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Incantation et sauvegarde"
+        }
+      }
     },
     "Color Spray": {
       "name": "Couleurs dansantes",
@@ -740,7 +766,8 @@
     "Commune": {
       "name": "Communion",
       "description": "<p>Vous contactez une divinité ou un intermédiaire divin et posez jusqu'à trois questions auxquelles on peut répondre par oui ou non. Vous devez poser vos questions avant la fin du sort. Vous recevez une réponse correcte pour chaque question.</p><p>Les entités divines ne sont pas forcément omniscientes, donc une réponse peut être « incertain » si la question porte sur des informations qui échappent aux connaissances de la divinité. Dans un cas où une réponse d'un mot pourrait être trompeuse ou contraire aux intérêts de la divinité, le MJ peut offrir une phrase courte en guise de réponse.</p><p>Si vous lancez le sort plus d'une fois avant de terminer un repos long, il y a 25 % de chance cumulée à chaque lancement après le premier de ne pas obtenir de réponse.</p>",
-      "materials": "encens"
+      "materials": "encens",
+      "target": "divinité ou intermédiaire divin"
     },
     "Commune with Nature": {
       "name": "Communion avec la Nature",
@@ -761,7 +788,7 @@
       "description": "<p>Pendant la durée, vous comprenez le sens littéral de toute langue que vous entendez ou voyez signée. Vous comprenez aussi toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont inscrits. Lire une page de texte prend environ une minute. Ce sort ne décode pas les symboles ou messages secrets.</p>",
       "effects": {
         "Comprehension": {
-          "name": "Comprehension"
+          "name": "Compréhension"
         }
       },
       "activities": {
@@ -803,7 +830,8 @@
     },
     "Conjure Barrage": {
       "name": "Hérissement de projectiles",
-      "description": "<p>Vous brandissez l'arme utilisée pour lancer le sort et invoquez des armes spectrales similaires (ou des munitions adaptées à l'arme) qui se lancent en avant et disparaissent ensuite. Chaque créature de votre choix que vous pouvez voir dans un Cône de 18 m fait un jet de sauvegarde de Dextérité, subissant 5d8 dégâts de Force en cas d'échec ou la moitié des dégâts en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d8 pour chaque niveau d’emplacement au-dessus de 3.</p>"
+      "description": "<p>Vous brandissez l'arme utilisée pour lancer le sort et invoquez des armes spectrales similaires (ou des munitions adaptées à l'arme) qui se lancent en avant et disparaissent ensuite. Chaque créature de votre choix que vous pouvez voir dans un Cône de 18 m fait un jet de sauvegarde de Dextérité, subissant 5d8 dégâts de Force en cas d'échec ou la moitié des dégâts en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d8 pour chaque niveau d’emplacement au-dessus de 3.</p>",
+      "materials": "une arme de corps à corps ou à distance d'une valeur minimale de 1 pc"
     },
     "Conjure Celestial": {
       "name": "Invocation de céleste",
@@ -834,7 +862,8 @@
       "description": "<p>Vous invoquez un esprit Moyen du Plan féérique dans un espace inoccupé dans la portée, sous une forme Fey de votre choix. À son apparition, vous pouvez faire une attaque de mêlée contre une créature dans un rayon de 1,5 mètre. En cas de succès, la cible subit des dégâts Psychiques équivalents à 3d12 plus votre modificateur de capacité, et devient &amp;Reference[Frightened] jusqu'au début de votre prochain tour, sous l’effet de vous et de l’esprit.</p><p>À votre tour, en tant qu'Action Bonus, vous pouvez téléporter l’esprit dans un espace inoccupé dans un rayon de 9 m.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 2d12 pour chaque niveau d’emplacement au-dessus de 6.</p>",
       "activities": {
         "Teleport and Attack": {
-          "name": "Téléportation et attaque"
+          "name": "Téléportation et attaque",
+          "target": "à portée de l’esprit"
         }
       }
     },
@@ -959,7 +988,8 @@
           "roll": "Délai de changement météo"
         }
       },
-      "materials": "de l'encens qui brûle"
+      "materials": "de l'encens qui brûle",
+      "target": "conditions météorologiques dans un rayon de 8 km"
     },
     "Cordon of Arrows": {
       "name": "Cordon de Flèches",
@@ -968,11 +998,13 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "materials": "une tresse ornementale"
     },
     "Counterspell": {
       "name": "Contresort",
-      "description": "<p>Vous tentez d'interrompre une créature en train de lancer un sort. La créature fait un jet de sauvegarde de Constitution. En cas d’échec, le sort se dissipe sans effet, et l'action, Action Bonus, ou Réaction utilisée est perdue. Si le sort utilise un emplacement de sort, l'emplacement n'est pas consommé.</p>"
+      "description": "<p>Vous tentez d'interrompre une créature en train de lancer un sort. La créature fait un jet de sauvegarde de Constitution. En cas d’échec, le sort se dissipe sans effet, et l'action, Action Bonus, ou Réaction utilisée est perdue. Si le sort utilise un emplacement de sort, l'emplacement n'est pas consommé.</p>",
+      "condition": "quand vous voyez une créature à portée lancer un sort à composante verbale, somatique ou matérielle"
     },
     "Create Food and Water": {
       "name": "Création de nourriture et d'eau",
@@ -992,7 +1024,9 @@
           "name": "Commander mentalement"
         }
       },
-      "materials": "un onyx noir d'une valeur minimale de 150 po pour chaque cadavre"
+      "materials": "un onyx noir d'une valeur minimale de 150 po pour chaque cadavre",
+      "condition": "uniquement la nuit",
+      "target": "cadavre d’un humanoïde de taille M ou P, ou mort-vivant déjà créé"
     },
     "Create or Destroy Water": {
       "name": "Création ou destruction d'eau",
@@ -1104,7 +1138,8 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "target": "surface plane"
     },
     "Destructive Wave": {
       "name": "Vague destructrice",
@@ -1192,23 +1227,30 @@
       "activities": {
         "Cast": {
           "name": "Lancer"
+        },
+        "k2GfiYk7bu9RAouZ": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
         }
       }
     },
     "Disintegrate": {
       "name": "Désintégration",
       "description": "<p>Vous lancez un rayon vert vers une cible visible à portée, qu’il s’agisse d’une créature, d’un objet non magique ou d’une création de force magique, comme un mur de force.</p><p>Une créature doit faire un jet de sauvegarde de Dextérité. En cas d’échec, elle subit 10d6 + 40 points de dégâts de Force. Si elle tombe à 0 points de vie, elle est désintégrée en poussière grise. Seule une <em>Résurrection Véritable</em> ou un <em>Souhait</em> peut la ramener à la vie.</p><p>Ce sort désintègre automatiquement tout objet non magique de taille Large ou plus petite, ou une création de force magique de taille similaire.</p><p><strong>Utilisation d’un Emplacement Supérieur.</strong> Les dégâts augmentent de 3d6 pour chaque niveau d’emplacement au-dessus du niveau 6.</p>",
-      "materials": "une magnétite et de la poussière"
+      "materials": "une magnétite et de la poussière",
+      "target": "une créature, un objet non magique ou une création de force magique"
     },
     "Dispel Evil and Good": {
       "name": "Dissipation du mal et du bien",
       "description": "<p>Pendant la durée du sort, les Célestes, Élémentaires, Feys, Fiélons et Morts-Vivants ont un désavantage aux jets d'attaque contre vous. Vous pouvez terminer le sort plus tôt en utilisant l'une des fonctions spéciales suivantes :</p><p><strong>Rompre l'Enchantement.</strong> En utilisant une action magique, touchez une créature possédée ou affectée par la condition &amp;Reference[Charmed] ou &amp;Reference[Frightened] provenant d'une ou plusieurs créatures des types mentionnés ci-dessus. La cible n'est plus possédée, Charmée ou Effrayée par ces créatures.</p><p><strong>Renvoi.</strong> En utilisant une action magique, ciblez une créature visible à 1,5 mètre de vous appartenant à l'un des types mentionnés ci-dessus. La cible doit réussir un jet de sauvegarde de Charisme ou être renvoyée dans son plan d'origine, si elle n'y est pas déjà. Si elle n'est pas sur son plan d'origine, les Morts-Vivants sont renvoyés au Shadowfell et les Feys au Plan féérique.</p>",
       "activities": {
         "Dismissal": {
-          "name": "Renvoyer"
+          "name": "Renvoyer",
+          "target": "céleste, élémentaire, fée, fiélon ou mort-vivant"
         },
         "Break Enchantment": {
-          "name": "Briser l'enchantement"
+          "name": "Briser l'enchantement",
+          "target": "céleste, élémentaire, fée, fiélon ou mort-vivant"
         },
         "Cast": {
           "name": "Lancer"
@@ -1220,7 +1262,8 @@
           "description": "<p>Pendant la durée du sort, les Célestes, Élémentaires, Feys, Fiélons et Morts-Vivants ont un désavantage aux jets d'attaque contre vous. Vous pouvez terminer le sort plus tôt en utilisant l'une des fonctions spéciales suivantes :<strong>Rompre l'Enchantement.</strong> or <strong>Rovoyer</strong>.</p>"
         }
       },
-      "materials": "poudre d'argent et de fer"
+      "materials": "poudre d'argent et de fer",
+      "target": "célestes, élémentaires, fées, fiélons et morts-vivants uniquement"
     },
     "Dispel Magic": {
       "name": "Dissipation de la magie",
@@ -1264,7 +1307,8 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "condition": "Immédiatement après avoir touché une cible avec une arme de corps à corps ou une frappe à mains nues"
     },
     "Divine Word": {
       "name": "Parole divine",
@@ -1282,7 +1326,8 @@
         "Deafened": {
           "name": "Assourdi"
         }
-      }
+      },
+      "target": "chaque créature de votre choix à portée"
     },
     "Dominate Beast": {
       "name": "Domination de Bête",
@@ -1337,7 +1382,8 @@
         "Recall Object": {
           "name": "Rappeler un Objet"
         }
-      }
+      },
+      "materials": "un saphir d’une valeur d’au moins 1 000 po"
     },
     "Dream": {
       "name": "Songe",
@@ -1373,7 +1419,8 @@
         },
         "Collapsing Structure Save": {
           "name": "Jet de Sauvegarde - Effondrement de Structure",
-          "condition": "quand une structure tombe à 0 Points de Vie"
+          "condition": "quand une structure tombe à 0 Points de Vie",
+          "range": "la moitié de la hauteur de la structure"
         }
       },
       "effects": {
@@ -1512,7 +1559,8 @@
           "name": "Entravé",
           "description": "<p>La cible a la condition &amp;Reference[restrained apply=false] jusqu'à la fin du sort.</p><p>Tant qu'elle est Entravée, la cible subit [[/damage 1d6 type=piercing]] (plus 1d6 par niveau d'emplacement de sort au-dessus du 1er) au début de chacun de ses tours. La cible ou une créature à sa portée peut utiliser une action pour effectuer un test de [[/check ability=str skill=ath]] contre le DD de sauvegarde de votre sort. En cas de succès, le sort prend fin.</p>"
         }
-      }
+      },
+      "condition": "immédiatement après avoir touché une créature avec une arme"
     },
     "Entangle": {
       "name": "Enchevêtrement",
@@ -1581,18 +1629,19 @@
       },
       "effects": {
         "Asleep": {
-          "name": "Asleep",
-          "description": "<p>The target has the &amp;Reference[Unconscious apply=false] condition. It wakes up if it takes any damage or if another creature takes an action to shake it awake.</p>"
+          "name": "Endormi",
+          "description": "<p>La cible est &amp;Reference[Unconscious apply=false]. Elle se réveille si elle subit des dégâts ou si une autre créature dépense une action pour la secouer.</p>"
         },
         "Panicked": {
-          "name": "Panicked",
-          "description": "<p>The target has the &amp;Reference[Frightened apply=false] condition. On each of its turns, the Frightened target must take the &amp;Reference[Dash] action and move away from you by the safest and shortest route available. If the target moves to a space at least 60 feet away from you where it can’t see you, this effect ends.</p>"
+          "name": "Paniqué",
+          "description": "<p>La cible est &amp;Reference[Frightened apply=false]. À chacun de ses tours, elle doit utiliser l’action &amp;Reference[Dash] et s’éloigner par le trajet le plus court et le plus sûr. L’effet cesse si elle atteint un espace à 18 m ou plus de vous d’où elle ne peut pas vous voir.</p>"
         },
         "Sickened": {
-          "name": "Sickened",
-          "description": "<p>The target has the &amp;Reference[Poisoned apply=false] condition.</p>"
+          "name": "Malade",
+          "description": "<p>La cible est &amp;Reference[Poisoned apply=false].</p>"
         }
-      }
+      },
+      "target": "ne peut pas cibler une créature qui a réussi sa sauvegarde contre cette incantation"
     },
     "Fabricate": {
       "name": "Fabrication",
@@ -1632,7 +1681,8 @@
     "Feather Fall": {
       "name": "Feuille morte",
       "description": "<p>Choisissez jusqu'à cinq créatures en train de tomber dans la portée du sort. La vitesse de descente de chaque créature est réduite à 18 m par round jusqu'à la fin du sort. Si une créature atterrit avant la fin du sort, elle ne subit aucun dégât de chute, et le sort prend fin pour elle.</p>",
-      "materials": "une petite plume ou un peu de duvet"
+      "materials": "une petite plume ou un peu de duvet",
+      "condition": "quand vous ou une créature que vous voyez à 18 m ou moins chutez"
     },
     "Feign Death": {
       "name": "État cadavérique",
@@ -1641,7 +1691,8 @@
         "Cataleptic": {
           "name": "Cataleptique"
         }
-      }
+      },
+      "materials": "une pincée de terre de cimetière"
     },
     "Find Familiar": {
       "name": "Appel de Familier",
@@ -1687,7 +1738,8 @@
           "name": "Lancer"
         }
       },
-      "materials": "des accessoires de divination, comme des cartes ou des runes, d'une valeur minimale de 100 po"
+      "materials": "des accessoires de divination, comme des cartes ou des runes, d'une valeur minimale de 100 po",
+      "target": "vous devez connaître le lieu"
     },
     "Finger of Death": {
       "name": "Doigt de Mort",
@@ -1718,7 +1770,17 @@
           "description": "<p>Lorsque qu'une créature située à 1,5 mètre (5 pieds) de vous vous touche avec une attaque au corps à corps, l'attaquant subit [[/damage 2d8 type=cold]] points de dégâts de froid.</p>"
         }
       },
-      "materials": "un peu de phosphore ou une luciole"
+      "materials": "un peu de phosphore ou une luciole",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Lancer un sort"
+        },
+        "ZNDW6cWg63TV9nKO": {
+          "name": "Éruption de flammes",
+          "condition": "une créature à 1,50 m ou moins vous touche avec une attaque de corps à corps",
+          "target": "créature attaquante"
+        }
+      }
     },
     "Fire Storm": {
       "name": "Tempête de Feu",
@@ -1792,10 +1854,12 @@
         },
         "Damage Forbidden Creature": {
           "name": "Dégât sur la Créature Interdite",
-          "condition": "une créature d'un type choisi entre dans la zone du sort pour la première fois durant un tour ou y termine son tour"
+          "condition": "une créature d'un type choisi entre dans la zone du sort pour la première fois durant un tour ou y termine son tour",
+          "range": "dans la zone du sort"
         }
       },
-      "materials": "poudre de rubis d'une valeur minimale de 1 000 po"
+      "materials": "poudre de rubis d'une valeur minimale de 1 000 po",
+      "target": "3 600 m² sur 9 m de haut"
     },
     "Forcecage": {
       "name": "Cage de Force",
@@ -1876,7 +1940,8 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "materials": "un peu de maquillage"
     },
     "Gaseous Form": {
       "name": "Forme Gazeuse",
@@ -2009,7 +2074,8 @@
           "name": "Lancer"
         }
       },
-      "materials": "sceptre en argent d'une valeur minimale de 10 po"
+      "materials": "sceptre en argent d'une valeur minimale de 10 po",
+      "target": "jusqu’à 225 m² de surface au sol"
     },
     "Guidance": {
       "name": "Assistance",
@@ -2093,7 +2159,8 @@
     },
     "Hail of Thorns": {
       "name": "Grêle d'Épines",
-      "description": "<p>Lorsque vous touchez la créature, ce sort crée une pluie d'épines qui jaillit de votre arme à distance ou de votre munition. La cible de l'attaque et chaque créature dans un rayon de 1,5 m autour d'elle doivent réussir un jet de sauvegarde de Dextérité, subissant 1d10 dégâts perforants en cas d'échec, ou la moitié en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d10 pour chaque niveau d'emplacement au-delà du 1e.</p>"
+      "description": "<p>Lorsque vous touchez la créature, ce sort crée une pluie d'épines qui jaillit de votre arme à distance ou de votre munition. La cible de l'attaque et chaque créature dans un rayon de 1,5 m autour d'elle doivent réussir un jet de sauvegarde de Dextérité, subissant 1d10 dégâts perforants en cas d'échec, ou la moitié en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d10 pour chaque niveau d'emplacement au-delà du 1e.</p>",
+      "condition": "immédiatement après avoir touché une créature avec une arme à distance"
     },
     "Hallow": {
       "name": "Sanctification",
@@ -2103,7 +2170,16 @@
     "Hallucinatory Terrain": {
       "name": "Terrain Hallucinatoire",
       "description": "<p>Vous transformez un terrain naturel dans un cube de 115 m en un autre type de terrain naturel. Ainsi, des champs ouverts ou une route peuvent devenir un marais, une colline, un gouffre ou tout autre terrain difficile ou infranchissable. Une mare peut paraître être une prairie verdoyante, un précipice peut sembler une pente douce, ou un ravin jonché de rochers peut sembler une route lisse et large. Les structures fabriquées, les équipements et les créatures dans la zone ne changent pas.</p><p>Les caractéristiques tactiles du terrain ne changent pas, de sorte que les créatures entrant dans la zone peuvent remarquer l'illusion. Si la différence n'est pas évidente au toucher, une créature qui examine l'illusion peut faire une action d'étude pour effectuer un [[/check ability=int skill=inv dc=@attributes.spelldc]] test contre votre DD de sauvegarde de sort pour discerner l'illusion. Si une créature perçoit l'illusion, elle voit une image vague superposée au terrain réel.</p>",
-      "materials": "un champignon"
+      "materials": "un champignon",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Lancer un sort"
+        },
+        "ml8aBOsMJ4wBPfMW": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
+        }
+      }
     },
     "Harm": {
       "name": "Contamination",
@@ -2164,7 +2240,8 @@
     },
     "Hellish Rebuke": {
       "name": "Représailles infernales",
-      "description": "<p>La créature qui vous a infligé des dégâts se retrouve un court instant cernée de flammes vertes. Elle effectue un jet de sauvegarde de Dextérité, et subit 2d10 dégâts de feu en cas d'échec, la moitié en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d10 pour chaque niveau d'emplacement au-delà du 1er.</p>"
+      "description": "<p>La créature qui vous a infligé des dégâts se retrouve un court instant cernée de flammes vertes. Elle effectue un jet de sauvegarde de Dextérité, et subit 2d10 dégâts de feu en cas d'échec, la moitié en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d10 pour chaque niveau d'emplacement au-delà du 1er.</p>",
+      "condition": "vous subissez des dégâts infligés par une créature à 18 m ou moins que vous voyez"
     },
     "Heroes' Feast": {
       "name": "Festin des Héros",
@@ -2184,7 +2261,8 @@
           "description": "<p>La créature bénéficie de la &amp;Reference[damageResistance]{Résistance} aux dégâts de Poison, et elle est Immunisée contre les conditions &amp;Reference[Frightened] et &amp;Reference[Poisoned]. Son maximum de points de vie augmente également de 2d10, et elle gagne le même nombre de points de vie.</p>"
         }
       },
-      "materials": "un vase incrusté de gemmes d'une valeur minimale de 1 000 po, que le sort détruit"
+      "materials": "un vase incrusté de gemmes d'une valeur minimale de 1 000 po, que le sort détruit",
+      "target": "inoccupé"
     },
     "Heroism": {
       "name": "Héroïsme",
@@ -2206,6 +2284,9 @@
         },
         "Place Curse": {
           "name": "Maudire"
+        },
+        "E3f3Y8ULb3t5mBQu": {
+          "name": "Maudire une autre créature"
         }
       },
       "effects": {
@@ -2305,6 +2386,16 @@
         },
         "Mark Creature": {
           "name": "Marquer la créature"
+        },
+        "NQtVK0T5uwfMPGQL": {
+          "name": "Déplacer la marque",
+          "condition": "quand la cible marquée tombe à 0 point de vie"
+        }
+      },
+      "effects": {
+        "vPkln6UeePHnbLr4": {
+          "name": "Marque du chasseur",
+          "description": "<p>Jusqu’à la fin du sort, le lanceur inflige à la cible [[/damage 1d6 force]] dégâts supplémentaires chaque fois qu’il la touche avec un jet d’attaque.</p>"
         }
       }
     },
@@ -2444,7 +2535,8 @@
         "Hide Chest": {
           "name": "Cacher le coffre"
         }
-      }
+      },
+      "materials": "un coffre de 90 × 60 × 60 cm, fait de matériaux rares d’une valeur d’au moins 5 000 po, et une réplique de taille TP faite des mêmes matériaux, d’une valeur d’au moins 50 po"
     },
     "Leomund's Tiny Hut": {
       "name": "Petite hutte de Léomund",
@@ -2478,7 +2570,8 @@
     },
     "Lightning Arrow": {
       "name": "Flèche de foudre",
-      "description": "<p>Lorsque votre attaque touche ou manque la cible, l'arme ou le projectile que vous utilisez se transforme en un éclair. Au lieu d'infliger des dégâts normaux, la cible subit 4d8 dégâts de foudre en cas de touche, ou la moitié en cas d'échec. Chaque créature à moins de 3 m de la cible effectue ensuite un jet de sauvegarde de Dextérité, subissant 2d8 dégâts de foudre en cas d'échec, ou la moitié en cas de réussite.</p><p>L'arme ou le projectile reprend alors sa forme normale.</p><p><strong>Avec un emplacement de sort de niveau supérieur.</strong> Les dégâts des deux effets du sort augmentent de 1d8 par niveau d'emplacement au delà du 3.</p>"
+      "description": "<p>Lorsque votre attaque touche ou manque la cible, l'arme ou le projectile que vous utilisez se transforme en un éclair. Au lieu d'infliger des dégâts normaux, la cible subit 4d8 dégâts de foudre en cas de touche, ou la moitié en cas d'échec. Chaque créature à moins de 3 m de la cible effectue ensuite un jet de sauvegarde de Dextérité, subissant 2d8 dégâts de foudre en cas d'échec, ou la moitié en cas de réussite.</p><p>L'arme ou le projectile reprend alors sa forme normale.</p><p><strong>Avec un emplacement de sort de niveau supérieur.</strong> Les dégâts des deux effets du sort augmentent de 1d8 par niveau d'emplacement au delà du 3.</p>",
+      "condition": "immédiatement après avoir touché ou manqué une cible avec une attaque d’arme à distance"
     },
     "Lightning Bolt": {
       "name": "Éclair",
@@ -2522,12 +2615,12 @@
       "materials": "une pincée de terre"
     },
     "Mage Armor": {
-      "name": "Armure de mage",
+      "name": "Armure du mage",
       "description": "<p>Vous touchez une créature consentante qui ne porte pas d’armure. Tant que le sort dure, la CA de base de la cible devient 13 plus son modificateur de Dextérité. Le sort prend fin prématurément si la cible enfile une armure.</p>",
       "effects": {
         "Mage Armor": {
-          "name": "Armure de mage",
-          "description": "<p>The target's base AC becomes 13 + its Dexterity modifier.</p>"
+          "name": "Armure du mage",
+          "description": "<p>La CA de base de la cible devient 13 + son modificateur de Dextérité.</p>"
         }
       },
       "activities": {
@@ -2555,10 +2648,14 @@
         },
         "Possess Humanoid": {
           "name": "Posséder un humanoïde",
-          "condition": "votre âme habite le conteneur"
+          "condition": "votre âme habite le conteneur",
+          "target": "la cible est un humanoïde"
         },
         "Return from Host": {
           "name": "Retourner du corps hôte"
+        },
+        "rWrSlmlxvdtAcieq": {
+          "name": "Lancer et transférer l’âme"
         }
       },
       "effects": {
@@ -2571,7 +2668,8 @@
           "description": "<p>l'âme de la créature possédée peut percevoir l'environnement depuis le conteneur en utilisant ses propres sens, mais elle ne peut pas se déplacer et elle est &amp;Reference[Incapacitated apply=false] (Incapacitée).</p>"
         }
       },
-      "materials": "une gemme, un cristal ou un reliquaire d'une valeur minimale de 500 po"
+      "materials": "une gemme, un cristal ou un reliquaire d'une valeur minimale de 500 po",
+      "target": "et le récipient servant de composante matérielle"
     },
     "Magic Missile": {
       "name": "Projectiles magiques",
@@ -2593,21 +2691,21 @@
       "effects": {
         "Magic Weapon +1": {
           "name": "Arme magique +1",
-          "description": "<p>Until the spell ends, that weapon becomes a magic weapon with a +1 bonus to attack rolls and damage rolls.</p>",
+          "description": "<p>Jusqu’à la fin du sort, cette arme devient magique et confère un bonus de +1 aux jets d’attaque et de dégâts.</p>",
           "changes": {
             "name": "Magic {} +1"
           }
         },
         "Magic Weapon +2": {
-          "name": "Magic Weapon +2",
-          "description": "<p>Until the spell ends, that weapon becomes a magic weapon with a +2 bonus to attack rolls and damage rolls.</p>",
+          "name": "Arme magique +2",
+          "description": "<p>Jusqu’à la fin du sort, cette arme devient magique et confère un bonus de +2 aux jets d’attaque et de dégâts.</p>",
           "changes": {
             "name": "Magic {} +2"
           }
         },
         "Magic Weapon +3": {
-          "name": "Magic Weapon +3",
-          "description": "<p>Until the spell ends, that weapon becomes a magic weapon with a +3 bonus to attack rolls and damage rolls.</p>",
+          "name": "Arme magique +3",
+          "description": "<p>Jusqu’à la fin du sort, cette arme devient magique et confère un bonus de +3 aux jets d’attaque et de dégâts.</p>",
           "changes": {
             "name": "Magic {} +3"
           }
@@ -2621,7 +2719,16 @@
     "Major Image": {
       "name": "Image majeure",
       "description": "<p>Vous créez l'image d'un objet, d'une créature ou de tout autre phénomène visible qui ne dépasse pas un cube de 6 m de côté. L’image apparaît en un point que vous pouvez voir à portée et dure pour la durée du sort. Elle semble réelle, avec des sons, des odeurs et une température appropriés à ce qu’elle représente, mais elle ne peut ni infliger de dégâts ni causer d’états.</p><p>Si vous êtes à portée de l'illusion, vous pouvez utiliser une action magique pour déplacer l'image vers un autre point à portée. Pendant que l’image change de place, vous pouvez en modifier l’apparence pour rendre ses déplacements naturels. Par exemple, si vous créez l'image d'une créature et que vous la déplacez, vous pouvez l’altérer pour qu’elle semble marcher. De même, vous pouvez faire émettre des sons différents à l’illusion à différents moments, voire la faire dialoguer, par exemple.</p><p>Une interaction physique avec l'image révèle qu’il s’agit d'une illusion, car les choses peuvent la traverser. Une créature qui effectue une action d’étude peut déterminer qu’il s’agit d'une illusion avec un test réussi de [[/check ability=int skill=inv dc=@attributes.spelldc]] contre votre DC de sauvegarde du sort. Si une créature discerne l’illusion pour ce qu’elle est, elle peut voir à travers l'image et ses autres qualités sensorielles deviennent faibles pour cette créature.</p><p><strong>Avec un emplacement de sort supérieur.</strong> Le sort dure jusqu'à dissipation, sans nécessiter de concentration, s'il est lancé avec un emplacement de niveau 4 ou plus.</p>",
-      "materials": "un peu de laine brute"
+      "materials": "un peu de laine brute",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Créer une illusion"
+        },
+        "mluATqJvrruAiiir": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
+        }
+      }
     },
     "Mass Cure Wounds": {
       "name": "Soins de groupe",
@@ -2681,7 +2788,8 @@
           "name": "Acide persistant",
           "description": "<p>En cas de succès, la cible subit 4d4 dégâts d'Acide et [[/damage 2d4 type=acid]] (plus 1d4 par niveau d'emplacement de sort au-dessus du niveau 2) dégâts d'Acide à la fin de son prochain tour.</p>"
         }
-      }
+      },
+      "materials": "de la feuille de rhubarbe en poudre"
     },
     "Mending": {
       "name": "Réparation",
@@ -2755,6 +2863,10 @@
               "name": "Son"
             }
           }
+        },
+        "FTWjXbzpiLNqiIMp": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
         }
       },
       "materials": "un peu de laine brute"
@@ -2764,9 +2876,11 @@
       "description": "<p>Vous transformez le terrain dans une zone de 1,5 kilomètre carré pour qu’il semble, sonne, sente et même semble tactilement différent. Un champ ouvert ou une route pourraient être transformés en marais, colline, crevasse ou autre terrain accidenté. Un étang peut sembler un pré d’herbe, un précipice une pente douce, ou un ravin rempli de rochers une route lisse.</p><p>Vous pouvez de même modifier l'apparence de structures ou en ajouter là où il n’y en avait pas. Ce sort ne dissimule, ne cache ni n’ajoute de créatures.</p><p>L'illusion inclut des éléments auditifs, visuels, tactiles et olfactifs, elle peut donc transformer un terrain dégagé en terrain difficile (ou vice versa) ou entraver le déplacement à travers la zone. Tout élément de terrain illusoire (tel qu’un rocher ou bâton) retiré de la zone du sort disparaît immédiatement.</p><p>Les créatures avec la &amp;Reference[truesight] voient à travers l’illusion pour voir la forme véritable du terrain ; cependant, tous les autres éléments de l’illusion demeurent, si bien que même si la créature est consciente de la présence de l’illusion, elle peut tout de même interagir physiquement avec elle.</p>",
       "activities": {
         "Alter Terrain": {
-          "name": "Alter Terrain"
+          "name": "Modifier le terrain"
         }
-      }
+      },
+      "target": "jusqu’à 2,6 km²",
+      "range": "à portée de vue"
     },
     "Mirror Image": {
       "name": "Image miroir",
@@ -2790,6 +2904,11 @@
         "Invisible": {
           "name": "Invisible",
           "description": "<p>L'effet &amp;Reference[invisible apply=false] prend fin immédiatement après que vous ayez effectué un jet d'attaque, infligé des dégâts ou lancé un sort.</p>"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Créer un double illusoire"
         }
       }
     },
@@ -2819,7 +2938,8 @@
         "Move Hound": {
           "name": "Déplacer le chien"
         }
-      }
+      },
+      "materials": "un sifflet en argent"
     },
     "Mordenkainen's Magnificent Mansion": {
       "name": "Manoir somptueux de Mordenkainen",
@@ -2848,7 +2968,8 @@
         "Create Spectral Sword": {
           "name": "Créez une épée spectrale"
         }
-      }
+      },
+      "materials": "une épée miniature d’une valeur d’au moins 250 po"
     },
     "Move Earth": {
       "name": "Glissement de terrain",
@@ -2868,7 +2989,7 @@
       "description": "<p>Pendant toute la durée du sort, vous dissimulez une cible que vous touchez aux sorts de Divination. La cible peut être une créature consentante, un lieu ou un objet dont aucune dimension n'excède 3 m. La cible ne peut être la cible d’aucun sort de Divination ni être perçue via des capteurs magiques de scrutation.</p>",
       "effects": {
         "Hidden from Divination": {
-          "name": "Hidden from Divination"
+          "name": "Caché aux divinations"
         }
       },
       "materials": "une pincée de poudre de diamant d'une valeur minimale de 25 po, que le sort détruit"
@@ -2878,10 +2999,11 @@
       "description": "<p>En touchant une créature consentante ou un objet qui n’est pas porté ni manipulé, vous placez une illusion sur elle. Une créature reçoit l'effet Masque, et un objet reçoit l'effet Fausse Aura, tous deux décrits ci-dessous. L'effet dure pendant toute la durée du sort. Si vous lancez le sort sur la même cible chaque jour pendant 30 jours, l’illusion dure jusqu'à être dissipée.</p><p><strong>Masque (Créature).</strong> Choisissez un type de créature autre que celui de la cible. Les sorts et autres effets magiques traitent la cible comme si elle était une créature de ce type.</p><p><strong>Fausse Aura (Objet).</strong> Vous modifiez l’apparence de la cible pour les sorts et effets magiques qui détectent les auras magiques, comme <em>Détection de la Magie</em>. Vous pouvez faire apparaître un objet non magique comme magique, faire apparaître un objet magique comme non magique, ou changer l’aura de l’objet pour qu’elle semble appartenir à une école de magie de votre choix.</p>",
       "effects": {
         "Masked": {
-          "name": "Masked",
-          "description": "<p>Choose a creature type other than the target’s actual type. Spells and other magical effects treat the target as if it were a creature of the chosen type.</p>"
+          "name": "Masqué",
+          "description": "<p>Choisissez un type de créature différent du type réel de la cible. Les sorts et autres effets magiques traitent la cible comme une créature du type choisi.</p>"
         }
-      }
+      },
+      "materials": "un petit carré de soie"
     },
     "Otiluke's Freezing Sphere": {
       "name": "Sphère glacée d'Otiluke",
@@ -2892,13 +3014,15 @@
         },
         "Freeze Water": {
           "name": "Geler l'eau",
-          "condition": "si le globe frappe une étendue d'eau"
+          "condition": "si le globe frappe une étendue d'eau",
+          "target": "créatures nageant en surface"
         },
         "Cast and Hold": {
           "name": "Lancer et tenir"
         },
         "Throw Held Globe": {
-          "name": "Lancer le globe tenu"
+          "name": "Lancer le globe tenu",
+          "range": "si lancé à la fronde, utilisez la portée normale de la fronde"
         }
       },
       "effects": {
@@ -2923,19 +3047,20 @@
           "name": "Lancer"
         }
       },
-      "materials": "une sphère de verre"
+      "materials": "une sphère de verre",
+      "target": "de taille G ou inférieure"
     },
     "Otto's Irresistible Dance": {
       "name": "Danse Irrésistible d’Otto",
       "description": "<p>Une créature que vous voyez à portée du sort doit réussir un jet de sauvegarde de Sagesse. Si l'attaque touche, la cible danse de manière comique jusqu’à la fin de son prochain tour, pendant lequel elle doit utiliser tout son mouvement pour danser sur place.</p><p>En cas d’échec, la cible subit la condition <em>Charmée</em> pendant toute la durée. Tant qu'elle est charmée, elle danse de manière comique, doit utiliser tout son mouvement pour danser sur place, et a un désavantage aux jets de sauvegarde de Dextérité et aux jets d'attaque, tandis que les autres créatures ont l'avantage sur les jets d'attaque contre elle. À chacun de ses tours, la cible peut utiliser une action pour tenter de se ressaisir et refaire le jet de sauvegarde, mettant fin au sort sur elle en cas de succès.</p>",
       "effects": {
         "Irresistible Dance": {
-          "name": "Irresistible Dance",
-          "description": "<p>While &amp;Reference[Charmed apply=false], the target dances comically, must use all its movement to dance in place, and has Disadvantage on Dexterity saving throws and attack rolls, and other creatures have Advantage on attack rolls against it. On each of its turns, the target can take an action to collect itself and repeat the [[/save ability=wis]] save, ending the spell on itself on a success.</p>"
+          "name": "Danse irrésistible",
+          "description": "<p>Tant qu’elle est &amp;Reference[Charmed apply=false], la cible danse de façon comique et dépense tout son déplacement à danser sur place. Elle subit un désavantage aux jets de sauvegarde de Dextérité et d’attaque, et les autres créatures ont l’avantage aux jets d’attaque contre elle. À chacun de ses tours, elle peut utiliser une action pour se ressaisir et répéter le jet [[/save ability=wis]], ce qui met fin au sort sur elle en cas de réussite.</p>"
         },
         "Short Dance": {
-          "name": "Short Dance",
-          "description": "<p>The target dances comically until the end of its next turn, during which it must spend all its movement to dance in place.</p>"
+          "name": "Danse brève",
+          "description": "<p>La cible danse de façon comique jusqu’à la fin de son prochain tour, pendant lequel elle doit dépenser tout son déplacement à danser sur place.</p>"
         }
       }
     },
@@ -2969,12 +3094,16 @@
         },
         "Phantasm Damage": {
           "name": "Dégâts fantasmagoriques"
+        },
+        "ffUmsOEgNdJuBbkv": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
         }
       },
       "effects": {
         "Seeing Illusions": {
-          "name": "Seeing Illusions",
-          "description": "<p>The target can take a &amp;Reference[Study]{Study} action to examine the phantasm with an [[/check ability=int skill=inv]] check against your spell save DC. If the check succeeds, the target realizes that the phantasm is an illusion, and the spell ends.</p>"
+          "name": "Perception des illusions",
+          "description": "<p>La cible peut utiliser l’action &amp;Reference[Study]{Étudier} pour examiner le fantasme avec un test [[/check ability=int skill=inv]] contre le DD de sauvegarde de votre sort. En cas de réussite, elle reconnaît l’illusion et le sort prend fin.</p>"
         }
       },
       "materials": "un peu de laine brute"
@@ -2984,8 +3113,8 @@
       "description": "<p>Vous puisez dans les cauchemars d’une créature que vous pouvez voir à portée et créez une illusion de ses peurs les plus profondes, visible uniquement par cette créature. La cible doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, la cible subit 4d10 dégâts psychiques et a un désavantage aux tests de caractéristiques et aux jets d’attaque pour la durée. Si l'attaque touche, la cible subit la moitié des dégâts, et le sort prend fin.</p><p>Pour la durée, la cible doit effectuer un [[/save ability=wis dc=@attributes.spelldc]] jet de sauvegarde de Sagesse à la fin de chacun de ses tours. En cas d'échec, elle subit à nouveau les dégâts psychiques. Si l'attaque touche, le sort prend fin.</p><p><strong>Utiliser un emplacement de sort supérieur.</strong> Les dégâts augmentent de 1d10 pour chaque niveau d'emplacement de sort au-delà du niveau 4.</p>",
       "effects": {
         "Fears Manifested": {
-          "name": "Fears Manifested",
-          "description": "<p>The target has Disadvantage on ability checks and attack rolls for the duration.</p><p>For the duration, the target makes a [[/save ability=wis]] saving throw at the end of each of its turns. On a failed save, it takes the Psychic damage again. On a successful save, the spell ends.</p>"
+          "name": "Peurs manifestées",
+          "description": "<p>La cible subit un désavantage aux tests de caractéristique et aux jets d’attaque pendant la durée.</p><p>À la fin de chacun de ses tours, la cible effectue un jet de sauvegarde [[/save ability=wis]]. En cas d’échec, elle subit à nouveau les dégâts psychiques. En cas de réussite, le sort prend fin.</p>"
         }
       }
     },
@@ -2998,7 +3127,7 @@
       "description": "<p>Vous implorez l’aide d’une entité d’un autre plan. Cette entité doit vous être connue : un dieu, un prince démon, ou toute autre entité de pouvoir cosmique. L'entité envoie un Céleste, un Élémentaire ou un Fiélon loyal à son service pour vous venir en aide, apparaissant dans un espace inoccupé à portée. Si vous connaissez le nom précis d'une créature spécifique, vous pouvez le prononcer lors du lancement du sort pour demander cette créature, bien qu'une autre créature puisse être envoyée à la discrétion du MJ.</p><p>Lorsque la créature apparaît, elle n'est sous aucune obligation particulière de se comporter d'une certaine manière. Vous pouvez lui demander un service en échange d'un paiement, mais elle n'est pas obligée de l'accepter. La tâche demandée peut être simple (nous faire traverser le gouffre, ou nous aider dans une bataille) ou complexe (espionner nos ennemis, ou nous protéger dans le donjon). Vous devez être capable de communiquer avec la créature pour négocier ses services.</p><p>Le paiement peut prendre différentes formes. Un Céleste pourrait exiger un don important en or ou en objets magiques pour un temple allié, tandis qu'un Fiélon pourrait demander un sacrifice vivant ou un trésor. Certaines créatures pourraient échanger leurs services contre une quête que vous entreprendrez pour elles.</p><p>Une tâche mesurée en minutes nécessite un paiement de 100 pièces d'or par minute. Une tâche mesurée en heures coûte 1 000 pièces d'or par heure. Une tâche mesurée en jours (jusqu'à 10 jours) coûte 10 000 pièces d'or par jour. Le MJ peut ajuster ces paiements selon les circonstances dans lesquelles vous lancez le sort. Si la tâche est alignée avec l’éthique de la créature, le paiement pourrait être réduit de moitié, voire être annulé. Les tâches non dangereuses nécessitent généralement seulement la moitié du paiement suggéré, tandis que les tâches particulièrement dangereuses peuvent nécessiter un paiement plus élevé. Les créatures acceptent rarement des tâches suicidaires.</p><p>Après avoir complété la tâche ou lorsque la durée de service convenue expire, la créature retourne sur son plan d'origine après vous avoir fait un rapport, si possible. Si vous ne parvenez pas à vous entendre sur le prix pour les services de la créature, celle-ci retourne immédiatement sur son plan d’origine.</p>",
       "activities": {
         "Beseech Entity": {
-          "name": "Beseech Entity"
+          "name": "Implorer l'entité"
         }
       }
     },
@@ -3021,17 +3150,18 @@
           "name": "Transport"
         }
       },
-      "materials": "une badine métallique fourchue d'une valeur minimale de 250 po, accordée avec un plan d'existence"
+      "materials": "une badine métallique fourchue d'une valeur minimale de 250 po, accordée avec un plan d'existence",
+      "target": "vous et jusqu’à huit créatures consentantes"
     },
     "Plant Growth": {
       "name": "Croissance végétale",
       "description": "<p><strong>Temps d’incantation :</strong> Action (Surcroissance) ou 8 heures (Enrichissement)</p><p>Ce sort canalise de la vitalité dans les plantes. Le temps d’incantation choisi détermine si le sort produit l'effet de Surcroissance ou d'Enrichissement ci-dessous.</p><p><strong>Surcroissance.</strong> Choisissez un point à portée. Toutes les plantes normales dans une sphère de 30 m de rayon centrée sur ce point deviennent épaisses et envahissantes. Une créature qui se déplace dans cette zone doit dépenser 4 m de déplacement pour chaque mètre qu’elle parcourt. Vous pouvez exclure une ou plusieurs zones de n'importe quelle taille dans l’aire d’effet du sort.</p><p><strong>Enrichissement. </strong>Toutes les plantes dans un rayon d’un kilomètre et demi centré sur un point à portée sont enrichies pendant 365 jours. Les plantes produisent alors deux fois plus de nourriture lors de la récolte. Elles ne peuvent bénéficier que d’un seul <em>Croissance des Plantes</em> par an.</p>",
       "activities": {
         "Overgrowth": {
-          "name": "Overgrowth"
+          "name": "Croissance luxuriante"
         },
         "Enrichment": {
-          "name": "Enrichment"
+          "name": "Enrichissement"
         }
       }
     },
@@ -3145,7 +3275,8 @@
           "name": "Créer un globe"
         },
         "Blinding Save": {
-          "name": "Aveuglement"
+          "name": "Aveuglement",
+          "range": "mesurée depuis le point le plus proche du mur ou du globe"
         },
         "Traversal Save": {
           "name": "Traverser le mur"
@@ -3153,16 +3284,16 @@
       },
       "effects": {
         "Prismatic Blinding": {
-          "name": "Prismatic Blinding",
-          "description": "<p>The target has the &amp;Reference[Blinded apply=false] condition for 1 minute.</p>"
+          "name": "Aveuglement prismatique",
+          "description": "<p>La cible est &amp;Reference[Blinded apply=false] pendant 1 minute.</p>"
         },
         "Restrained (Indigo)": {
-          "name": "Restrained (Indigo)",
-          "description": "<p>The target has the &amp;Reference[Restrained apply=false] condition and makes a [[/save ability=con dc=@attributes.spelldc]] format=long]] at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGreaterRes]{Greater Restoration}</em> spell.</p>"
+          "name": "Entravé (indigo)",
+          "description": "<p>La cible est &amp;Reference[Restrained apply=false] et effectue un jet de sauvegarde [[/save ability=con dc=@attributes.spell.dc format=long]] à la fin de chacun de ses tours. L’état cesse après trois réussites. Après trois échecs, la cible est &amp;Reference[Petrified] jusqu’à ce qu’un effet tel que le sort <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGreaterRes]{Restauration suprême}</em> la libère.</p>"
         },
         "Blinded (Violet)": {
-          "name": "Blinded (Violet)",
-          "description": "<p> The target has the &amp;Reference[Blinded apply=false] condition and makes a [[/save ability=wis dc=@attributes.spelldc format=long]] at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>"
+          "name": "Aveuglé (violet)",
+          "description": "<p>La cible est &amp;Reference[Blinded apply=false] et effectue un jet de sauvegarde [[/save ability=wis dc=@attributes.spell.dc format=long]] au début de votre prochain tour. En cas de réussite, l’état cesse. En cas d’échec, il cesse aussi et la créature est téléportée sur un autre plan d’existence choisi par le MJ.</p>"
         }
       }
     },
@@ -3184,6 +3315,10 @@
       "activities": {
         "Create Illusion": {
           "name": "Créer une illusion"
+        },
+        "UCRGoLCL9NCY2WB3": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
         }
       },
       "materials": "poudre de jade d'une valeur minimale de 25 po"
@@ -3194,6 +3329,10 @@
       "activities": {
         "Create Illusion": {
           "name": "Créer une illusion"
+        },
+        "dxXbCPIoPczOrjrA": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
         }
       },
       "materials": "une statuette à votre effigie d'une valeur minimale de 5 po"
@@ -3280,7 +3419,8 @@
           "description": "<p>Revenir de la mort est une épreuve. La cible subit un malus de -4 aux Tests de D20. Chaque fois que la cible termine un repos long, le malus est réduit de 1 jusqu'à ce qu'il devienne 0.</p>"
         }
       },
-      "materials": "un diamant d'une valeur minimale de 500 po, que le sort détruit"
+      "materials": "un diamant d'une valeur minimale de 500 po, que le sort détruit",
+      "target": "une créature morte"
     },
     "Rary's Telepathic Bond": {
       "name": "Lien Télépathique de Rary",
@@ -3344,7 +3484,8 @@
           "name": "Lancer"
         }
       },
-      "materials": "des huiles rares d'une valeur minimale de 1 000 po, que le sort détruit"
+      "materials": "des huiles rares d'une valeur minimale de 1 000 po, que le sort détruit",
+      "target": "humanoïde mort ou partie de son corps"
     },
     "Remove Curse": {
       "name": "Délivrance des malédictions",
@@ -3369,48 +3510,48 @@
       },
       "effects": {
         "Acid Protection": {
-          "name": "Acid Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts d’acide",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Bludgeoning Protection": {
-          "name": "Bludgeoning Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts contondants",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Cold Protection": {
-          "name": "Cold Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts de froid",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Fire Protection": {
-          "name": "Fire Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts de feu",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Lightning Protection": {
-          "name": "Lightning Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts de foudre",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Necrotic Protection": {
-          "name": "Necrotic Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts nécrotiques",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Piercing Protection": {
-          "name": "Piercing Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts perforants",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Poison Protection": {
-          "name": "Poison Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts de poison",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Radiant Protection": {
-          "name": "Radiant Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts radiants",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Slashing Protection": {
-          "name": "Slashing Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts tranchants",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         },
         "Thunder Protection": {
-          "name": "Thunder Protection",
-          "description": "<p>When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by [[/r 1d4]]. A creature can benefit from this spell only once per turn.</p>"
+          "name": "Protection contre les dégâts de tonnerre",
+          "description": "<p>Lorsque la créature subit des dégâts du type choisi avant la fin du sort, elle réduit leur total de [[/r 1d4]]. Une créature ne peut profiter de ce sort qu’une fois par tour.</p>"
         }
       }
     },
@@ -3528,10 +3669,12 @@
           "name": "Intime et Partie corporelle"
         },
         "Create Sensor": {
-          "name": "Créer un capteur"
+          "name": "Créer un capteur",
+          "target": "au point ciblé ou à 3 m ou moins de la créature ciblée"
         }
       },
-      "materials": "un focaliseur d'une valeur minimale de 1 000 po, comme une boule de cristal, un miroir en argent ou une vasque remplie d'eau bénite"
+      "materials": "un focaliseur d'une valeur minimale de 1 000 po, comme une boule de cristal, un miroir en argent ou une vasque remplie d'eau bénite",
+      "target": "créature sur le même plan d’existence ou lieu que vous avez vu"
     },
     "Searing Smite": {
       "name": "Châtiment de fournaise",
@@ -3549,7 +3692,8 @@
           "name": "Carbonisé",
           "description": "<p>Au début de chacun de ses tours jusqu'à la fin du sort, la cible subit [[/damage 1d6 type=fire]] dégâts de Feu, puis effectue un jet de sauvegarde de [[/save ability=con]] Constitution. En cas d'échec, le sort continue. Si l'attaque touche, le sort prend fin.</p>"
         }
-      }
+      },
+      "condition": "immédiatement après avoir touché une cible avec une arme de corps à corps ou une frappe à mains nues"
     },
     "See Invisibility": {
       "name": "Détection de l'invisibilité",
@@ -3566,18 +3710,23 @@
       "description": "<p>Vous donnez une apparence illusoire à chaque créature de votre choix que vous pouvez voir à portée. Une cible non consentante peut effectuer un jet de sauvegarde de Charisme, et Si l'attaque touche, elle n'est pas affectée par ce sort.</p><p>Vous pouvez donner la même apparence ou des apparences différentes aux cibles. Le sort peut modifier l’apparence des corps et de l’équipement des cibles. Vous pouvez rendre chaque créature jusqu’à 30 cm plus grande ou plus petite et lui donner un poids plus lourd ou plus léger. La nouvelle apparence d’une cible doit conserver la même configuration de membres que la cible, mais l'illusion est par ailleurs à votre discrétion. Le sort dure pour la durée spécifiée.</p><p>Les changements apportés par ce sort ne résistent pas à l'inspection physique. Par exemple, si vous utilisez ce sort pour ajouter un chapeau à la tenue d’une créature, les objets traverseront le chapeau.</p><p>Une créature qui prend l'action d'Étude pour examiner une cible peut faire un [[/check ability=int skill=inv dc=@attributes.spelldc]] contre le DD de sauvegarde de votre sort. Si elle réussit, elle devient consciente que la cible est déguisée.</p>",
       "activities": {
         "Unwilling Save": {
-          "name": "Unwilling Save"
+          "name": "Sauvegarde d’une cible non consentante"
         },
         "Change Appearance": {
-          "name": "Change Appearance"
+          "name": "Changer d'Apparence"
+        },
+        "21AavUeuhvb6EmUC": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
         }
       },
       "effects": {
         "Changed Appearance": {
-          "name": "Changed Appearance",
-          "description": "<p>A creature that takes the Study action to examine a target can make an [[/check ability=int skill=inv]] check against your spell save DC. If it succeeds, it becomes aware that the target is disguised.</p>"
+          "name": "Apparence modifiée",
+          "description": "<p>Une créature qui utilise l’action Étudier pour examiner une cible peut faire un test [[/check ability=int skill=inv]] contre le DD de sauvegarde de votre sort. En cas de réussite, elle découvre le déguisement.</p>"
         }
-      }
+      },
+      "target": "créature visible"
     },
     "Sending": {
       "name": "Communication à distance",
@@ -3606,6 +3755,12 @@
       "activities": {
         "Cast": {
           "name": "Lancer"
+        },
+        "4wdOr9lSUcfNLbuQ": {
+          "name": "Transformation initiale"
+        },
+        "pD5inzm9XHzRpi2z": {
+          "name": "Transformations suivantes"
         }
       },
       "materials": "diadème de jade d'une valeur minimale de 1 500 po"
@@ -3628,15 +3783,16 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "condition": "lorsque vous êtes touché par un jet d’attaque ou pris pour cible par le sort Projectile magique"
     },
     "Shield of Faith": {
       "name": "Bouclier de la Foi",
       "description": "<p>Un champ de protection scintillant entoure une créature de votre choix dans la portée du sort, lui octroyant un bonus de +2 à la CA pour la durée du sort.</p>",
       "effects": {
         "Shimmering Field": {
-          "name": "Shimmering Field",
-          "description": "<p>The target gains a +2 bonus to AC for the duration.</p>"
+          "name": "Champ scintillant",
+          "description": "<p>La cible gagne un bonus de +2 à la CA pendant la durée.</p>"
         }
       },
       "materials": "un parchemin de prière"
@@ -3646,7 +3802,7 @@
       "description": "<p>Une massue ou un bâton que vous tenez est imprégné de la puissance de la nature. Pendant la durée, vous pouvez utiliser votre capacité de lancer de sorts à la place de la Force pour les jets d'attaque et de dégâts des attaques de mêlée avec cette arme, et le dé de dégâts de l'arme devient un d8. Si l'attaque inflige des dégâts, vous pouvez choisir qu'ils soient de type Force ou du type de dégâts normal de l'arme.</p><p>Le sort prend fin plus tôt si vous le relancez ou si vous lâchez l'arme.</p><p><strong>Amélioration de tour gratuit.</strong> Le dé de dégâts change à mesure que vous atteignez les niveaux 5 (d10), 11 (d12) et 17 (2d6).</p>",
       "activities": {
         "Imbue Weapon": {
-          "name": "Imbue Weapon"
+          "name": "Imprégner l’arme"
         }
       },
       "effects": {
@@ -3675,17 +3831,19 @@
           }
         }
       },
-      "materials": "du gui"
+      "materials": "du gui",
+      "target": "gourdin ou bâton de combat tenu en main"
     },
     "Shining Smite": {
       "name": "Châtiment de révélation",
       "description": "<p>La cible touchée par le coup subit 2d6 dégâts Radiants supplémentaires de l'attaque. Jusqu'à la fin du sort, la cible émet une &amp;Reference[BrightLight]{lumière vive} dans un rayon de 1,5 m, les jets d'attaque contre elle ont l'Avantage, et elle ne peut pas bénéficier de la condition &amp;Reference[Invisible]{Invisible}.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts augmentent de 1d6 pour chaque niveau d'emplacement de sort au-delà du 2e.</p>",
       "effects": {
         "Shining": {
-          "name": "Shining",
-          "description": "<p>Until the spell ends, the target sheds &amp;Reference[BrightLight] in a 5-foot radius, attack rolls against it have Advantage, and it can’t benefit from the &amp;Reference[Invisible] condition.</p>"
+          "name": "Rayonnant",
+          "description": "<p>Jusqu’à la fin du sort, la cible émet une &amp;Reference[BrightLight] dans un rayon de 1,50 m, les jets d’attaque contre elle ont l’avantage et elle ne peut pas bénéficier de l’état &amp;Reference[Invisible].</p>"
         }
-      }
+      },
+      "condition": "immédiatement après avoir touché une créature avec une arme de corps à corps ou une frappe à mains nues"
     },
     "Shocking Grasp": {
       "name": "Poigne électrique",
@@ -3705,12 +3863,27 @@
           "name": "Silencié",
           "description": "<p>Toute créature ou objet entièrement à l'intérieur de la sphère a une Immunité aux dégâts de Tonnerre, et les créatures obtiennent la condition Assourdi tant qu'elles y restent entièrement. Il est impossible d'y lancer un sort qui inclut une composante Verbale.</p>"
         }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Lancer"
+        }
       }
     },
     "Silent Image": {
       "name": "Image Silencieuse",
       "description": "<p>Vous créez l'image d'un objet, d'une créature ou de tout autre phénomène visible qui ne dépasse pas un cube de 4,5 m. L'image apparaît à un endroit dans la portée du sort et dure pour la durée. Elle est purement visuelle et n'est pas accompagnée de son, d'odeur ou d'autres effets sensoriels.</p><p>En utilisant une action magique, vous pouvez faire bouger l'image vers n'importe quel endroit dans la portée du sort. Au fur et à mesure que l'image change de position, vous pouvez modifier son apparence pour que ses mouvements paraissent naturels. Par exemple, si vous créez l'image d'une créature et que vous la déplacez, vous pouvez ajuster l'image pour qu'elle semble marcher.</p><p>Une interaction physique avec l'image révèle qu'il s'agit d'une illusion, car les objets peuvent passer à travers elle. Une créature qui entreprend une action de recherche pour examiner l'image peut déterminer qu'il s'agit d'une illusion en réussissant un test d'[[/check ability=int skill=inv dc=@attributes.spelldc]]. Si une créature discerne l'illusion pour ce qu'elle est, elle peut voir à travers l'image.</p>",
-      "materials": "un peu de laine brute"
+      "materials": "un peu de laine brute",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Créer une illusion"
+        },
+        "nSUJSLxTz8mFG7RW": {
+          "name": "Étude",
+          "condition": "Une autre créature effectue l’action Étudier"
+        }
+      },
+      "condition": "un peu de laine"
     },
     "Simulacrum": {
       "name": "Simulacre",
@@ -3720,7 +3893,8 @@
           "name": "Créer un simulacre"
         }
       },
-      "materials": "poudre de rubis d'une valeur minimale de 1 500 po, que le sort détruit"
+      "materials": "poudre de rubis d'une valeur minimale de 1 500 po, que le sort détruit",
+      "target": "et un tas de glace ou de neige"
     },
     "Sleep": {
       "name": "Sommeil",
@@ -3765,7 +3939,8 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "target": "a 0 point de vie et n’est pas morte"
     },
     "Speak with Animals": {
       "name": "Communication avec les animaux",
@@ -3788,7 +3963,8 @@
         "Speaking with Plants": {
           "name": "Communication avec les plantes"
         }
-      }
+      },
+      "target": "plantes"
     },
     "Spider Climb": {
       "name": "Pattes d'araignée",
@@ -3824,6 +4000,12 @@
         },
         "Cast": {
           "name": "Lancer"
+        },
+        "dnd5eactivity000": {
+          "name": "Sauvegarde contre Gardiens spirituels"
+        },
+        "tevaatMC9LZxVPLS": {
+          "name": "Lancer un sort"
         }
       },
       "effects": {
@@ -3840,7 +4022,16 @@
     },
     "Staggering Smite": {
       "name": "Châtiment de stupeur",
-      "description": "<p>La cible subit 4d6 dégâts psychiques supplémentaires de l'attaque, et elle doit réussir un jet de sauvegarde de Sagesse ou recevoir la condition &amp;Reference[Stunned] jusqu'à la fin de votre tour suivant.</p><p><strong>Utilisation avec un emplacement de sort de niveau supérieur.</strong> Les dégâts supplémentaires augmentent de 1d6 pour chaque niveau de l'emplacement de sort au-delà du 4e.</p>"
+      "description": "<p>La cible subit 4d6 dégâts psychiques supplémentaires de l'attaque, et elle doit réussir un jet de sauvegarde de Sagesse ou recevoir la condition &amp;Reference[Stunned] jusqu'à la fin de votre tour suivant.</p><p><strong>Utilisation avec un emplacement de sort de niveau supérieur.</strong> Les dégâts supplémentaires augmentent de 1d6 pour chaque niveau de l'emplacement de sort au-delà du 4e.</p>",
+      "condition": "immédiatement après avoir touché une créature avec une arme de corps à corps ou une frappe à mains nues",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Sauvegarde contre l’étourdissement"
+        },
+        "AMwFB1wsbzWYakK4": {
+          "name": "Dégâts"
+        }
+      }
     },
     "Starry Wisp": {
       "name": "Lueur Étoilée",
@@ -3854,7 +4045,8 @@
     },
     "Steel Wind Strike": {
       "name": "Frappe de Vent d'Acier",
-      "description": "<p>Vous maniez l'arme utilisée pour lancer ce sort et vous disparaissez pour frapper tel le vent. Choisissez jusqu'à cinq créatures que vous pouvez voir à portée. Effectuez une attaque de sort au corps à corps contre chaque cible. Si l'attaque touche, une cible subit 6d10 dégâts de Force.</p><p>Vous vous téléportez ensuite vers un espace inoccupé que vous pouvez voir à 1,5 mètre de l'une des cibles.</p>"
+      "description": "<p>Vous maniez l'arme utilisée pour lancer ce sort et vous disparaissez pour frapper tel le vent. Choisissez jusqu'à cinq créatures que vous pouvez voir à portée. Effectuez une attaque de sort au corps à corps contre chaque cible. Si l'attaque touche, une cible subit 6d10 dégâts de Force.</p><p>Vous vous téléportez ensuite vers un espace inoccupé que vous pouvez voir à 1,5 mètre de l'une des cibles.</p>",
+      "materials": "une arme de corps à corps d’une valeur d’au moins 1 pa"
     },
     "Stinking Cloud": {
       "name": "Nuage Nauséabond",
@@ -3899,19 +4091,23 @@
         },
         "Turn 2: Acid Rain": {
           "name": "Tour 2 : Une plui acide s'abat.",
-          "condition": "au début de votre tour"
+          "condition": "au début de votre tour",
+          "target": "créatures sous le nuage"
         },
         "Turn 3: Lightning": {
           "name": "Tour 3 : Vous invoquez six éclairs qui jaillissent du nuage pour frapper six créatures ou objets différents en dessous.",
-          "condition": "au début de votre tour"
+          "condition": "au début de votre tour",
+          "target": "créatures sous le nuage"
         },
         "Turn 4: Hailstones": {
           "name": "Tour 4 : La grêle s'abat depuis le nuage.",
-          "condition": "au début de votre tour"
+          "condition": "au début de votre tour",
+          "target": "créatures sous le nuage"
         },
         "Turn 5+: Gusts and Rain": {
           "name": "Tour 5+ : la zone directement dominée par le nuage est assaillie de bourasques et d'une pluie glaciale.",
-          "condition": "au début de votre tour"
+          "condition": "au début de votre tour",
+          "target": "créatures sous le nuage"
         }
       },
       "effects": {
@@ -3933,11 +4129,13 @@
     },
     "Summon Aberration": {
       "name": "Convocation d'aberration",
-      "description": "<p>Vous appelez un esprit aberrant. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobAberrantSp]{Esprit Aberrant}</strong>. Lorsque vous lancez le sort, choisissez entre Beholderkin, Flagelleur Mental ou Slaad. La créature ressemble à une Aberration de ce type, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est une alliée pour vous et vos alliés. En combat, elle partage votre compte d'Initiative, mais agit immédiatement après vous. Elle obéit à vos ordres verbaux (aucune action n'est nécessaire de votre part). Si vous n'émettez aucun ordre, elle prend l’action &amp;Reference[Dodge] et utilise son mouvement pour éviter le danger.</p><p><strong>Utilisation d’un emplacement de sort de niveau supérieur.</strong> Utilisez le niveau de l'emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l'utilisation notée du niveau de sort dans les Traits et Actions de l'esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Aberrant</caption><tbody><tr><td><strong>CA</strong></td><td>11 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>40 + 10 pour chaque niveau de sort au-dessus de 4</td></tr><tr><td><strong>Vitesse</strong></td><td>30 ft.; Vol 30 ft. (vol stationnaire; uniquement pour Beholderkin)</td></tr><tr><td><strong>PB</strong></td><td>équivaut à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>"
+      "description": "<p>Vous appelez un esprit aberrant. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobAberrantSp]{Esprit Aberrant}</strong>. Lorsque vous lancez le sort, choisissez entre Beholderkin, Flagelleur Mental ou Slaad. La créature ressemble à une Aberration de ce type, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est une alliée pour vous et vos alliés. En combat, elle partage votre compte d'Initiative, mais agit immédiatement après vous. Elle obéit à vos ordres verbaux (aucune action n'est nécessaire de votre part). Si vous n'émettez aucun ordre, elle prend l’action &amp;Reference[Dodge] et utilise son mouvement pour éviter le danger.</p><p><strong>Utilisation d’un emplacement de sort de niveau supérieur.</strong> Utilisez le niveau de l'emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l'utilisation notée du niveau de sort dans les Traits et Actions de l'esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Aberrant</caption><tbody><tr><td><strong>CA</strong></td><td>11 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>40 + 10 pour chaque niveau de sort au-dessus de 4</td></tr><tr><td><strong>Vitesse</strong></td><td>30 ft.; Vol 30 ft. (vol stationnaire; uniquement pour Beholderkin)</td></tr><tr><td><strong>PB</strong></td><td>équivaut à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>",
+      "materials": "un tentacule mariné et un œil dans une fiole incrustée de platine d’une valeur d’au moins 400 po"
     },
     "Summon Beast": {
       "name": "Convocation de Bête",
-      "description": "<p>Vous faites apparaître un esprit bestial. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobBestialSpi]{Esprit Bestial}</strong>. Lorsque vous lancez le sort, choisissez un environnement : Air, Terre ou Eau. La créature ressemble à un animal de votre choix originaire de l'environnement choisi, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est un allié pour vous et vos alliés. En combat, elle partage votre score d'Initiative, mais elle agit immédiatement après votre tour. Elle obéit à vos commandes verbales (aucune action requise de votre part). Si vous ne donnez aucune commande, elle utilise l'action Esquiver et se déplace pour éviter le danger.</p><p><strong>Emplacement de niveau supérieur.</strong> Utilisez le niveau de l'emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l'utilisation indiquée du niveau du sort dans les traits et actions de l'esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Bestial</caption><tbody><tr><td><strong>CA</strong></td><td>11 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>20 (Air uniquement) ou 30 (Terre et Eau uniquement) + 5 pour chaque niveau de sort au-delà du 2e</td></tr><tr><td><strong>Vitesse</strong></td><td>30 ft.; Escalade 30 ft. (Terre uniquement); Vol 60 ft. (Air uniquement); Nage 30 ft. (Eau uniquement)</td></tr><tr><td><strong>BP</strong></td><td>égal à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>"
+      "description": "<p>Vous faites apparaître un esprit bestial. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobBestialSpi]{Esprit Bestial}</strong>. Lorsque vous lancez le sort, choisissez un environnement : Air, Terre ou Eau. La créature ressemble à un animal de votre choix originaire de l'environnement choisi, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est un allié pour vous et vos alliés. En combat, elle partage votre score d'Initiative, mais elle agit immédiatement après votre tour. Elle obéit à vos commandes verbales (aucune action requise de votre part). Si vous ne donnez aucune commande, elle utilise l'action Esquiver et se déplace pour éviter le danger.</p><p><strong>Emplacement de niveau supérieur.</strong> Utilisez le niveau de l'emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l'utilisation indiquée du niveau du sort dans les traits et actions de l'esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Bestial</caption><tbody><tr><td><strong>CA</strong></td><td>11 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>20 (Air uniquement) ou 30 (Terre et Eau uniquement) + 5 pour chaque niveau de sort au-delà du 2e</td></tr><tr><td><strong>Vitesse</strong></td><td>30 ft.; Escalade 30 ft. (Terre uniquement); Vol 60 ft. (Air uniquement); Nage 30 ft. (Eau uniquement)</td></tr><tr><td><strong>BP</strong></td><td>égal à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>",
+      "materials": "une plume, une touffe de fourrure et une queue de poisson dans un gland doré d’une valeur d’au moins 200 po"
     },
     "Summon Celestial": {
       "name": "Convocation de Céleste",
@@ -3953,7 +4151,8 @@
             }
           }
         }
-      }
+      },
+      "materials": "un reliquaire d’une valeur d’au moins 500 po"
     },
     "Summon Construct": {
       "name": "Convocation d'artificiel",
@@ -3972,7 +4171,8 @@
             }
           }
         }
-      }
+      },
+      "materials": "un coffret fermant à clé d’une valeur d’au moins 400 po"
     },
     "Summon Dragon": {
       "name": "Convocation de dragon",
@@ -3999,11 +4199,13 @@
             }
           }
         }
-      }
+      },
+      "materials": "de l’air, un caillou, de la cendre et de l’eau dans une fiole incrustée d’or d’une valeur d’au moins 400 po"
     },
     "Summon Fey": {
       "name": "Convocation de fée",
-      "description": "<p>Vous appelez un esprit fey. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobFeySpirit0]{Esprit Fey}</strong>. Lorsque vous lancez le sort, choisissez une humeur : Colérique, Jovial ou Rusé. La créature ressemble à un Fey de votre choix marqué par l’humeur choisie, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est une alliée pour vous et vos alliés. En combat, elle partage votre compte d'Initiative, mais elle prend son tour immédiatement après le vôtre. Elle obéit à vos ordres verbaux (aucune action n’est nécessaire de votre part). Si vous n’émettez aucun ordre, elle prend l’action &amp;Reference[Dodge] et utilise son mouvement pour éviter le danger.</p><p><strong>Utilisation d’un emplacement de sort de niveau supérieur.</strong> Utilisez le niveau de l’emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l’utilisation notée du niveau de sort dans les Traits et Actions de l’esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Fey</caption><tbody><tr><td><strong>CA</strong></td><td>12 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>30 + 10 pour chaque niveau de sort au-dessus de 3</td></tr><tr><td><strong>PB</strong></td><td>équivaut à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>"
+      "description": "<p>Vous appelez un esprit fey. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobFeySpirit0]{Esprit Fey}</strong>. Lorsque vous lancez le sort, choisissez une humeur : Colérique, Jovial ou Rusé. La créature ressemble à un Fey de votre choix marqué par l’humeur choisie, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est une alliée pour vous et vos alliés. En combat, elle partage votre compte d'Initiative, mais elle prend son tour immédiatement après le vôtre. Elle obéit à vos ordres verbaux (aucune action n’est nécessaire de votre part). Si vous n’émettez aucun ordre, elle prend l’action &amp;Reference[Dodge] et utilise son mouvement pour éviter le danger.</p><p><strong>Utilisation d’un emplacement de sort de niveau supérieur.</strong> Utilisez le niveau de l’emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l’utilisation notée du niveau de sort dans les Traits et Actions de l’esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Fey</caption><tbody><tr><td><strong>CA</strong></td><td>12 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>30 + 10 pour chaque niveau de sort au-dessus de 3</td></tr><tr><td><strong>PB</strong></td><td>équivaut à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>",
+      "materials": "une fleur dorée d’une valeur d’au moins 300 po"
     },
     "Summon Fiend": {
       "name": "Convocation de fiélon",
@@ -4022,11 +4224,13 @@
             }
           }
         }
-      }
+      },
+      "materials": "une fiole de sang d’une valeur d’au moins 600 po"
     },
     "Summon Undead": {
       "name": "Convocation de mort-vivant",
-      "description": "<p>Vous convoquer un esprit mort-vivant. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobUndeadSpir]{Esprit Mort-Vivant}</strong>. Lorsque vous lancez le sort, choisissez la forme de la créature : Fantomatique, Putride ou Squelettique. L'esprit ressemble à une créature mort-vivante de la forme choisie, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est un allié pour vous et vos alliés. En combat, elle partage votre score d'Initiative, mais elle agit immédiatement après votre tour. Elle obéit à vos commandes verbales (aucune action requise de votre part). Si vous ne donnez aucune commande, elle utilise l'action Esquiver et se déplace pour éviter le danger.</p><p><strong>Emplacement de niveau supérieur.</strong> Utilisez le niveau de l'emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l'utilisation indiquée du niveau du sort dans les traits et actions de l'esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Mort-Vivant</caption><tbody><tr><td><strong>CA</strong></td><td>11 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>30 (Fantomatique et Putride uniquement) ou 20 (Squelettique uniquement) + 10 pour chaque niveau de sort au-delà du 3e</td></tr><tr><td><strong>Vitesse</strong></td><td>30 ft.; Vol 40 ft. (lévitation; Fantomatique uniquement)</td></tr><tr><td><strong>BP</strong></td><td>égal à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>"
+      "description": "<p>Vous convoquer un esprit mort-vivant. Il se manifeste dans un espace inoccupé que vous pouvez voir à portée et utilise la fiche de statistiques <strong>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobUndeadSpir]{Esprit Mort-Vivant}</strong>. Lorsque vous lancez le sort, choisissez la forme de la créature : Fantomatique, Putride ou Squelettique. L'esprit ressemble à une créature mort-vivante de la forme choisie, ce qui détermine certains détails dans sa fiche de statistiques. La créature disparaît lorsqu'elle tombe à 0 Points de Vie ou lorsque le sort prend fin.</p><p>La créature est un allié pour vous et vos alliés. En combat, elle partage votre score d'Initiative, mais elle agit immédiatement après votre tour. Elle obéit à vos commandes verbales (aucune action requise de votre part). Si vous ne donnez aucune commande, elle utilise l'action Esquiver et se déplace pour éviter le danger.</p><p><strong>Emplacement de niveau supérieur.</strong> Utilisez le niveau de l'emplacement de sort pour déterminer le niveau du sort dans la fiche de statistiques.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>En plus de l'utilisation indiquée du niveau du sort dans les traits et actions de l'esprit, les attributs suivants sont également affectés.</p><table><caption>Esprit Mort-Vivant</caption><tbody><tr><td><strong>CA</strong></td><td>11 + le niveau du sort</td></tr><tr><td><strong>PV</strong></td><td>30 (Fantomatique et Putride uniquement) ou 20 (Squelettique uniquement) + 10 pour chaque niveau de sort au-delà du 3e</td></tr><tr><td><strong>Vitesse</strong></td><td>30 ft.; Vol 40 ft. (lévitation; Fantomatique uniquement)</td></tr><tr><td><strong>BP</strong></td><td>égal à votre Bonus de Maîtrise</td></tr></tbody></table></article></section>",
+      "materials": "un crâne doré d’une valeur d’au moins 300 po"
     },
     "Sunbeam": {
       "name": "Rayon de Soleil",
@@ -4053,7 +4257,7 @@
       "effects": {
         "Blinded": {
           "name": "Blinded",
-          "description": "<p>A creature &amp;Reference[Blinded apply=false] by this spell makes another [[/save ability=con format=long]] at the end of each of its turns, ending the effect on itself on a success.</p>"
+          "description": "<p>Une créature &amp;Reference[Blinded apply=false] par ce sort répète le jet [[/save ability=con format=long]] à la fin de chacun de ses tours. En cas de réussite, l’effet cesse pour elle.</p>"
         }
       },
       "materials": "un morceau d'héliolite"
@@ -4078,7 +4282,6 @@
         }
       },
       "materials": "un carquois d'une valeur minimale de 1 po"
-
     },
     "Symbol": {
       "name": "Symbole",
@@ -4143,13 +4346,14 @@
       "description": "<p>Vous invoquez un chaudron à pieds griffus rempli de liquide bouillonnant. Le chaudron apparaît dans un espace inoccupé au sol dans un rayon de 1,5 mètre autour de vous et dure pour toute la durée du sort. Le chaudron ne peut pas être déplacé et disparaît lorsque le sort prend fin, avec le liquide bouillonnant qu'il contient.</p><p>Le liquide dans le chaudron reproduit les propriétés d'une potion courante ou peu commune de votre choix (telle qu'une <em>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPotionofHea]{Potion de Soin}</em>). En tant qu'action bonus, vous ou un allié pouvez plonger la main dans le chaudron et en retirer une potion de ce type. La potion est contenue dans une fiole qui disparaît lorsque la potion est consommée. Le chaudron peut produire un nombre de ces potions égal à votre modificateur de capacité de lancement de sorts (minimum 1). Lorsque la dernière de ces potions est retirée, le chaudron disparaît, et le sort prend fin.</p><p>Les potions obtenues du chaudron qui ne sont pas consommées disparaissent lorsque vous lancez ce sort à nouveau.</p><section id=\"secret-qrXgiTRMAIHRBFCQ\" class=\"secret\"><p><strong>Note pour Foundry</strong></p><p>Les utilisations limitées de ce sort représentent le nombre de potions restantes dans le chaudron, qui est réinitialisé par l'activité <strong>Créer le Chaudron</strong>.</p><p>L'activité optionnelle <strong>Retirer une Potion</strong> consomme une utilisation du chaudron.</p></section>",
       "activities": {
         "Create Cauldron": {
-          "name": "Create Cauldron"
+          "name": "Créer un chaudron"
         },
         "Withdraw Potion": {
-          "name": "Withdraw Potion",
-          "condition": "you or an ally"
+          "name": "Retirer une potion",
+          "condition": "vous ou un allié"
         }
-      }
+      },
+      "materials": "une louche dorée d’une valeur d’au moins 500 po"
     },
     "Tasha's Hideous Laughter": {
       "name": "Fou Rire de Tasha",
@@ -4179,7 +4383,8 @@
           "name": "Lié par télépathie"
         }
       },
-      "materials": "deux bagues jointes en argent"
+      "materials": "deux bagues jointes en argent",
+      "target": "vous-même et une autre créature consentante"
     },
     "Teleport": {
       "name": "Téléportation",
@@ -4188,7 +4393,8 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "target": "vous et jusqu’à huit créatures, ou un objet"
     },
     "Teleportation Circle": {
       "name": "Cercle de Téléportation",
@@ -4202,7 +4408,8 @@
     },
     "Tenser's Floating Disk": {
       "name": "Disque Flottant de Tenser",
-      "description": "<p>Ce sort crée un plan de force circulaire et horizontal, d'un diamètre de 90 cm et d'une épaisseur de 2,5 cm, qui flotte à 90 cm au-dessus du sol dans un espace inoccupé de votre choix que vous voyez à portée du sort. Le disque demeure pour la durée du sort et peut supporter jusqu'à 225 kg. Si on y place un poids supérieur, le sort prend fin, et tout ce qui se trouve sur le disque tombe au sol.</p><p>Le disque est immobile tant que vous êtes à moins de 6 m de lui. Si vous vous éloignez de plus de 6 m, le disque vous suit pour rester dans ce rayon. Il peut se déplacer sur un terrain accidenté, monter ou descendre des escaliers, des pentes, etc., mais il ne peut pas franchir un changement de niveau de plus de 3 m. Par exemple, le disque ne peut pas traverser un trou de 3 m de profondeur, ni quitter un tel trou s'il a été créé au fond.</p><p>Si vous vous éloignez de plus de 30 m du disque (typiquement parce qu'il ne peut contourner un obstacle pour vous suivre), le sort prend fin.</p>"
+      "description": "<p>Ce sort crée un plan de force circulaire et horizontal, d'un diamètre de 90 cm et d'une épaisseur de 2,5 cm, qui flotte à 90 cm au-dessus du sol dans un espace inoccupé de votre choix que vous voyez à portée du sort. Le disque demeure pour la durée du sort et peut supporter jusqu'à 225 kg. Si on y place un poids supérieur, le sort prend fin, et tout ce qui se trouve sur le disque tombe au sol.</p><p>Le disque est immobile tant que vous êtes à moins de 6 m de lui. Si vous vous éloignez de plus de 6 m, le disque vous suit pour rester dans ce rayon. Il peut se déplacer sur un terrain accidenté, monter ou descendre des escaliers, des pentes, etc., mais il ne peut pas franchir un changement de niveau de plus de 3 m. Par exemple, le disque ne peut pas traverser un trou de 3 m de profondeur, ni quitter un tel trou s'il a été créé au fond.</p><p>Si vous vous éloignez de plus de 30 m du disque (typiquement parce qu'il ne peut contourner un obstacle pour vous suivre), le sort prend fin.</p>",
+      "materials": "une goutte de mercure"
     },
     "Thaumaturgy": {
       "name": "Thaumaturgie",
@@ -4210,6 +4417,12 @@
       "activities": {
         "Cast": {
           "name": "Lancer"
+        }
+      },
+      "effects": {
+        "WUkq6HS8v9DK6fQz": {
+          "name": "Voix tonnante",
+          "description": "<p>Votre voix tonne jusqu’à trois fois plus fort que d’habitude pendant 1 minute. Durant cet effet, vos tests [[/check ability=cha skill=itm]] bénéficient de l’avantage.</p>"
         }
       }
     },
@@ -4220,7 +4433,8 @@
         "Attack and Pull": {
           "name": "Attaquer et tirer"
         }
-      }
+      },
+      "materials": "la tige d’une plante épineuse"
     },
     "Thunderclap": {
       "name": "Coup de Tonnerre",
@@ -4239,7 +4453,8 @@
           "name": "À Terre",
           "description": "<p>En raison du repoussement de 3 m, la cible est &amp;Reference[prone apply=false].</p>"
         }
-      }
+      },
+      "condition": "immédiatement après avoir touché une cible avec une arme de corps à corps ou une frappe à mains nues"
     },
     "Thunderwave": {
       "name": "Vague Tonnante",
@@ -4256,17 +4471,20 @@
           "name": "Lancer",
           "roll": "Tours consécutifs"
         }
-      }
+      },
+      "target": "toutes les créatures sauf vous"
     },
     "Toll the Dead": {
       "name": "Glas",
       "description": "<p>Vous pointez une créature que vous pouvez voir à portée, et un son de cloche funèbre est audible dans un rayon de 3 m autour de la cible. La cible doit réussir un jet de sauvegarde de Sagesse ou subir 1d8 dégâts nécrotiques. Si la cible a perdu des points de vie, elle subit plutôt 1d12 dégâts nécrotiques.</p><p><strong>Amélioration de sort mineur.</strong> Les dégâts augmentent d’un dé aux niveaux 5 (2d8 ou 2d12), 11 (3d8 ou 3d12), et 17 (4d8 ou 4d12).</p>",
       "activities": {
         "Healthy Target": {
-          "name": "Soigner la cible"
+          "name": "Soigner la cible",
+          "target": "créature indemne"
         },
         "Damaged Target": {
-          "name": "Dégâts sur la cible"
+          "name": "Dégâts sur la cible",
+          "target": "créature à laquelle il manque des points de vie"
         }
       }
     },
@@ -4287,7 +4505,8 @@
         "Cast": {
           "name": "Lancer"
         }
-      }
+      },
+      "target": "plante inanimée de taille G ou supérieure"
     },
     "Tree Stride": {
       "name": "Passage par les arbres",
@@ -4311,7 +4530,8 @@
           "name": "Lancer"
         }
       },
-      "materials": "au moins 25 000 po de diamants, que le sort détruit"
+      "materials": "au moins 25 000 po de diamants, que le sort détruit",
+      "target": "créature morte depuis 200 ans au plus, d’une cause autre que la vieillesse"
     },
     "True Seeing": {
       "name": "Vision suprême",
@@ -4334,6 +4554,12 @@
       "activities": {
         "Enchant Weapon": {
           "name": "Enchanter une arme"
+        },
+        "CiLsaHBi9F6eIXUS": {
+          "name": "Attaque de lancement de sorts"
+        },
+        "cGNXKjpoRima6wjQ": {
+          "name": "Attaque de lancement de sorts"
         }
       },
       "effects": {
@@ -4342,6 +4568,9 @@
           "changes": {
             "name": "{} (Coup au But)"
           }
+        },
+        "Zsx8UvC9DmdrA1E1": {
+          "name": "Arme à distance"
         }
       },
       "materials": "une arme dont vous avez la maîtrise, d'une valeur minimale de 1 pc"
@@ -4355,7 +4584,8 @@
         },
         "Start of Turn Effects": {
           "name": "Effets de début de tour",
-          "condition": "au début de chacun de vos tours"
+          "condition": "au début de chacun de vos tours",
+          "range": "s’éloigne de vous"
         }
       }
     },
@@ -4425,17 +4655,18 @@
       "description": "<p>Vous créez un mur de glace sur une surface solide à portée. Vous pouvez le former en dôme hémisphérique ou en globe d'un rayon de 3 m, ou en une surface plane composée de dix panneaux de 3 m carrés. Chaque panneau doit être contigu avec un autre. En toute forme, le mur est épais de 1 pied et dure pour la durée du sort.</p><p>Si le mur traverse l'espace d'une créature lorsqu'il apparaît, celle-ci est repoussée d'un côté du mur (à votre choix) et doit réussir un jet de sauvegarde de Dextérité, subissant 10d6 dégâts de Froid en cas d'échec ou la moitié de ces dégâts en cas de réussite.</p><p>Le mur est un objet qui peut être endommagé et donc brisé. Il a une CA de 12 et 30 Points de Vie par section de 3 m, et il est immunisé aux dégâts de Froid, Poison et Psychiques, mais vulnérable aux dégâts de Feu. Réduire une section de 3 m à 0 Points de Vie la détruit et laisse un nuage d'air glacial dans l'espace qu'elle occupait.</p><p>Une créature traversant le nuage pour la première fois dans un tour doit réussir un jet de sauvegarde de Constitution, subissant 5d6 dégâts de Froid en cas d'échec ou la moitié en cas de réussite.</p><p><strong>Emplacement de niveau supérieur.</strong> Les dégâts du mur à son apparition augmentent de 2d6 et les dégâts du nuage d'air glacial augmentent de 1d6 pour chaque niveau d'emplacement au-delà du 6e.</p>",
       "activities": {
         "Create Globe": {
-          "name": "Create Globe"
+          "name": "Créer un globe"
         },
         "Create Panels": {
-          "name": "Create Panels"
+          "name": "Créer des panneaux"
         },
         "Frigid Air": {
-          "name": "Frigid Air",
-          "condition": "creature moves through the wall for the first time on a turn"
+          "name": "Air glacial",
+          "condition": "une créature traverse le mur pour la première fois du tour"
         }
       },
-      "materials": "un morceau de quartz"
+      "materials": "un morceau de quartz",
+      "target": "surface solide"
     },
     "Wall of Stone": {
       "name": "Mur de Pierre",
@@ -4537,7 +4768,8 @@
           "description": "<p>Les seules actions qu'une cible peut entreprendre sous cette forme sont l'action &amp;Reference[Dash] (Se précipiter) ou une action magique pour commencer à retrouver sa forme normale. Retrouver sa forme normale prend 1 minute, pendant laquelle la cible a la condition &amp;Reference[Stunned apply=false] (Étourdie). Jusqu'à ce que le sort se termine, la cible peut reprendre la forme de nuage, ce qui nécessite également une action magique suivie d'une transformation d'une minute.</p>"
         }
       },
-      "materials": "une bougie"
+      "materials": "une bougie",
+      "target": "vous et jusqu’à dix autres créatures"
     },
     "Wind Wall": {
       "name": "Mur de Vent",
@@ -4604,7 +4836,8 @@
         "Designate Sanctuary": {
           "name": "Désigner un sanctuaire"
         }
-      }
+      },
+      "target": "vous et cinq autres créatures"
     },
     "Wrathful Smite": {
       "name": "Châtiment de courroux",
@@ -4612,7 +4845,16 @@
       "effects": {
         "Frightened": {
           "name": "Effrayé",
-          "description": "<p>The target has the &amp;Reference[frightened apply=false] condition until the spell ends. At the end of each of its turns, the Frightened target repeats the [[/save ability=wis]] save, ending the spell on itself on a success.</p>"
+          "description": "<p>La cible est &amp;Reference[frightened apply=false] jusqu’à la fin du sort. À la fin de chacun de ses tours, elle répète le jet [[/save ability=wis]] et met fin à l’effet sur elle en cas de réussite.</p>"
+        }
+      },
+      "condition": "immédiatement après avoir touché une créature avec une arme de corps à corps ou une frappe à mains nues",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "Sauvegarde contre l’état effrayé"
+        },
+        "7g4z2R5Xozd8TESe": {
+          "name": "Dégâts"
         }
       }
     },

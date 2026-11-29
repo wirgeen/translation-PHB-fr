@@ -1,19 +1,5 @@
 {
   "label": "Dons",
-  "mapping": {
-    "activities": {
-      "path": "system.activities",
-      "converter": "activities"
-    },
-    "effects": {
-      "path": "effects",
-      "converter": "effects"
-    },
-    "rangeActivities": {
-      "path": "system.activities",
-      "converter": "rangeActivities"
-    }
-  },
   "folders": {
     "Epic Boon Feats": "Dons de Faveur Épique",
     "Fighting Style Feats": "Dons de Style de Combat",
@@ -32,7 +18,8 @@
         "Mimicry": {
           "name": "Mimétisme"
         }
-      }
+      },
+      "requirements": "Charisme 13 ou plus"
     },
     "Alert": {
       "name": "Vigilant",
@@ -54,11 +41,8 @@
     },
     "Athlete": {
       "name": "Athlète",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score de Force ou de Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Vitesse d'Escalade.</strong> Vous gagnez une vitesse d'escalade égale à votre Vitesse.</p><p><strong>Redressement.</strong> Lorsque vous êtes en position &amp;Reference[Prone]{Couchée}, vous pouvez vous redresser en utilisant seulement 1,5 mètre de mouvement.</p><p><strong>Saut.</strong> Vous pouvez effectuer un &amp;Reference[Long Jump]{Saut en Longueur} ou un &amp;Reference[High Jump]{Saut en Hauteur} en course après seulement 1,5 mètre de déplacement.</p><section id=\"secret-HwMnjjLPfn97FUqL\" class=\"secret\"><p><strong>Note de Foundry</strong></p><p>Ce don n'automatise pas les effets. Vous pouvez ajouter votre Vitesse d'Escalade en activant le mode \"Édition\" de votre fiche et en cliquant sur l'icône \"Engrenage\" au-dessus de \"Marche\" (juste au-dessus de votre barre de Points de Vie).</p></section>"
-    },
-    "Blessed Warrior": {
-      "name": "Combatant Béni",
-      "description": "<p>Vous apprenez deux @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj#cantrip]{Sorts mineur de Clerc} de votre choix. <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGuidance00]{Guidance}</em> et <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSacredFlam]{Sacred Flame}</em> sont recommandés. Les Sorts mineur choisis comptent comme des sorts de Paladin pour vous, et votre Charisme est votre capacité de lancement de sorts pour eux. Chaque fois que vous gagnez un niveau de Paladin, vous pouvez remplacer l'un de ces Sorts mineur par un autre Sort mineur de Clerc.</p>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score de Force ou de Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Vitesse d'Escalade.</strong> Vous gagnez une vitesse d'escalade égale à votre Vitesse.</p><p><strong>Redressement.</strong> Lorsque vous êtes en position &amp;Reference[Prone]{Couchée}, vous pouvez vous redresser en utilisant seulement 1,5 mètre de mouvement.</p><p><strong>Saut.</strong> Vous pouvez effectuer un &amp;Reference[Long Jump]{Saut en Longueur} ou un &amp;Reference[High Jump]{Saut en Hauteur} en course après seulement 1,5 mètre de déplacement.</p><section id=\"secret-HwMnjjLPfn97FUqL\" class=\"secret\"><p><strong>Note de Foundry</strong></p><p>Ce don n'automatise pas les effets. Vous pouvez ajouter votre Vitesse d'Escalade en activant le mode \"Édition\" de votre fiche et en cliquant sur l'icône \"Engrenage\" au-dessus de \"Marche\" (juste au-dessus de votre barre de Points de Vie).</p></section>",
+      "requirements": "Force ou Dextérité 13 ou plus"
     },
     "Blind Fighting": {
       "name": "Combat en aveugle",
@@ -71,7 +55,8 @@
     },
     "Boon of Combat Prowess": {
       "name": "Faveur de prouesse martiale",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez un score de caractéristique de votre choix de 1, jusqu'à un maximum de 30.</p><p><strong>Visée Imparable.</strong> Lorsque vous manquez une attaque, vous pouvez toucher à la place. Une fois que vous utilisez cet avantage, vous ne pouvez plus l'utiliser avant le début de votre prochain tour.</p>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez un score de caractéristique de votre choix de 1, jusqu'à un maximum de 30.</p><p><strong>Visée Imparable.</strong> Lorsque vous manquez une attaque, vous pouvez toucher à la place. Une fois que vous utilisez cet avantage, vous ne pouvez plus l'utiliser avant le début de votre prochain tour.</p>",
+      "requirements": "Niveau 19"
     },
     "Boon of Dimensional Travel": {
       "name": "Faveur de déplacement dimensionnel",
@@ -79,9 +64,11 @@
       "activities": {
         "Teleport": {
           "name": "Téléportation",
-          "condition": "Immédiatement après que vous ayez effectué l'action Attaquer"
+          "condition": "Immédiatement après que vous ayez effectué l'action Attaquer",
+          "target": "espace inoccupé"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of Energy Resistance": {
       "name": "Faveur de Résistance aux énergies",
@@ -95,6 +82,14 @@
           "Energy Redirection": {
             "name": "Redirection d'Énergie"
           }
+        },
+        "vjZUyHXkFxNgcvoS": {
+          "name": "Choisir des résistances",
+          "condition": "Quand vous terminez un repos long"
+        },
+        "gAfgFNKzMbpNdfae": {
+          "name": "Redirection d’énergie",
+          "target": "n’est pas derrière un abri total"
         }
       },
       "effects": {
@@ -125,7 +120,8 @@
         "Thunder: Boon of Energy Resistance": {
           "name": "Faveur de Résistance à l'Énergie : Foudre"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of Fate": {
       "name": "Faveur du destin",
@@ -136,7 +132,8 @@
           "roll": "Bonus/Pénalité",
           "condition": "Lorsque vous ou une autre créature dans un rayon de 18 mètres réussissez ou échouez à un test de D20"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of Fortitude": {
       "name": "Faveur de vigeur",
@@ -151,11 +148,13 @@
         "Boon of Fortitude": {
           "name": "Faveur de vigeur"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of Irresistible Offense": {
       "name": "Faveur d'attaque Irrésistible",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score de Force ou de Dextérité de 1, jusqu'à un maximum de 30.</p><p><strong>Ignorer les Défenses.</strong> Les dégâts de type Contondant, Perforant et Tranchant que vous infligez ignorent toujours les Résistances.</p><p><strong>Coup Dévastateur.</strong> Lorsque vous obtenez un 20 sur le dé pour un jet d'attaque, vous pouvez infliger des dégâts supplémentaires à la cible égaux au score de caractéristique augmenté par ce don. Le type de ces dégâts supplémentaires est le même que celui de l'attaque.</p><section id=\"secret-B9D2nT6vBjWr9JMV\" class=\"secret\"><p><strong>Note de Foundry</strong></p><p>Les effets de ce don ne sont pas automatisés. Les dégâts supplémentaires peuvent être ajoutés dans le champ de Bonus Situationnel de la boîte de dialogue du jet de dégâts.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score de Force ou de Dextérité de 1, jusqu'à un maximum de 30.</p><p><strong>Ignorer les Défenses.</strong> Les dégâts de type Contondant, Perforant et Tranchant que vous infligez ignorent toujours les Résistances.</p><p><strong>Coup Dévastateur.</strong> Lorsque vous obtenez un 20 sur le dé pour un jet d'attaque, vous pouvez infliger des dégâts supplémentaires à la cible égaux au score de caractéristique augmenté par ce don. Le type de ces dégâts supplémentaires est le même que celui de l'attaque.</p><section id=\"secret-B9D2nT6vBjWr9JMV\" class=\"secret\"><p><strong>Note de Foundry</strong></p><p>Les effets de ce don ne sont pas automatisés. Les dégâts supplémentaires peuvent être ajoutés dans le champ de Bonus Situationnel de la boîte de dialogue du jet de dégâts.</p></section>",
+      "requirements": "Niveau 19"
     },
     "Boon of Recovery": {
       "name": "Faveur de récupération",
@@ -168,7 +167,8 @@
         "Recover Vitality": {
           "name": "Récupérer la Vitalité"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of Skill": {
       "name": "Faveur de compétence",
@@ -177,7 +177,16 @@
         "All-Around Adept": {
           "name": "Adepte polyvalent"
         }
-      }
+      },
+      "advancement": {
+        "LYGJGBlup1cdu94X": {
+          "name": "Polyvalence"
+        },
+        "kPctelXOZvdHkoMv": {
+          "name": "Expertise"
+        }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of Speed": {
       "name": "Faveur de vitesse",
@@ -185,6 +194,13 @@
       "effects": {
         "Boon of Speed": {
           "name": "Faveur de Vitesse"
+        }
+      },
+      "requirements": "Niveau 19",
+      "activities": {
+        "MD9GSkARB6OaFYhq": {
+          "name": "Roi de l’évasion",
+          "chatFlavor": "Se désengager et mettre fin à la lutte"
         }
       }
     },
@@ -197,7 +213,8 @@
           "roll": "Lancer",
           "condition": "Chaque fois que vous lancez un sort avec un emplacement de sort de niveau 1 à 4"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of Truesight": {
       "name": "Faveur de vision lucide",
@@ -206,7 +223,8 @@
         "Boon of Truesight": {
           "name": "Faveur de vision lucide"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Boon of the Night Spirit": {
       "name": "Faveur de l'esprit nocturne",
@@ -223,7 +241,8 @@
         "Merged with Shadows": {
           "name": "Fusionné avec les Ombres"
         }
-      }
+      },
+      "requirements": "Niveau 19"
     },
     "Charger": {
       "name": "Expert de la charge",
@@ -233,7 +252,8 @@
           "name": "Attaque en Charge",
           "condition": "Si vous vous déplacez d'au moins 3 mètres en ligne droite immédiatement avant de frapper une créature avec une attaque de mêlée"
         }
-      }
+      },
+      "requirements": "Force ou Dextérité 13 ou plus"
     },
     "Chef": {
       "name": "Chef cuisinier",
@@ -241,7 +261,8 @@
       "activities": {
         "Replenishing Meal": {
           "name": "Repas Régénérant",
-          "condition": "Dans le cadre d'un Repos Court"
+          "condition": "Dans le cadre d'un Repos Court",
+          "target": "qui a consommé la nourriture"
         },
         "Bolstering Treats": {
           "name": "Friandises Revigorantes"
@@ -253,11 +274,18 @@
     },
     "Crafter": {
       "name": "Artisan",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Compétence avec des outils.</strong> Vous gagnez la maîtrise de trois outils d'artisan différents de votre choix dans la table de fabrication rapide.</p><p><strong>Réduction.</strong> Lorsque vous achetez un objet non magique, vous recevez une réduction de 20 %.</p><p><strong>Fabrication rapide.</strong> Lorsque vous terminez un repos long, vous pouvez fabriquer un équipement de la table de fabrication rapide, à condition de posséder les outils d'artisan associés à cet objet et d'être compétent avec ces outils. L'objet dure jusqu'à ce que vous terminiez un autre repos long, après quoi il se désagrège.</p><table><caption>Fabrication rapide</caption><thead><tr><td>Outils d’artisan</td><td>Équipement fabriqué</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCarpenters]{Outils de charpentier}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLadder00000]{Échelle}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{Torche}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulLeatherwor]{Outils de travailleur du cuir}</td><td>Étui, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Bourse}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulMasonsTool]{Outils de maçon}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlockandTac]{Poulie et bloc}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulPottersToo]{Outils de potier}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagJug00000000]{Cruche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampe}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulSmithsTool]{Outils de forgeron}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{Billes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBucket00000]{Seau}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{Chausse-trapes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagGrapplingHo]{Crochet de grappin}, @UUID[Compendium.dnd5e.items.Item.M8xM8BLK4tpUayEE]{Pot en fer}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulTinkersToo]{Outils de bricoleur}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{Cloche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagShovel00000]{Pelle}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Boîte d'allumettes}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulWeaversToo]{Outils de tisserand}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBasket00000]{Panier}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corde}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagNet00000000]{Filet}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTent0000000]{Tente}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulWoodcarver]{Outils de sculpteur sur bois}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000]{Gourdin}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0]{Gros gourdin}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bâton}</td></tr></tbody></table><section class=\"secret\" id=\"secret-0xMSDuPkDWUc959m\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique ne donne pas automatiquement la maîtrise. Vous pouvez activer le mode \"Édition\" dans l'onglet \"Détails\" de votre feuille de personnage et cliquer sur l'icône en forme de rouage à côté de \"Outils\" sous vos compétences pour choisir vos maîtrises d'outils.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Compétence avec des outils.</strong> Vous gagnez la maîtrise de trois outils d'artisan différents de votre choix dans la table de fabrication rapide.</p><p><strong>Réduction.</strong> Lorsque vous achetez un objet non magique, vous recevez une réduction de 20 %.</p><p><strong>Fabrication rapide.</strong> Lorsque vous terminez un repos long, vous pouvez fabriquer un équipement de la table de fabrication rapide, à condition de posséder les outils d'artisan associés à cet objet et d'être compétent avec ces outils. L'objet dure jusqu'à ce que vous terminiez un autre repos long, après quoi il se désagrège.</p><table><caption>Fabrication rapide</caption><thead><tr><td>Outils d’artisan</td><td>Équipement fabriqué</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCarpenters]{Outils de charpentier}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLadder00000]{Échelle}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{Torche}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulLeatherwor]{Outils de travailleur du cuir}</td><td>Étui, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Bourse}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulMasonsTool]{Outils de maçon}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlockandTac]{Poulie et bloc}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulPottersToo]{Outils de potier}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagJug00000000]{Cruche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampe}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulSmithsTool]{Outils de forgeron}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{Billes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBucket00000]{Seau}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{Chausse-trapes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagGrapplingHo]{Crochet de grappin}, @UUID[Compendium.dnd5e.items.Item.M8xM8BLK4tpUayEE]{Pot en fer}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulTinkersToo]{Outils de bricoleur}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{Cloche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagShovel00000]{Pelle}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Boîte d'allumettes}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulWeaversToo]{Outils de tisserand}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBasket00000]{Panier}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corde}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagNet00000000]{Filet}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTent0000000]{Tente}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulWoodcarver]{Outils de sculpteur sur bois}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000]{Gourdin}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0]{Gros gourdin}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bâton}</td></tr></tbody></table><section class=\"secret\" id=\"secret-0xMSDuPkDWUc959m\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique ne donne pas automatiquement la maîtrise. Vous pouvez activer le mode \"Édition\" dans l'onglet \"Détails\" de votre feuille de personnage et cliquer sur l'icône en forme de rouage à côté de \"Outils\" sous vos compétences pour choisir vos maîtrises d'outils.</p></section>",
+      "advancement": {
+        "8pm3HRuP68mTqdYt": {
+          "name": "Maîtrise d’outil",
+          "hint": "Vous gagnez la maîtrise de trois outils d’artisan différents de votre choix dans la table de fabrication rapide."
+        }
+      }
     },
     "Crossbow Expert": {
       "name": "Maître-arbalétier",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation des scores de caractéristiques.</strong> Augmentez votre score de Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Ignorer le rechargement.</strong> Vous ignorez la propriété de Rechargement de l’arbalète de poing, de l'arbalète lourde et de l'arbalète légère. Si vous en tenez une, vous pouvez y charger un projectile même si vous n'avez pas de main libre.</p><p><strong>Tir en mêlée.</strong> Être à moins de 1,50 m d'un ennemi n'impose pas de désavantage à vos jets d'attaque avec les arbalètes.</p><p><strong>Combat à deux armes.</strong> Lorsque vous effectuez l'attaque supplémentaire de la propriété Légère, vous pouvez ajouter votre modificateur de caractéristique aux dégâts de l'attaque supplémentaire si celle-ci est effectuée avec une arbalète ayant la propriété Légère et que vous n’ajoutez pas déjà ce modificateur aux dégâts.</p><section id=\"secret-JbCLp7Ez3Fn6zaVJ\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Les dégâts supplémentaires pour le combat à deux armes ne sont pas appliqués automatiquement, mais peuvent être ajoutés au Bonus Situationnel dans la boîte de dialogue des jets de dégâts normaux.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation des scores de caractéristiques.</strong> Augmentez votre score de Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Ignorer le rechargement.</strong> Vous ignorez la propriété de Rechargement de l’arbalète de poing, de l'arbalète lourde et de l'arbalète légère. Si vous en tenez une, vous pouvez y charger un projectile même si vous n'avez pas de main libre.</p><p><strong>Tir en mêlée.</strong> Être à moins de 1,50 m d'un ennemi n'impose pas de désavantage à vos jets d'attaque avec les arbalètes.</p><p><strong>Combat à deux armes.</strong> Lorsque vous effectuez l'attaque supplémentaire de la propriété Légère, vous pouvez ajouter votre modificateur de caractéristique aux dégâts de l'attaque supplémentaire si celle-ci est effectuée avec une arbalète ayant la propriété Légère et que vous n’ajoutez pas déjà ce modificateur aux dégâts.</p><section id=\"secret-JbCLp7Ez3Fn6zaVJ\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Les dégâts supplémentaires pour le combat à deux armes ne sont pas appliqués automatiquement, mais peuvent être ajoutés au Bonus Situationnel dans la boîte de dialogue des jets de dégâts normaux.</p></section>",
+      "requirements": "Dextérité 13 ou plus"
     },
     "Crusher": {
       "name": "Broyeur",
@@ -270,10 +298,10 @@
     },
     "Defense": {
       "name": "Défense",
-      "description": "<p><em>(Prerequisite: Fighting Style Feature)</em></p><p>While you’re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.</p><section id=\"secret-y8skH0HHunT4I5NR\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which provides the Armor Class bonus. Disable it when you are not wearing armor.</p></section>",
+      "description": "<p><em>(Prérequis : aptitude Style de combat)</em></p><p>Lorsque vous portez une armure légère, intermédiaire ou lourde, vous gagnez un bonus de +1 à la classe d’armure.</p><section id=\"secret-y8skH0HHunT4I5NR\" class=\"secret\"><p><strong>Note de Foundry</strong></p><p>Cette aptitude comprend un effet actif qui confère le bonus à la classe d’armure. Désactivez-le lorsque vous ne portez pas d’armure.</p></section>",
       "effects": {
         "Defense": {
-          "name": "Defense"
+          "name": "Défense"
         }
       }
     },
@@ -289,15 +317,18 @@
         "Defensive Duelist": {
           "name": "Dueliste défensif"
         }
-      }
-    },
-    "Druidic Warrior": {
-      "name": "Combattant druidique",
-      "description": "<p>Vous apprenez deux @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{sorts mineurs de druide} de votre choix. @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGuidance00]{Assistance} et @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplStarryWisp]{Poussière d'étoile} sont recommandées. Les sorts mineurs choisis sont considérés pour vous comme des sorts de Rôdeur, et la Sagesse est la caractéristique d'incantation associée. Chaque fois que vous recevez un niveau de Rôdeur, vous pouvez remplacer l'un de ces sorts mineurs par un autre sort mineur de Druide.</p>"
+      },
+      "requirements": "Dextérité 13 ou plus"
     },
     "Dual Wielder": {
       "name": "Combattant à deux armes",
-      "description": "<p>Vous bénéficiez des avantages suivants.</p><p><strong>Augmentation de score de caractéristique.</strong> Augmentez votre score de Force ou de Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Maniement amélioré des deux armes.</strong> Lorsque vous effectuez l'action d'Attaque à votre tour et attaquez avec une arme ayant la propriété Légère, vous pouvez effectuer une attaque supplémentaire en tant qu'Action Bonus plus tard dans le même tour avec une arme différente, qui doit être une arme de mêlée ne possédant pas la propriété À deux mains. Vous n'ajoutez pas votre modificateur de caractéristique aux dégâts de l'attaque supplémentaire, sauf si ce modificateur est négatif.</p><p><strong>Prise rapide.</strong> Vous pouvez dégainer ou ranger deux armes sans la propriété À deux mains dans les situations où vous seriez normalement limité à une seule arme.</p><section id=\"secret-EJIyTsTmMlxQDh6V\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Le retrait de votre modificateur de caractéristique n'est pas automatisé. Vous pouvez le soustraire dans le champ de Bonus Situationnel de la boîte de dialogue de jet de dégâts.</p></section>"
+      "description": "<p>Vous bénéficiez des avantages suivants.</p><p><strong>Augmentation de score de caractéristique.</strong> Augmentez votre score de Force ou de Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Maniement amélioré des deux armes.</strong> Lorsque vous effectuez l'action d'Attaque à votre tour et attaquez avec une arme ayant la propriété Légère, vous pouvez effectuer une attaque supplémentaire en tant qu'Action Bonus plus tard dans le même tour avec une arme différente, qui doit être une arme de mêlée ne possédant pas la propriété À deux mains. Vous n'ajoutez pas votre modificateur de caractéristique aux dégâts de l'attaque supplémentaire, sauf si ce modificateur est négatif.</p><p><strong>Prise rapide.</strong> Vous pouvez dégainer ou ranger deux armes sans la propriété À deux mains dans les situations où vous seriez normalement limité à une seule arme.</p><section id=\"secret-EJIyTsTmMlxQDh6V\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Le retrait de votre modificateur de caractéristique n'est pas automatisé. Vous pouvez le soustraire dans le champ de Bonus Situationnel de la boîte de dialogue de jet de dégâts.</p></section>",
+      "requirements": "Force ou Dextérité 13 ou plus",
+      "effects": {
+        "hT5OGdASpY1SSkSo": {
+          "name": "Combat à deux armes amélioré"
+        }
+      }
     },
     "Dueling": {
       "name": "Duel",
@@ -318,19 +349,37 @@
         "Speedy Recovery (Smallest Die)": {
           "name": "Récupération Rapide (Plus Petit Dé)"
         }
+      },
+      "effects": {
+        "uOQMhHnfnkPmBmTt": {
+          "name": "Endurant",
+          "description": "<p>Vous avez l’avantage aux jets de sauvegarde contre la mort.</p>"
+        }
       }
     },
     "Elemental Adept": {
       "name": "Adepte élémentaire",
-      "description": "<p>Vous bénéficiez des avantages suivants.</p><p><strong>Augmentation de score de caractéristique.</strong> Augmentez votre score d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise de l'énergie.</strong> Choisissez l'un des types de dégâts suivants : Acide, Froid, Feu, Foudre ou Tonnerre. Les sorts que vous lancez ignorent la résistance aux dégâts du type choisi. De plus, lorsque vous lancez un sort qui inflige des dégâts de ce type, vous pouvez traiter tout 1 sur un dé de dégâts comme un 2.</p><p><strong>Répétable.</strong> Vous pouvez choisir cet exploit plusieurs fois, mais vous devez sélectionner un type de dégâts différent pour Maîtrise de l'énergie à chaque fois.</p><section id=\"secret-9zhg6kpDIUc84DCG\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Les effets de cet exploit ne sont pas automatisés.</p></section>"
+      "description": "<p>Vous bénéficiez des avantages suivants.</p><p><strong>Augmentation de score de caractéristique.</strong> Augmentez votre score d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise de l'énergie.</strong> Choisissez l'un des types de dégâts suivants : Acide, Froid, Feu, Foudre ou Tonnerre. Les sorts que vous lancez ignorent la résistance aux dégâts du type choisi. De plus, lorsque vous lancez un sort qui inflige des dégâts de ce type, vous pouvez traiter tout 1 sur un dé de dégâts comme un 2.</p><p><strong>Répétable.</strong> Vous pouvez choisir cet exploit plusieurs fois, mais vous devez sélectionner un type de dégâts différent pour Maîtrise de l'énergie à chaque fois.</p><section id=\"secret-9zhg6kpDIUc84DCG\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Les effets de cet exploit ne sont pas automatisés.</p></section>",
+      "requirements": "Incantation ou Magie de pacte"
     },
     "Fey-Touched": {
       "name": "Affinité féerique",
-      "description": "<p>Votre exposition à la magie de la Féérie vous confère les avantages suivants.</p><p><strong>Augmentation de score de caractéristique.</strong> Augmentez votre score d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Magie de Féérie.</strong> Choisissez un sort de niveau 1 de l'école de Divination ou d'Enchantement. Vous avez toujours ce sort ainsi que le sort @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Pas brumeux} préparés. Vous pouvez lancer chacun de ces sorts sans utiliser d'emplacement de sort. Une fois que vous avez lancé l'un de ces sorts de cette manière, vous ne pouvez plus le lancer de cette façon avant d'avoir terminé un repos long. Vous pouvez également lancer ces sorts en utilisant les emplacements de sorts de niveau approprié. La caractéristique de lancement des sorts est celle augmentée par cet exploit.</p><section class=\"secret\" id=\"secret-O8kxBQYKdt4eFJIV\"><p><strong>Note Foundry</strong></p><p>Les sorts devront être configurés manuellement après avoir été ajoutés à votre feuille pour configurer la caractéristique de lancement et ajouter l'utilisation gratuite.</p></section>"
+      "description": "<p>Votre exposition à la magie de la Féérie vous confère les avantages suivants.</p><p><strong>Augmentation de score de caractéristique.</strong> Augmentez votre score d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Magie de Féérie.</strong> Choisissez un sort de niveau 1 de l'école de Divination ou d'Enchantement. Vous avez toujours ce sort ainsi que le sort @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Pas brumeux} préparés. Vous pouvez lancer chacun de ces sorts sans utiliser d'emplacement de sort. Une fois que vous avez lancé l'un de ces sorts de cette manière, vous ne pouvez plus le lancer de cette façon avant d'avoir terminé un repos long. Vous pouvez également lancer ces sorts en utilisant les emplacements de sorts de niveau approprié. La caractéristique de lancement des sorts est celle augmentée par cet exploit.</p><section class=\"secret\" id=\"secret-O8kxBQYKdt4eFJIV\"><p><strong>Note Foundry</strong></p><p>Les sorts devront être configurés manuellement après avoir été ajoutés à votre feuille pour configurer la caractéristique de lancement et ajouter l'utilisation gratuite.</p></section>",
+      "advancement": {
+        "zNWhwvlkJN4NAGL1": {
+          "name": "Magie féerique",
+          "hint": "<p>Choisissez un sort de niveau 1 de l’école de <strong>Divination</strong> ou d’<strong>Enchantement</strong>.</p><p>Utilisez comme caractéristique d’incantation celle que ce don a augmentée.</p>"
+        },
+        "ZRKPkQ5ax9etQ1rH": {
+          "name": "Magie féerique",
+          "hint": "<p>Utilisez comme caractéristique d’incantation celle que ce don a augmentée.</p>"
+        }
+      }
     },
     "Grappler": {
       "name": "Empoigneur",
-      "description": "<p>Vous bénéficiez des avantages suivants.</p><p><strong>Augmentation de caractéristique.</strong> AAugmentez votre Force ou Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Frappe et empoignade.</strong> Lorsque vous touchez une créature avec une Frappe à mains nues lors de votre action Attaque pendant votre tour, vous pouvez utiliser à la fois les options Dégâts et Lutte. Vous ne pouvez utiliser cet avantage qu'une fois par tour.</p><p><strong>Attaque avec Avantage.</strong> Vous bénéficiez d'un Avantage aux jets d'attaque contre une créature que vous &amp;Reference[Grappled].</p><p><strong>Lutteur rapide.</strong> Vous n'avez pas besoin de dépenser un mouvement supplémentaire pour déplacer une créature que vous agrippez si celle-ci est de votre taille ou plus petite.</p><section class=\"secret\" id=\"secret-LAjjGo55LPacAy8v\"><p><strong>Note Foundry</strong></p><p>L'avantage n'est pas automatisé.</p></section>"
+      "description": "<p>Vous bénéficiez des avantages suivants.</p><p><strong>Augmentation de caractéristique.</strong> AAugmentez votre Force ou Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Frappe et empoignade.</strong> Lorsque vous touchez une créature avec une Frappe à mains nues lors de votre action Attaque pendant votre tour, vous pouvez utiliser à la fois les options Dégâts et Lutte. Vous ne pouvez utiliser cet avantage qu'une fois par tour.</p><p><strong>Attaque avec Avantage.</strong> Vous bénéficiez d'un Avantage aux jets d'attaque contre une créature que vous &amp;Reference[Grappled].</p><p><strong>Lutteur rapide.</strong> Vous n'avez pas besoin de dépenser un mouvement supplémentaire pour déplacer une créature que vous agrippez si celle-ci est de votre taille ou plus petite.</p><section class=\"secret\" id=\"secret-LAjjGo55LPacAy8v\"><p><strong>Note Foundry</strong></p><p>L'avantage n'est pas automatisé.</p></section>",
+      "requirements": "Force ou Dextérité 13 ou plus"
     },
     "Great Weapon Fighting": {
       "name": "Arme à deux mains",
@@ -344,7 +393,8 @@
           "name": "Dégâts d'Arme Légère",
           "condition": "Lorsque vous touchez une créature avec une arme ayant la propriété Lourd dans le cadre de l'action Attaque durant votre tour"
         }
-      }
+      },
+      "requirements": "Force 13 ou plus"
     },
     "Healer": {
       "name": "Guérisseur",
@@ -371,7 +421,13 @@
         "Heavily Armored": {
           "name": "Protection lourde"
         }
-      }
+      },
+      "advancement": {
+        "PNtCnnxBtuwtyBgw": {
+          "name": "Formation aux armures"
+        }
+      },
+      "requirements": "Formation aux armures intermédiaires"
     },
     "Heavy Armor Master": {
       "name": "Maître des armures lourdes",
@@ -380,7 +436,8 @@
         "Heavy Armor Master": {
           "name": "Maître des armures lourdes"
         }
-      }
+      },
+      "requirements": "Formation aux armures lourdes"
     },
     "Inspiring Leader": {
       "name": "Figure de proue",
@@ -394,7 +451,8 @@
           "name": "Inspire par le Charisme",
           "condition": "Lorsque vous terminez un Repos Court ou Long"
         }
-      }
+      },
+      "requirements": "Sagesse ou Charisme 13 ou plus"
     },
     "Interception": {
       "name": "Interception",
@@ -408,7 +466,14 @@
     },
     "Keen Mind": {
       "name": "Esprit afutté",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score d'Intelligence de 1, jusqu'à un maximum de 20.</p><p><strong>Connaissance du Savoir.</strong> Choisissez une compétence parmi les suivantes : Arcane, Histoire, Investigation, Nature ou Religion. Si vous n'êtes pas compétent dans cette compétence, vous le devenez, et si vous l'êtes déjà, vous obtenez l'Expertise dans cette compétence.</p><p><strong>Étude Rapide.</strong> Vous pouvez entreprendre l'action d'Étudier en tant qu'Action Bonus.</p><section class=\"secret\" id=\"secret-aYFftTTqUBTDay7m\"><p><strong>Note Foundry</strong></p><p>Cette fonctionnalité n'accorde pas automatiquement la compétence ou l'Expertise. Activez le mode \"Modifier\" sur votre fiche et cliquez sur le cercle à côté de la compétence pour appliquer la compétence ou l'Expertise si nécessaire.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score d'Intelligence de 1, jusqu'à un maximum de 20.</p><p><strong>Connaissance du Savoir.</strong> Choisissez une compétence parmi les suivantes : Arcane, Histoire, Investigation, Nature ou Religion. Si vous n'êtes pas compétent dans cette compétence, vous le devenez, et si vous l'êtes déjà, vous obtenez l'Expertise dans cette compétence.</p><p><strong>Étude Rapide.</strong> Vous pouvez entreprendre l'action d'Étudier en tant qu'Action Bonus.</p><section class=\"secret\" id=\"secret-aYFftTTqUBTDay7m\"><p><strong>Note Foundry</strong></p><p>Cette fonctionnalité n'accorde pas automatiquement la compétence ou l'Expertise. Activez le mode \"Modifier\" sur votre fiche et cliquez sur le cercle à côté de la compétence pour appliquer la compétence ou l'Expertise si nécessaire.</p></section>",
+      "advancement": {
+        "iGGq91v7jfRK9k2M": {
+          "name": "Connaissances érudites",
+          "hint": "Choisissez l’une des compétences suivantes : Arcanes, Histoire, Investigation, Nature ou Religion. Si vous ne la maîtrisez pas, vous en gagnez la maîtrise. Si vous la maîtrisez déjà, vous y gagnez l’expertise."
+        }
+      },
+      "requirements": "Intelligence 13 ou plus"
     },
     "Lightly Armored": {
       "name": "Protection légère",
@@ -416,6 +481,11 @@
       "effects": {
         "Lightly Armored": {
           "name": "Protection légère"
+        }
+      },
+      "advancement": {
+        "pm3lYpFaUavxpPD7": {
+          "name": "Formation aux armures"
         }
       }
     },
@@ -445,7 +515,16 @@
     },
     "Magic Initiate": {
       "name": "Initié à la magie",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Deux Sorts mineur.</strong> Vous apprenez deux tours de magie de votre choix parmi les listes de sorts de Clerc, Druide ou Magicien. L'Intelligence, la Sagesse ou le Charisme est votre caractéristique pour ces sorts (choisissez lors de la sélection de ce don).</p><p><strong>Sort de Niveau 1.</strong> Choisissez un sort de niveau 1 dans la même liste que celle sélectionnée pour vos tours de magie. Vous l’avez toujours préparé. Vous pouvez le lancer une fois sans utiliser d’emplacement de sort, et regagnez cette capacité après un repos long. Vous pouvez également le lancer en utilisant vos emplacements de sort.</p><p><strong>Changement de Sort.</strong> À chaque niveau, vous pouvez remplacer un des sorts choisis par un sort de même niveau de la liste sélectionnée.</p><p><strong>Répétable.</strong> Vous pouvez prendre ce don plus d’une fois, mais vous devez choisir une liste de sorts différente chaque fois.</p><section id=\"secret-7JQCSgnGrtu9huzf\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Les sorts doivent être ajoutés manuellement à votre feuille avec les modifications nécessaires.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Deux Sorts mineur.</strong> Vous apprenez deux tours de magie de votre choix parmi les listes de sorts de Clerc, Druide ou Magicien. L'Intelligence, la Sagesse ou le Charisme est votre caractéristique pour ces sorts (choisissez lors de la sélection de ce don).</p><p><strong>Sort de Niveau 1.</strong> Choisissez un sort de niveau 1 dans la même liste que celle sélectionnée pour vos tours de magie. Vous l’avez toujours préparé. Vous pouvez le lancer une fois sans utiliser d’emplacement de sort, et regagnez cette capacité après un repos long. Vous pouvez également le lancer en utilisant vos emplacements de sort.</p><p><strong>Changement de Sort.</strong> À chaque niveau, vous pouvez remplacer un des sorts choisis par un sort de même niveau de la liste sélectionnée.</p><p><strong>Répétable.</strong> Vous pouvez prendre ce don plus d’une fois, mais vous devez choisir une liste de sorts différente chaque fois.</p><section id=\"secret-7JQCSgnGrtu9huzf\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Les sorts doivent être ajoutés manuellement à votre feuille avec les modifications nécessaires.</p></section>",
+      "advancement": {
+        "OlzvoIg9FZ3KOXF8": {
+          "name": "Apprendre deux sorts mineurs"
+        },
+        "Nr0uCb3NpIDgYdAj": {
+          "name": "Sort de niveau 1",
+          "hint": "<p>Choisissez un sort de niveau 1 dans la même liste que les sorts mineurs choisis et utilisez la même caractéristique d’incantation.</p>"
+        }
+      }
     },
     "Martial Weapon Training": {
       "name": "Formation aux armes de guerre",
@@ -453,6 +532,11 @@
       "effects": {
         "Martial Weapon Training": {
           "name": "Formation aux armes de guerre"
+        }
+      },
+      "advancement": {
+        "2WbhyYkqyaAoXNR8": {
+          "name": "Maîtrise d’arme"
         }
       }
     },
@@ -463,7 +547,8 @@
         "Medium Armor Master": {
           "name": "Maître des armures intermédiaires"
         }
-      }
+      },
+      "requirements": "Formation aux armures intermédiaires"
     },
     "Moderately Armored": {
       "name": "Protection intermédiaire",
@@ -472,7 +557,13 @@
         "Moderately Armored": {
           "name": "Protection intermédiaire"
         }
-      }
+      },
+      "advancement": {
+        "8fX3ZiTsFBRoa9Np": {
+          "name": "Formation aux armures"
+        }
+      },
+      "requirements": "Formation aux armures légères"
     },
     "Mounted Combatant": {
       "name": "Combatant Monté",
@@ -480,11 +571,24 @@
     },
     "Musician": {
       "name": "Musicien",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Entraînement d'Instrument.</strong> Vous gagnez la maîtrise de trois instruments de musique au choix.</p><p><strong>Chanson Encourageante.</strong> En terminant un repos court ou long, vous pouvez jouer une chanson avec un instrument de musique maîtrisé et accorder l’Inspiration Héroïque aux alliés qui entendent. Vous pouvez affecter un nombre d’alliés égal à votre bonus de maîtrise.</p><section id=\"secret-HOpzCuYplOBgNgcP\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Cette fonctionnalité ne fournit pas automatiquement les maîtrises. Activez le mode \"Modifier\" dans l'onglet \"Détails\" de votre feuille et cliquez sur l’engrenage à côté de \"Outils\" sous vos compétences pour choisir les maîtrises d’instruments de musique.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Entraînement d'Instrument.</strong> Vous gagnez la maîtrise de trois instruments de musique au choix.</p><p><strong>Chanson Encourageante.</strong> En terminant un repos court ou long, vous pouvez jouer une chanson avec un instrument de musique maîtrisé et accorder l’Inspiration Héroïque aux alliés qui entendent. Vous pouvez affecter un nombre d’alliés égal à votre bonus de maîtrise.</p><section id=\"secret-HOpzCuYplOBgNgcP\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Cette fonctionnalité ne fournit pas automatiquement les maîtrises. Activez le mode \"Modifier\" dans l'onglet \"Détails\" de votre feuille et cliquez sur l’engrenage à côté de \"Outils\" sous vos compétences pour choisir les maîtrises d’instruments de musique.</p></section>",
+      "advancement": {
+        "vqXV4AFAJErhI7NA": {
+          "name": "Maîtrise des instruments",
+          "hint": "Vous gagnez la maîtrise de trois instruments de musique de votre choix."
+        }
+      }
     },
     "Observant": {
       "name": "Observateur",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score d'Intelligence ou de Sagesse de 1, jusqu'à un maximum de 20.</p><p><strong>Observateur Aiguisé.</strong> Choisissez une compétence : Perspicacité, Investigation ou Perception. Si vous n'êtes pas compétent, vous le devenez, sinon vous obtenez l'Expertise.</p><p><strong>Recherche Rapide.</strong> Vous pouvez entreprendre l'action de Recherche en tant qu'Action Bonus.</p><section class=\"secret\" id=\"secret-IMoiPOhK6xpsA6s8\"><p><strong>Note Foundry</strong></p><p>Cette fonctionnalité ne fournit pas automatiquement la compétence ou l'Expertise. Activez le mode \"Modifier\" et cliquez sur le cercle de la compétence pour appliquer.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre score d'Intelligence ou de Sagesse de 1, jusqu'à un maximum de 20.</p><p><strong>Observateur Aiguisé.</strong> Choisissez une compétence : Perspicacité, Investigation ou Perception. Si vous n'êtes pas compétent, vous le devenez, sinon vous obtenez l'Expertise.</p><p><strong>Recherche Rapide.</strong> Vous pouvez entreprendre l'action de Recherche en tant qu'Action Bonus.</p><section class=\"secret\" id=\"secret-IMoiPOhK6xpsA6s8\"><p><strong>Note Foundry</strong></p><p>Cette fonctionnalité ne fournit pas automatiquement la compétence ou l'Expertise. Activez le mode \"Modifier\" et cliquez sur le cercle de la compétence pour appliquer.</p></section>",
+      "advancement": {
+        "tCmFY1GiDJFwi0GH": {
+          "name": "Observateur attentif",
+          "hint": "Choisissez l’une des compétences suivantes : Intuition, Investigation ou Perception. Si vous ne la maîtrisez pas, vous en gagnez la maîtrise. Si vous la maîtrisez déjà, vous y gagnez l’expertise."
+        }
+      },
+      "requirements": "Intelligence ou Sagesse 13 ou plus"
     },
     "Piercer": {
       "name": "Perforateur",
@@ -536,7 +640,8 @@
         "Reactive Strike": {
           "name": "Frappe réactive"
         }
-      }
+      },
+      "requirements": "Force ou Dextérité 13 ou plus"
     },
     "Protection": {
       "name": "Protection",
@@ -549,22 +654,38 @@
       },
       "effects": {
         "Protected": {
-          "name": "Protégé"
+          "name": "Protégé",
+          "description": "<p>Vous imposez un désavantage au jet d’attaque déclencheur et à tous les autres jets d’attaque contre la cible jusqu’au début de votre prochain tour, si vous restez à 1,50 m ou moins d’elle.</p>"
         }
       }
     },
     "Resilient": {
       "name": "Résilient",
-      "description": "<p>Vous obtenez les avantages suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Choisissez une caractéristique dans laquelle vous n'avez pas de maîtrise en jet de sauvegarde. Augmentez la caractéristique choisie de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise des Jets de Sauvegarde.</strong> Vous obtenez la maîtrise des jets de sauvegarde de la caractéristique choisie.</p><section class=\"secret\" id=\"secret-dYKo82Z8YvKLGBKt\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique n'octroie pas automatiquement la maîtrise des jets de sauvegarde. Vous pouvez activer le mode \"Éditer\" pour votre fiche et cliquer sur l'engrenage à côté de la caractéristique pour activer la maîtrise des jets de sauvegarde.</p></section>"
+      "description": "<p>Vous obtenez les avantages suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Choisissez une caractéristique dans laquelle vous n'avez pas de maîtrise en jet de sauvegarde. Augmentez la caractéristique choisie de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise des Jets de Sauvegarde.</strong> Vous obtenez la maîtrise des jets de sauvegarde de la caractéristique choisie.</p><section class=\"secret\" id=\"secret-dYKo82Z8YvKLGBKt\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique n'octroie pas automatiquement la maîtrise des jets de sauvegarde. Vous pouvez activer le mode \"Éditer\" pour votre fiche et cliquer sur l'engrenage à côté de la caractéristique pour activer la maîtrise des jets de sauvegarde.</p></section>",
+      "advancement": {
+        "3HD4zhXVzWoIF8Wh": {
+          "hint": "Choisissez une caractéristique dont vous ne maîtrisez pas les jets de sauvegarde. Augmentez sa valeur de 1, jusqu’à un maximum de 20."
+        },
+        "vzjCGOEDyv6xQPbm": {
+          "name": "Maîtrise d’un jet de sauvegarde",
+          "hint": "Vous gagnez la maîtrise des jets de sauvegarde de la caractéristique que vous avez augmentée."
+        }
+      }
     },
     "Ritual Caster": {
       "name": "Magie rituelle",
       "description": "<p>Vous obtenez les avantages suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Intelligence, Sagesse ou Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Sorts de Rituel.</strong> Choisissez un nombre de sorts de niveau 1 égal à votre bonus de maîtrise (actuellement [[lookup @prof]]) ayant le tag Rituel. Vous avez toujours ces sorts préparés et vous pouvez les lancer en utilisant les emplacements de sorts dont vous disposez. La caractéristique d'incantation de ces sorts est la caractéristique augmentée par ce don. Chaque fois que votre bonus de maîtrise augmente, vous pouvez ajouter un sort de niveau 1 supplémentaire avec le tag Rituel aux sorts toujours préparés par cette caractéristique.</p><p><strong>Rituel Rapide.</strong> Avec cet avantage, vous pouvez lancer un sort de rituel que vous avez préparé en utilisant son temps d'incantation habituel, plutôt que le temps prolongé d'un rituel. Faire cela ne nécessite pas de case d'incantation. Une fois que vous avez utilisé ce bénéfice, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long.</p><section id=\"secret-k6S1sYFzUtw0k3RK\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Les sorts doivent être ajoutés manuellement avec les changements.</p><p>L'activité <strong>Rituel Rapide</strong> peut être utilisée pour suivre l'utilisation limitée entre deux repos longs.</p></section>",
       "activities": {
         "Fast Ritual Cast": {
-          "name": "Fast Ritual Cast"
+          "name": "Incantation rituelle rapide"
         }
-      }
+      },
+      "advancement": {
+        "7Zmp6HRm9RVEaY0l": {
+          "name": "Sorts rituels"
+        }
+      },
+      "requirements": "Intelligence, Sagesse ou Charisme 13 ou plus"
     },
     "Savage Attacker": {
       "name": "Sauvagerie martiale",
@@ -577,7 +698,8 @@
         "Halted": {
           "name": "Arrêté"
         }
-      }
+      },
+      "requirements": "Force ou Dextérité 13 ou plus"
     },
     "Shadow-Touched": {
       "name": "Affinité ombreuse",
@@ -589,11 +711,22 @@
         "Expend Invisibility's Use": {
           "name": "Dépenser l'Utilisation d'Invisibilité"
         }
+      },
+      "advancement": {
+        "Jen9skf5V5lHl9EE": {
+          "name": "Magie des ombres",
+          "hint": "<p>Utilisez comme caractéristique d’incantation celle que ce don a augmentée.</p>"
+        },
+        "zNWhwvlkJN4NAGL1": {
+          "name": "Magie des ombres",
+          "hint": "<p>Choisissez un sort de niveau 1 de l’école d’<strong>Illusion</strong> ou de <strong>Nécromancie</strong>.</p><p>Utilisez comme caractéristique d’incantation celle que ce don a augmentée.</p>"
+        }
       }
     },
     "Sharpshooter": {
       "name": "Tireur d'Élite",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Ignorer les Couvertures.</strong> Vos attaques à distance avec des armes ignorent la Moitié-Couvert et les Trois-Quarts-Couvert.</p><p><strong>Tir en Mêlée.</strong> Être à moins de 1,5 mètre d'un ennemi n'impose pas de Désavantage à vos jets d'attaque avec des armes à distance.</p><p><strong>Tirs à Longue Portée.</strong> Attaquer à longue portée n'impose pas de Désavantage à vos jets d'attaque avec des armes à distance.</p>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Ignorer les Couvertures.</strong> Vos attaques à distance avec des armes ignorent la Moitié-Couvert et les Trois-Quarts-Couvert.</p><p><strong>Tir en Mêlée.</strong> Être à moins de 1,5 mètre d'un ennemi n'impose pas de Désavantage à vos jets d'attaque avec des armes à distance.</p><p><strong>Tirs à Longue Portée.</strong> Attaquer à longue portée n'impose pas de Désavantage à vos jets d'attaque avec des armes à distance.</p>",
+      "requirements": "Dextérité 13 ou plus"
     },
     "Shield Master": {
       "name": "Maître des bouclier",
@@ -608,15 +741,32 @@
         "Shield Bashed": {
           "name": "Écrasé par le Bouclier"
         }
-      }
+      },
+      "requirements": "Formation au maniement des boucliers"
     },
     "Skill Expert": {
       "name": "Expert",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez une caractéristique de votre choix de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise d'une Compétence.</strong> Vous gagnez la maîtrise d'une compétence de votre choix.</p><p><strong>Expertise.</strong> Choisissez une compétence dans laquelle vous êtes compétent mais pour laquelle vous ne possédez pas d'Expertise. Vous obtenez l'Expertise dans cette compétence.</p><section class=\"secret\" id=\"secret-ulUPWBL6qcjwB3jp\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique ne confère pas automatiquement la compétence ou l'Expertise. Vous pouvez activer le mode \"Édition\" de votre fiche et cliquer sur le cercle à côté des compétences pour appliquer la compétence ou l'Expertise si nécessaire.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez une caractéristique de votre choix de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise d'une Compétence.</strong> Vous gagnez la maîtrise d'une compétence de votre choix.</p><p><strong>Expertise.</strong> Choisissez une compétence dans laquelle vous êtes compétent mais pour laquelle vous ne possédez pas d'Expertise. Vous obtenez l'Expertise dans cette compétence.</p><section class=\"secret\" id=\"secret-ulUPWBL6qcjwB3jp\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique ne confère pas automatiquement la compétence ou l'Expertise. Vous pouvez activer le mode \"Édition\" de votre fiche et cliquer sur le cercle à côté des compétences pour appliquer la compétence ou l'Expertise si nécessaire.</p></section>",
+      "advancement": {
+        "PRilUMngmSawxh2x": {
+          "name": "Maîtrise de compétence",
+          "hint": "Vous gagnez la maîtrise d’une compétence de votre choix."
+        },
+        "RSwt2t9FgSR5pcCM": {
+          "name": "Expertise",
+          "hint": "Choisissez une compétence que vous maîtrisez sans y avoir l’expertise. Vous y gagnez l’expertise."
+        }
+      }
     },
     "Skilled": {
       "name": "Doué",
-      "description": "<p>Vous gagnez la maîtrise de n'importe quelle combinaison de trois compétences ou outils de votre choix.</p><p><strong>Répétable.</strong> Vous pouvez prendre ce don plus d'une fois.</p><section class=\"secret\" id=\"secret-36vceWBnGWiMkySr\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique ne confère pas automatiquement les compétences. Vous pouvez activer le mode \"Édition\" dans l'onglet <strong>\"</strong>Détails\" de votre fiche et cliquer sur les cercles à côté des Compétences pour choisir vos compétences.</p></section>"
+      "description": "<p>Vous gagnez la maîtrise de n'importe quelle combinaison de trois compétences ou outils de votre choix.</p><p><strong>Répétable.</strong> Vous pouvez prendre ce don plus d'une fois.</p><section class=\"secret\" id=\"secret-36vceWBnGWiMkySr\"><p><strong>Note Foundry</strong></p><p>Cette caractéristique ne confère pas automatiquement les compétences. Vous pouvez activer le mode \"Édition\" dans l'onglet <strong>\"</strong>Détails\" de votre fiche et cliquer sur les cercles à côté des Compétences pour choisir vos compétences.</p></section>",
+      "advancement": {
+        "d7pNpBEsULuYwKBL": {
+          "name": "Compétent",
+          "hint": "Vous gagnez la maîtrise de trois compétences ou outils de votre choix, dans la combinaison qui vous convient."
+        }
+      }
     },
     "Skulker": {
       "name": "Discret",
@@ -624,8 +774,13 @@
       "effects": {
         "Skulker": {
           "name": "Discret"
+        },
+        "6moNnOl0izLMgVNl": {
+          "name": "Brouillard de guerre",
+          "description": "<p><strong>Brouillard de guerre.</strong> Vous profitez des distractions du combat et avez l’avantage aux tests de Dextérité (Discrétion) liés à l’action Se cacher pendant le combat.</p>"
         }
-      }
+      },
+      "requirements": "Dextérité 13 ou plus"
     },
     "Slasher": {
       "name": "Trancheur",
@@ -643,11 +798,13 @@
         "Speedy": {
           "name": "Mobile"
         }
-      }
+      },
+      "requirements": "Dextérité ou Constitution 13 ou plus"
     },
     "Spell Sniper": {
       "name": "Incantateur d'élite",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Intelligence, Sagesse ou Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Contournement d'abri.</strong> Vos jets d'attaque pde sort ne sont pas affecté par l'&amp;Reference[Half Cover] et l'&amp;Reference[Three-Quarters Cover].</p><p><strong>Incantation au corps à corps.</strong> Vous trouver dans un rayon de 1,50 m d'un adversaire n'impose pas le Désavantage à vos jet d'attaque de sort.</p><p><strong>Portée améliorée.</strong> Lorsque vous lancez un sort aayant une porté de 3 m ou plus et nécessitant un jet d'attaque, vous pouvez augmenter de 18 m la portée de ce sort.</p>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Intelligence, Sagesse ou Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Contournement d'abri.</strong> Vos jets d'attaque pde sort ne sont pas affecté par l'&amp;Reference[Half Cover] et l'&amp;Reference[Three-Quarters Cover].</p><p><strong>Incantation au corps à corps.</strong> Vous trouver dans un rayon de 1,50 m d'un adversaire n'impose pas le Désavantage à vos jet d'attaque de sort.</p><p><strong>Portée améliorée.</strong> Lorsque vous lancez un sort aayant une porté de 3 m ou plus et nécessitant un jet d'attaque, vous pouvez augmenter de 18 m la portée de ce sort.</p>",
+      "requirements": "Aptitude Incantation ou Magie de pacte"
     },
     "Tavern Brawler": {
       "name": "Bagarreur de tavernes",
@@ -668,13 +825,16 @@
       "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Intelligence, Sagesse ou Charisme de 1, jusqu'à un maximum de 20.</p><p><strong>Télékinésie Mineure.</strong> Vous apprenez le sort @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMageHand00]{Main du Mage}. Vous pouvez le lancer sans composantes verbales ou somatiques, rendre la main spectrale invisible, et augmenter sa portée ainsi que la distance à laquelle elle peut se trouver de vous de 9 mètres lorsque vous le lancez. La caractéristique de lancement du sort est celle augmentée par ce don.</p><p><strong>Poussée Télékinétique.</strong> En tant qu'Action Bonus, vous pouvez repousser télékinétiquement une créature que vous voyez dans un rayon de 9 mètres. Elle doit réussir un jet de sauvegarde de Force (DD 8 plus le modificateur de la caractéristique augmentée par ce don et votre Bonus de Maîtrise) ou être déplacée de 1,5 mètre vers ou loin de vous.</p><section class=\"secret\" id=\"secret-FXWRcCRBdJVUHls9\"><p><strong>Note Foundry</strong></p><p>Le sort devra être ajouté à votre feuille manuellement avec les modifications.</p><p>Les activités <strong>Poussée Télékinétique</strong> peuvent être utilisées pour le jet de sauvegarde avec la caractéristique concernée.</p></section>",
       "activities": {
         "Telekinetic Shove: Intelligence": {
-          "name": "Poussée Télékinétique : Intelligence"
+          "name": "Poussée Télékinétique : Intelligence",
+          "target": "que vous voyez"
         },
         "Telekinetic Shove: Wisdom": {
-          "name": "Poussée Télékinétique : Sagesse"
+          "name": "Poussée Télékinétique : Sagesse",
+          "target": "que vous voyez"
         },
         "Telekinetic Shove: Charisma": {
-          "name": "Poussée Télékinétique : Charisme"
+          "name": "Poussée Télékinétique : Charisme",
+          "target": "que vous voyez"
         }
       }
     },
@@ -687,6 +847,17 @@
         },
         "Expend Use": {
           "name": "Utilisation Dépensée"
+        }
+      },
+      "advancement": {
+        "0JELcTXEz4pdcYVh": {
+          "name": "Détection des pensées",
+          "hint": "<p>Votre caractéristique d’incantation pour ce sort est celle que ce don a augmentée.</p>"
+        }
+      },
+      "effects": {
+        "R1OCSzNOHQYrLBUP": {
+          "name": "Parole télépathique"
         }
       }
     },
@@ -719,7 +890,8 @@
         },
         "Grappled Damage": {
           "name": "Dégâts de Prise",
-          "condition": "Au début de chacun de vos tours"
+          "condition": "Au début de chacun de vos tours",
+          "target": "agrippée par vous"
         }
       }
     },
@@ -730,11 +902,18 @@
         "War Caster": {
           "name": "Mage de guerree"
         }
-      }
+      },
+      "requirements": "Aptitude Incantation ou Magie de pacte"
     },
     "Weapon Master": {
       "name": "Maître d'armes",
-      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Force ou Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise d'Arme.</strong> Votre entraînement avec les armes vous permet d'utiliser la propriété de maîtrise d'un type d'arme Simple ou Martiale de votre choix, à condition que vous ayez la maîtrise de cette arme. À chaque repos Long, vous pouvez changer le type d'arme pour un autre type éligible.</p><section class=\"secret\" id=\"secret-pSA9c83D3LNb1BDD\"><p><strong>Note Foundry</strong></p><p>Pour changer vos maîtrises, activez le mode \"Édition\" de votre fiche. Dans l'onglet \"Détails\", cliquez sur l'icône d'engrenage à côté de \"Armes\" en bas à droite. Vous pouvez cocher la colonne de maîtrise de vos armes choisies.</p></section>"
+      "description": "<p>Vous recevez les bénéfices suivants.</p><p><strong>Augmentation de Caractéristique.</strong> Augmentez votre Force ou Dextérité de 1, jusqu'à un maximum de 20.</p><p><strong>Maîtrise d'Arme.</strong> Votre entraînement avec les armes vous permet d'utiliser la propriété de maîtrise d'un type d'arme Simple ou Martiale de votre choix, à condition que vous ayez la maîtrise de cette arme. À chaque repos Long, vous pouvez changer le type d'arme pour un autre type éligible.</p><section class=\"secret\" id=\"secret-pSA9c83D3LNb1BDD\"><p><strong>Note Foundry</strong></p><p>Pour changer vos maîtrises, activez le mode \"Édition\" de votre fiche. Dans l'onglet \"Détails\", cliquez sur l'icône d'engrenage à côté de \"Armes\" en bas à droite. Vous pouvez cocher la colonne de maîtrise de vos armes choisies.</p></section>",
+      "advancement": {
+        "TirOIp4TTPWJyIpg": {
+          "name": "Botte d’arme",
+          "hint": "Votre entraînement vous permet d’utiliser la botte d’un type d’arme courante ou de guerre de votre choix, si vous maîtrisez cette arme. Lorsque vous terminez un repos long, vous pouvez choisir un autre type d’arme admissible."
+        }
+      }
     }
   }
 }

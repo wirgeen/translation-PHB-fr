@@ -1,31 +1,5 @@
 {
-  "label": "Equipement",
-  "mapping": {
-    "weight": {
-      "path": "system.weight",
-      "converter": "weight"
-    },
-    "activities": {
-      "path": "system.activities",
-      "converter": "activities"
-    },
-    "capacityWeight": {
-      "path": "system.capacity.weight",
-      "converter": "weight"
-    },
-    "rangeActivities": {
-      "path": "system.activities",
-      "converter": "rangeActivities"
-    },
-    "effects": {
-      "path": "effects",
-      "converter": "effects"
-    },
-    "range": {
-      "path": "system.range",
-      "converter": "range"
-    }
-  },
+  "label": "Équipement",
   "folders": {
     "Adventuring Gear": "Équipement d'Aventure",
     "Ammunition": "Munition",
@@ -89,7 +63,8 @@
     },
     "5tEPJK0TLcjPvPNF": {
       "name": "Outre",
-      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>"
+      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>",
+      "capacityWeight": 4
     },
     "67ScUFYRuMU0J2Wt": {
       "name": "Eau (1/2 Litre)",
@@ -230,7 +205,8 @@
     },
     "LuLBFWwxjbNKU9FF": {
       "name": "Outre",
-      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>"
+      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>",
+      "capacityWeight": 4
     },
     "NmDigoAOjCENDrea": {
       "name": "Cloche",
@@ -285,7 +261,8 @@
     },
     "UOiM3icOTVhR3llN": {
       "name": "Outre",
-      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>"
+      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>",
+      "capacityWeight": 4
     },
     "UPfmTzNgqi9QblZR": {
       "name": "Rations",
@@ -317,7 +294,8 @@
     },
     "X5XgogJLLydoKdrJ": {
       "name": "Outre",
-      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>"
+      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>",
+      "capacityWeight": 4
     },
     "YAXBQxHMEtJx6OuQ": {
       "name": "Boîte à amadou",
@@ -364,7 +342,7 @@
       "description": "<p>par une action Utilisation, vous pouvez répandre des chausses-trappes depuis leur sac pour couvrir une zone de 1,50 m x 1,50 m à une distance maximale de 1,50 m. Une créature qui traverse cette zone pour la première fois d'un tour doit réussir un jet de sauvegarde de [[/Check Dextérity 15]] sous peine ded subit 1 dégât perforant et voir sa Vitesse réduite à 0 jusqu'au début de son tour suivant. 10 minutes sont nécessaires pour récupérer les chausse-trappes.</p>",
       "effects": {
         "Slowed": {
-          "name": "Slowed"
+          "name": "Ralenti"
         }
       }
     },
@@ -422,7 +400,8 @@
       "description": "<p>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixDRule.JournalEntryPage.xJjJ4lhymAYXAOvO]{À mains nues}</p>",
       "activities": {
         "Grapple/Shove": {
-          "name": "Agripper/Pousser"
+          "name": "Agripper/Pousser",
+          "chatFlavor": "Tentative d’agripper ou de bousculer"
         }
       },
       "effects": {
@@ -468,7 +447,8 @@
       "description": "<p>Lorsque vous effectuez l'action Attaque, vous pouvez remplacer l'une de vos attaques par le jet d'une fiole d'acide. Ciblez une créature ou un objet que vous voyez dans un rayon de 6 m. La cible doit réussir un jet de sauvegarde de Dextérité (DD égal à 8 + votre modificateur de Dextérité + votre Bonus de Maîtrise) sous peine de subir 2d6 dégâts d'acide.</p>",
       "activities": {
         "Throw Acid": {
-          "name": "Jeter d'une fiole d'acide"
+          "name": "Jeter d'une fiole d'acide",
+          "target": "que vous voyez"
         }
       }
     },
@@ -501,7 +481,8 @@
     },
     "phbagBackpack000": {
       "name": "Sac à dos",
-      "description": "<p>Un sac à dos peut contient jusqu'a 15 kg pour un volume de 0,03 m3. Il peut également servir de sacoche de selle.</p>"
+      "description": "<p>Un sac à dos peut contient jusqu'a 15 kg pour un volume de 0,03 m3. Il peut également servir de sacoche de selle.</p>",
+      "capacityWeight": 30
     },
     "phbagBallBearing": {
       "name": "Billes",
@@ -522,11 +503,13 @@
     },
     "phbagBarrel00000": {
       "name": "Tonneau",
-      "description": "<p>Un tonneau contient jusqu'à 160 litres de liquide ou 0,12 m3 de solide.</p>"
+      "description": "<p>Un tonneau contient jusqu'à 160 litres de liquide ou 0,12 m3 de solide.</p>",
+      "capacityWeight": 333.6
     },
     "phbagBasket00000": {
       "name": "Panier",
-      "description": "<p>Un panier peut contenir jusqu'à 20 kg pour un volume de 0,06 m3.</p> "
+      "description": "<p>Un panier peut contenir jusqu'à 20 kg pour un volume de 0,06 m3.</p> ",
+      "capacityWeight": 40
     },
     "phbagBedroll0000": {
       "name": "Sac de couchage",
@@ -558,7 +541,8 @@
     },
     "phbagBurglarsPac": {
       "name": "Paquetage de cambrioleur",
-      "description": "<p>Le paquetage de cambrioleur contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{billes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCandle00000]{bougies}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{cloche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, 7 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{lanterne à capote}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{pied-de-biche}, 5 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}.</p>"
+      "description": "<p>Le paquetage de cambrioleur contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{billes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCandle00000]{bougies}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{cloche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, 7 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{lanterne à capote}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{pied-de-biche}, 5 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}.</p>",
+      "capacityWeight": 30
     },
     "phbagCaltrops000": {
       "name": "Chausses-trappes",
@@ -595,7 +579,8 @@
       "description": "<p>Par une action Utilisation, vous enroulez une chaîne autour d'une créature non consentante dans un rayon de 1,50 m subissant l'état &amp;Reference[Grappled], &amp;Reference[Incapacitated], ou &amp;Reference[Restrained] pour peu que vous réussissiez un test de Force (Athlétisme) DD 13. Si la créature a les jambes enchaînées, elle subit l'état entravé jusqu'à ce qu'elle se libère. Se libérer de la chaîne nécessite que la créature réussie un test de Dextérité (Acrobaties) DD 18 au prix d'une action. Briser cette chaîne nécéssite de réussir un test de Force (Athlétisme) DD 20 au prix d'une action.</p>",
       "activities": {
         "Wrap Chain Check": {
-          "name": "Enrouler une chaîne"
+          "name": "Enrouler une chaîne",
+          "target": "est agrippée, neutralisée ou entravée"
         },
         "Escape Check": {
           "name": "Se libérer"
@@ -607,7 +592,8 @@
     },
     "phbagChest000000": {
       "name": "Coffre",
-      "description": "<p>Un coffre contient jusqu'à 0,36 m3.</p>"
+      "description": "<p>Un coffre contient jusqu'à 0,36 m3.</p>",
+      "capacityWeight": 360
     },
     "phbagClimbersKit": {
       "name": "Matériel d'escalade",
@@ -635,7 +621,8 @@
     },
     "phbagDiplomatsPa": {
       "name": "Paquetage de diplomate",
-      "description": "<p>Le Paquetage de diplomate contient les objets suivants : @UUID[Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi]{beaux habits}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagChest000000]{coffre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{encre}, 2 @UUID[Compendium.dnd5e.items.Item.5mIeX824uMklU3xq]{étuis à cartes et a parchemins}, 5 feuilles de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPaper000000]{papier}, 5 feuilles de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{parchemin}, 4 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{lampe}, 5 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{porte-plume}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{parfum}.</p>"
+      "description": "<p>Le Paquetage de diplomate contient les objets suivants : @UUID[Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi]{beaux habits}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagChest000000]{coffre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{encre}, 2 @UUID[Compendium.dnd5e.items.Item.5mIeX824uMklU3xq]{étuis à cartes et a parchemins}, 5 feuilles de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPaper000000]{papier}, 5 feuilles de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{parchemin}, 4 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{lampe}, 5 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{porte-plume}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{parfum}.</p>",
+      "capacityWeight": 360
     },
     "phbagDruidicFocu": {
       "name": "Focalisateur arcanique (Variable)",
@@ -643,15 +630,18 @@
     },
     "phbagDungeoneers": {
       "name": "Paquetage d'exploration souterraine",
-      "description": "<p>le paquetage d'exploration souterraine contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{chausse-trappes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, 2 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 10 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{pied-de-biche}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{torches}.</p>"
+      "description": "<p>le paquetage d'exploration souterraine contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{chausse-trappes}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, 2 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 10 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{pied-de-biche}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{torches}.</p>",
+      "capacityWeight": 30
     },
     "phbagEntertainer": {
       "name": "Paquetage d'artiste",
-      "description": "<p>Le paquetage d'artiste contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{cloche}, 3 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{costumes}, 8 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 9 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{lanterne sourde}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMirror00000]{miroir}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{sac de couchage}.</p>"
+      "description": "<p>Le paquetage d'artiste contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{cloche}, 3 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{costumes}, 8 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 9 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{lanterne sourde}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMirror00000]{miroir}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{sac de couchage}.</p>",
+      "capacityWeight": 30
     },
     "phbagExplorersPa": {
       "name": "Paquetage d'explorateur",
-      "description": "<p>Le Paquetage d'explorateur contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{sac de couchage}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, 2 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 10 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{torches}.</p>"
+      "description": "<p>Le Paquetage d'explorateur contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{sac de couchage}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, 2 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 10 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{corde}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{outre}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{torches}.</p>",
+      "capacityWeight": 30
     },
     "phbagFlask000000": {
       "name": "Flasque",
@@ -671,7 +661,8 @@
       "description": "<p>Une trousse de soins dispose de dix charges. Par une action Utilisation, dépenser une charge permet de stabiliser une créature avec l'état Inconscient et tombé à 0 points de vie sans passer par un test de Sagesse (Médecine).</p>",
       "activities": {
         "Stabilize": {
-          "name": "Stabiliser"
+          "name": "Stabiliser",
+          "target": "Inconscient"
         }
       }
     },
@@ -715,7 +706,8 @@
     },
     "phbagJug00000000": {
       "name": "Cruche",
-      "description": "<p>Une cruche contient jusqu'a 4 litres de liquide.</p>"
+      "description": "<p>Une cruche contient jusqu'a 4 litres de liquide.</p>",
+      "capacityWeight": 8.4
     },
     "phbagLadder00000": {
       "name": "Échelle",
@@ -761,7 +753,8 @@
       "description": "<p>Par une action Utilisation, vous menottez une créature non consentante de taille P ou de taille M située dans un rayon de 1,50 m et qui subit l'état Agrippé, Entravé ou Neutralisé à condition de réussir un test de Dextérité (Escamotage) DD13. Tant qu'elle est menottée, la créature subit le Désavantage aux jets d'attaque, ainsi que l'état Entravé si les menottes sont attachées à une chaîne ou à un crochet fixe. Se libérer des menottes nécéssite de réussir un test de Dextérité (Escamotage) DD 20 zu ptix d'une action. les briser nécessite de réussir un test de Force (Athlétisme) DD 25 aux prix d'une action.</p><p>Chaque paire de menottes est fournie avec une clef. Sans cette clef, une créature peut crocheter la serrure des menottes à condition de réussir un test de Dextérité (Escamotage) DD 15 avec des outils de voleur.</p>",
       "activities": {
         "Bind": {
-          "name": "Entraver"
+          "name": "Entraver",
+          "target": "agrippée, neutralisée ou entravée"
         },
         "Escape Check": {
           "name": "Se libérer"
@@ -827,7 +820,8 @@
     },
     "phbagPotIron0000": {
       "name": "Pot en fer",
-      "description": "<p>Un pot en fer contient 4 litres de liquide.</p>"
+      "description": "<p>Un pot en fer contient 4 litres de liquide.</p>",
+      "capacityWeight": 8.4
     },
     "phbagPotionofHea": {
       "name": "Potion de guérison",
@@ -835,11 +829,13 @@
     },
     "phbagPouch000000": {
       "name": "Sachoche",
-      "description": "<p>Une sacoche contient jusqu'à 3 kg pour un volume de 0,006 m3.</p>"
+      "description": "<p>Une sacoche contient jusqu'à 3 kg pour un volume de 0,006 m3.</p>",
+      "capacityWeight": 6
     },
     "phbagPriestsPack": {
       "name": "Paquetage d'ecclesiastique",
-      "description": "<p>Le paquetage d'ecclesiastique contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlanket0000]{couverture}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolyWater00]{eau bénite}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{lampe}, 7 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRobe0000000]{robe}.</p>"
+      "description": "<p>Le paquetage d'ecclesiastique contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlanket0000]{couverture}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolyWater00]{eau bénite}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{lampe}, 7 jours de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{rations}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRobe0000000]{robe}.</p>",
+      "capacityWeight": 30
     },
     "phbagQuiver00000": {
       "name": "Carquois",
@@ -874,11 +870,13 @@
     },
     "phbagSack0000000": {
       "name": "Sac",
-      "description": "<p>Un sac peut contenir jusqu'à 15 kg pour un volume de 0,03 m3.</p>"
+      "description": "<p>Un sac peut contenir jusqu'à 15 kg pour un volume de 0,03 m3.</p>",
+      "capacityWeight": 30
     },
     "phbagScholarsPac": {
       "name": "Paquetage d'érudit",
-      "description": "<p>Le paquetage d'érudit contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{encre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{lampe}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBook0000000]{livre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{porte-plume}, 10 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 10 feuilles de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{parchemin}.</p>"
+      "description": "<p>Le paquetage d'érudit contient les objets suivants : @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{sac à dos}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{boîte d'amadou}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{encre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{lampe}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBook0000000]{livre}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{porte-plume}, 10 flasques d'@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{huile}, 10 feuilles de @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{parchemin}.</p>",
+      "capacityWeight": 30
     },
     "phbagShovel00000": {
       "name": "Pelle",
@@ -928,11 +926,13 @@
     },
     "phbagVial0000000": {
       "name": "fiole",
-      "description": "<p>une flasque contient 120 ml de liquide.</p>"
+      "description": "<p>une flasque contient 120 ml de liquide.</p>",
+      "capacityWeight": 0.25
     },
     "phbagWaterskin00": {
       "name": "Outre",
-      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>"
+      "description": "<p>Une outre contient 2 litres de liquide. Boire insuffisament d'eau, c'est s'exposer à la &amp;Reference[dehydration].</p>",
+      "capacityWeight": 4
     },
     "phbamoArrows0000": {
       "name": "flèches",
@@ -1601,6 +1601,21 @@
     "yoRKNd2QddQp1XuX": {
       "name": "Parfum",
       "description": "<p>Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisme (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself.</p>"
+    },
+    "phbImprovisedWea": {
+      "name": "Arme improvisée",
+      "description": "<p>@Embed[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixCRule.JournalEntryPage.Dyw6b9rQIdbkIIQD inline]</p>",
+      "activities": {
+        "Attack": {
+          "name": "Attaque"
+        }
+      }
+    }
+  },
+  "mapping": {
+    "capacityWeight": {
+      "path": "system.capacity",
+      "converter": "phbContainerCapacity"
     }
   }
 }

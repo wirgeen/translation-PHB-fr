@@ -1,16 +1,5 @@
 {
   "label": "Manuel du joueur",
-  "mapping": {
-    "pages": {
-      "description": "system.description.value",
-      "subclassHeader": "system.subclassHeader",
-      "subclass": "system.description.subclass",
-      "additionalHitPoints": "system.description.additionalHitPoints",
-      "additionalTraits": "system.description.additionalTraits",
-      "additionalEquipment": "system.description.additionalEquipment",
-      "tooltip": "system.tooltip"
-    }
-  },
   "folders": {
     "Appendices": "Annexes",
     "Chapter 1": "Chapitre 1",
@@ -313,7 +302,7 @@
           "text": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.6DOoBgg7okm9gBc6 inline]</p>"
         },
         "Sphere": {
-          "name": "Sphere",
+          "name": "Sphère",
           "text": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.npdEWb2egUPnB5Fa inline]</p>"
         },
         "Attitude": {
@@ -726,70 +715,76 @@
       "name": "Annexes D : Références aux règles",
       "pages": {
         "Life Domain Spells": {
-          "name": "Life Domain Spells"
+          "name": "Sort du Domaine de la Vie"
         },
         "Light Domain Spells": {
-          "name": "Light Domain Spells"
+          "name": "Sorts du Domaine de la Lumière"
         },
         "Trickery Domain Spells": {
-          "name": "Trickery Domain Spells"
+          "name": "Sorts du Domaine de la Ruse"
         },
         "Circle of the Land, Arid Spells": {
-          "name": "Circle of the Land, Arid Spells"
+          "name": "Sorts du cercle de la Terre : terres arides"
         },
         "Circle of the Land, Polar Spells": {
-          "name": "Circle of the Land, Polar Spells"
+          "name": "Sorts du cercle de la Terre : terres polaires"
         },
         "Circle of the Land, Temperate Spells": {
-          "name": "Circle of the Land, Temperate Spells"
+          "name": "Sorts du cercle de la Terre : terres tempérées"
         },
         "Circle of the Land, Tropical Spells": {
-          "name": "Circle of the Land, Tropical Spells"
+          "name": "Sorts du cercle de la Terre : terres tropicales"
         },
         "Circle of the Moon Spells": {
-          "name": "Circle of the Moon Spells"
+          "name": "Sorts du cercle de la lune"
         },
         "Circle of the Sea Spells": {
-          "name": "Circle of the Sea Spells"
+          "name": "Sorts du Cercle des mers"
         },
         "Oath of Devotion Spells": {
-          "name": "Oath of Devotion Spells"
+          "name": "Sort du Serment de dévotion"
         },
         "Oath of Glory Spells": {
-          "name": "Oath of Glory Spells"
+          "name": "Sorts du Serment de gloire"
         },
         "Oath of the Ancients Spells": {
-          "name": "Oath of the Ancients Spells"
+          "name": "Sorts du serment des anciens"
         },
         "Oath of Vengeance Spells": {
-          "name": "Oath of Vengeance Spells"
+          "name": "Sorts du Serment de Vengeance"
         },
         "Fey Wanderer Spells": {
-          "name": "Fey Wanderer Spells"
+          "name": "Sorts du Vagabond féérique"
         },
         "Gloom Stalker Spells": {
-          "name": "Gloom Stalker Spells"
+          "name": "Sorts du traqueur des Ténèbres"
         },
         "Psionic Spells": {
           "name": "Psionic Spells"
         },
         "Clockwork Spells": {
-          "name": "Clockwork Spells"
+          "name": "Sorts Mécaniques"
         },
         "Draconic Spells": {
-          "name": "Draconic Spells"
+          "name": "Sorts draconiques"
         },
         "Archfey Spells": {
-          "name": "Archfey Spells"
+          "name": "Sorts de l'Archifée"
         },
         "Celestial Spells": {
-          "name": "Celestial Spells"
+          "name": "Sorts du céleste"
         },
         "Fiend Spells": {
-          "name": "Fiend Spells"
+          "name": "Sorts du fiélon"
         },
         "Great Old One Spells": {
-          "name": "Great Old One Spells"
+          "name": "Sorts du Grand Ancien"
+        },
+        "siPESeBV7NBTq7bg": {
+          "name": "Sorts du domaine de la guerre"
+        },
+        "spellsPsionic000": {
+          "name": "Sorts aberrants"
         }
       }
     },
@@ -1547,6 +1542,14 @@
         "2.1.0": {
           "name": "2.1.0",
           "text": "<section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\" /></figure><article><h3 data-anchor=\"get-updated-items-from-your-class,-subclass,-species,-and-backgr\">Get Updated Items From Your Class, Subclass, Species, and Backgrounds</h3><p>If one or more of the items/features granted to you by your class, subclass, species, or background were updated and you'd like to get the new version follow these steps:</p><ol><li><p>Back up your Actor by making a copy of it in the World by right clicking on the Actor in the sidebar and selecting \"Duplicate\".</p></li><li><p>Review the list of updated items in this changelog for items that are granted by your Class, Subclass, Species, or Background to determine what needs to be replaced.</p></li><li><p>Right click on the Class/Subclass/Species/Background that granted you the item and select \"Edit\".</p></li><li><p>Go to the item's \"Advancement\" tab.</p></li><li><p>Find the level that granted the item in the Advancement list.</p></li><li><p>Delete the old item from your character sheet.</p></li><li><p>In the Advancement list click on the cog icon in the top right of the level that granted it to re-run the advancement which will grant you the updated feature.</p></li></ol><h3 data-anchor=\"replace-your-entire-class,-subclass,-species,-or-background\">Replace Your Entire Class, Subclass, Species, or Background</h3><p>If there were changes to your Class, Subclass, Species, or Background (not just the items/features that they grant you as you level up) that you would like to have you can follow these steps:</p><ol><li><p>Back up your Actor by making a copy of it in the World by right clicking on the Actor in the sidebar and selecting \"Duplicate\".</p></li><li><p>Right click on the Class, Subclass, Species, or Background item and delete it.</p></li><li><p>In the window that pops up leave the \"Remove advancement changes\" box checked and press the \"Delete\" button. This will remove all of the items/features granted to you by that item.</p></li><li><p>Add your Class, Subclass, Species, or Background back to your sheet. You can then re-level your character. Refer to your back up Actor if you would like to ensure the choices are all the same.</p></li></ol></article></section><h2>Feature Enhancements</h2><p>We've been hard at work improving the D&amp;D5E Game System (check out all of our recent <a href=\"https://github.com/foundryvtt/dnd5e/releases\">Release Notes</a>) and we have a huge batch of improvements to the Player's Handbook that takes Advantage of them (hint: there was a lot of work done on automating Advantage/Disadvantage).</p><ul><li><p>The following spells now utilize Transform activities: @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAnimalShap]{Animal Shapes}, @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplShapechang]{Shapechange}, @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplTruePolymo]{True Polymorph}, and @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPolymorph0]{Polymorph}.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbdrdWildShape0]{Wild Shape} and @UUID[Compendium.dnd-players-handbook.classes.Item.phbdrdCircleForm]{Circle Forms} include Transform activities for handling their effects and no longer include unnecessary Active Effects. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1398\">#1398</a>, <a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1397\">#1397</a>]</p></li><li><p>All Fighting Style Feats now require character's to have a feature with the fighting-style identifier. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1392\">#1392</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFreedomofM]{Freedom of Movement}'s Active Effect utilizes the new Ignore Difficult Terrain attribute. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1372\">#1372</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolyWater00]{Holy Water} and @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{Caltrops} no longer do damage if the save is successful. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1344\">#1344</a>]</p></li><li><p>Since the system includes Musket and Pistol types now they are no longer added by the module. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1343\">#1343</a>]</p></li><li><p>The following spells have been updated to automate their granting of Advantage/Disadvantage for ability checks, saving throws, Death Saving Throws, and concentration checks:</p><ul style=\"columns:2\"><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]{Ray of Enfeeblement} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1339\">#1339</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplThaumaturg]{Thaumaturgy} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1338\">#1338</a>].</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplEnhanceAbi]{Enhance Ability} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1337\">#1337</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplEnlargeRed]{Enlarge/Reduce} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1336\">#1336</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplBeaconofHo]{Beacon of Hope} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1338\">#1334</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGaseousFor]{Gaseous Form} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1332\">#1332</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHaste00000]{Haste} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1331\">#1331</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHolyAura00]{Holy Aura} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1330\">#1330</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplForesight0]{Foresight} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1329\">#1329</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrbZealousPre]{Zealous Presence} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1327\">#1327</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrbDangerSens]{Danger Sense} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1324\">#1324</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnPeerlessAt]{Peerless Athlete} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1323\">#1323</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnLivingLege]{Living Legend} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1322\">#1322</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptLargeForm0]{Large Form} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1321\">#1321</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrbRage000000]{Rage}</p></li><li><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptGnomishCun]{Gnomish Cunning} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1320\">#1320</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplBestowCurs]{Bestow Curse} [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1335\">#1335</a>]</p></li></ul></li><li><p>The @UUID[Compendium.dnd-players-handbook.classes.Item.phbdrdStarryForm]{Starry Form} feature now automates the minimum rolls for the checks and saves. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1326\">#1326</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbfstBlessedWar]{Blessed Warrior} and @UUID[Compendium.dnd-players-handbook.feats.Item.phbfstDruidicWar]{Druidic Warrior} feats now include an Advancement which allows you to choose the cantrips. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1316\">#1316</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftDurable0000]{Durable} feat includes an Active Effect which automates the Advantage on Death Saving Throws. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1314\">#1314</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkulker0000]{Skulker} feat includes an Active Effect for automating the Advantage on Stealth checks. It can be disabled outside of Combat. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1313\">#1313</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftResilient00]{Resilient} feat includes an Advancement for selecting the Saving Throw Proficiency. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1311\">#1311</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftObservant00]{Observant} and @UUID[Compendium.dnd-players-handbook.feats.Item.phbftKeenMind000]{Keen Mind} feats include an Advancement for selecting your proficiency. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1310\">#1310</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkillExpert]{Skill Expert} feat includes an Advancement for selecting your proficiency and expertise. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1309\">#1309</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftCrafter0000]{Crafter} feat includes an Advancement for selecting your proficiencies. Removed the now unneeded Advancement from the @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgArtisan0000]{Artisan} Backgrounds. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1308\">#1308</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Skilled} feat includes an Advancement for selecting your proficiencies. Removed the now unneeded Advancement from the @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgScribe00000]{Scribe}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgNoble000000]{Noble}, and @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgCharlatan00]{Charlatan} Backgrounds. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1307\">#1307</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftMusician000]{Musician} feat includes an Advancement for selecting your proficiencies. Removed the now unneeded Advancement from the @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgEntertainer]{Entertainer} background. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1304\">#1304</a>]</p></li><li><p>The Weapon Master Feat includes an Advancement for selecting your Mastery. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1303\">#1303</a>]</p></li><li><p>Added an activity for expending a focus point to the @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkMonksFocus]{Monk's Focus} feature which can be used when a magic item impacts your Unarmed Strike.</p></li></ul><h2>Bug Fixes</h2><ul><li><p>Added a rule reference for &amp;Reference[vulnerability] and &amp;Reference[immunity]. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1396\">#1396</a>]</p></li><li><p>Spells from Warlock subclasses are granted as Always Prepared. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1393\">#1393</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgNoble000000]{Noble}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgWayfarer000]{Wayfarer}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgSailor00000]{Sailor}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgHermit00000]{Hermit}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgScribe00000]{Scribe}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgGuide000000]{Guide}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgSoldier0000]{Soldier}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgGuard000000]{Guard}, @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgMerchant000]{Merchant}, and @UUID[Compendium.dnd-players-handbook.origins.Item.phbbgFarmer00000]{Farmer} no longer refer to SRD versions of their clothing or iron pot). [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1383\">#1383</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.actors.Actor.phbbesBestialAir]{Bestial Air Spirit}, @UUID[Compendium.dnd-players-handbook.actors.Actor.phbbesBestialAir]{Bestial Air Spirit}, and @UUID[Compendium.dnd-players-handbook.actors.Actor.phbbesBestialWat]{Bestial Water Spirit} now appear at the correct token scale. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1363\">#1363</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.classes.Item.phbclcPreserveLi]{Preserve Life}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbclcInvokeDupl]{Invoke Duplicity}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnSacredWeap]{Sacred Weapon}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnPeerlessAt]{Peerless Athlete}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnInspiringS]{Inspiring Smite}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnNaturesWra]{Nature's Wrath}, and @UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnVowOfEnmit]{Vow of Enmity} features have their Feature Type's configured as Channel Divinity. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1359\">#1359</a>]</p></li><li><p>The Barbarian's Rage scale value's type is now set to be Numeric and not Any. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1357\">#1357</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHex0000000]{Hex} spell's Active Effect for Hexed Charisma includes the -1. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1356\">#1356</a>]</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbftrWarBond000]{War Bond}'s feature type is now Class Feature. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1348\">#1348</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobTiger00000]{Tiger}'s and @UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobPanther000]{Panther}'s stat blocks have been corrected. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1346\">#1346</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{Caltrops} and @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolyWater00]{Holy Water} no longer deal damage if the save is successful. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1344\">#1344</a>]</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.classes.Item.phbinvAgonizingB]{Agonizing Blast} Foundry Note refers to the correct activity name. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1301\">#1301</a>]</p></li><li><p>Resolved hanging <code>)</code> in CSS. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1297\">#1297</a>]</p></li><li><p>Corrected the healing formula in @UUID[Compendium.dnd-players-handbook.classes.Item.phbwlkDarkOnesBl]{Dark One's Blessing}.</p></li></ul><h2>Errata</h2><ul><li><p>The journal entry for the @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpeciesDescri.JournalEntryPage.l4PycBAExkT2g62X]{Goliath} reflects the correct text for Powerful Build. The feature had already been updated to include these changes.</p></li><li><p>The @UUID[Compendium.dnd-players-handbook.feats.Item.phbftGrappler000]{Grappler} feat notes that you don't have to spend extra movement.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAnimalShap]{Animal Shape's} final paragraph matches the official errata.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplConjureEle]{Conjure Elemental} applies 1d8 of extra damage per increased spell level rather than 2d8.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplConjureFey]{Conjure Fey} applies 1d12 of extra damage per increased spell level rather than 2d12.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplConjureMin]{Conjure Minor Elementals} applies 1d8 of extra damage per increased spell level rather than 2d8.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplShapechang]{Shapechange}'s description of Temporary Hit Points has been updated to match the errata.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplTruePolymo]{True Polymorph}'s description of Temporary Hit Points matches the errata.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixCRule.JournalEntryPage.rqhOsUY4wWa1oHTy]{Hide}'s description matches the errata.</p></li></ul>"
+        },
+        "2.2.0": {
+          "name": "2.2.0",
+          "text": "<h2>Améliorations</h2><ul><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbBoonofSkill00]{Don de compétence} bénéficie désormais d’avancements de traits.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1312\">[1312]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrdMartialTra]{Entraînement martial} bénéficie désormais d’avancements de traits plutôt que d’effets actifs.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1306\">[1306]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftTelepathic0]{Télépathe} bénéficie désormais d’avancements et d’un effet actif définissant la portée de la télépathie.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1315\">[1315]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftRitualCaste]{Lanceur de rituels} permet désormais de choisir un sort grâce à un avancement.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1318\">[1318]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbwlkEldritchHe]{Maléfice occulte} et @UUID[Compendium.dnd-players-handbook.classes.Item.n2qsI3p9HBVQIjeK]{Maléfice (puissant)} ajoutent un sort « Maléfice » spécialisé pour les occultistes du Grand Ancien, qui impose également un désavantage au jet de sauvegarde de la caractéristique affectée.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1340\">[1340]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftFeyTouched0]{Touché par les fées} et @UUID[Compendium.dnd-players-handbook.feats.Item.phbftShadowTouch]{Touché par les ombres} ajoutent des avancements accordant des sorts aux dons magiques.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1319\">[1319]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbDivineOrderPr]{Ordre divin : Protecteur} et @UUID[Compendium.dnd-players-handbook.classes.Item.phbPrimalOrderWa]{Ordre primordial : Gardien} mettent à jour les spécialisations du clerc et du druide avec des avancements de traits.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1325\">[1325]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbSpectralAnima]{Animaux conjurés} ajoute le trait « accorder un avantage aux sauvegardes » à l’acteur des animaux conjurés.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1333\">[1333]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbinvInvestment]{Investissement du maître des chaînes} et @UUID[Compendium.dnd-players-handbook.classes.Item.phbinvPactChain0]{Pacte de la chaîne} ont été remaniés afin d’accorder correctement des options d’invocation supplémentaires. Le coût de l’activité d’invocation du Pacte de la chaîne est corrigé à 1 heure.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1407\">[1407]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftDurable0000]{Endurant} met à jour la récupération de points de vie à partir du jet de dé de vie grâce à la nouvelle formule « consumed.hd ».<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1437\">[1437]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixDRule.JournalEntryPage.siPESeBV7NBTq7bg]{Sorts du domaine de la guerre}, @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixDRule] ajoute la liste de sorts manquante du domaine de la guerre et classe par classe les listes de sorts de l’appendice D.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1445\">[1445]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkDiscipline]{Survivant discipliné} et @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkMonk000000]{Moine} utilisent désormais l’indicateur de trait spécial « âme de diamant » et retirent les maîtrises de sauvegarde de la progression de classe.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1479\">[1479]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftLightlyArmo]{Légèrement armuré}, @UUID[Compendium.dnd-players-handbook.feats.Item.phbftModeratelyA]{Modérément armuré} et @UUID[Compendium.dnd-players-handbook.feats.Item.phbftHeavilyArmo]{Lourdement armuré} remplacent les effets actifs d’entraînement aux armures par des avancements de traits.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1305\">[1305]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftDualWielder]{Combattant à deux armes} ajoute l’indicateur de trait spécial améliorant le combat à deux armes.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1496\">[1496]</a></p></li><li><p>Correction des activités de dégâts basées sur les attaques dans plusieurs documents afin qu’elles permettent les coups critiques.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1497\">[1497]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkShadowArts]{Arts de l’ombre} et @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkShadowWarr]{Guerrier de l’ombre} améliorent Arts de l’ombre en y ajoutant une activité d’incantation et un avancement accordant des sorts. Les attributions correspondantes sont retirées de la sous-classe.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1527\">[1527]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftMagicInitia]{Initiation à la magie} est désormais répétable et accorde des sorts.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1575\">[1575]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbscrTidesOfCha]{Marées du chaos} ajoute des activités utilitaires (dépenser/récupérer).<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1587\">[1587]</a></p></li><li><p>Définition de la « Disposition » pour les activités d’invocation.</p></li><li><p>Limitation par niveau des effets sur les PV max de @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAid0000000]{Aide}.</p></li><li><p>Mise à jour des sorts et acteurs d’invocation avec des remplacements de blocs de statistiques.</p></li><li><p>Ajout de l’or de départ à l’équipement des classes.</p></li><li><p>Mise à jour des objets de classe pour utiliser movement.speed.</p></li><li><p>Diverses mises à jour des objets de classe (icônes des effets actifs, activités mineures d’utilisation, marquage des traits passifs).</p></li><li><p>La forme aquatique de @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAlterSelf0]{Modification d’apparence} utilise movement.speed.</p></li><li><p>Mise à jour des sorts, dons, origines et équipement pour utiliser movement.speed.</p></li><li><p>Ajout d’un choix de quantité d’or à la configuration des objets d’origine.</p></li></ul><h2>Corrections</h2><ul><li><p>Correction de la durée « jusqu’à la fin de votre prochain tour » pour plusieurs sorts et aptitudes : @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGuidingBol]{Éclair traçant}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnvMenacingAt]{Attaque menaçante}, @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]{Rayon de maladie}, @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplColorSpray]{Nuage de couleurs}, @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplStarryWisp]{Feu follet étoilé}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkStunningSt]{Frappe étourdissante}, @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkPhysicians]{Toucher du guérisseur} et @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]{Contact glacial}.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1420\">[1420]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbrgePsionicPow]{Pouvoir psionique} corrige la formule de jet de l’activité Murmures psioniques.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1418\">[1418]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkStunningSt]{Frappe étourdissante} corrige la durée de l’activité et de l’effet actif.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1429\">[1429]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCh3ArtHandout.JournalEntryPage.jmcZttoCPWV91sB1]{Guerrier de la main ouverte} corrige le titre de l’illustration « Guerrier de la main ouverte ».<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1433\">[1433]</a></p></li><li><p>Les propriétés « répétable » et « passif » de @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Talent}, @UUID[Compendium.dnd-players-handbook.feats.Item.phbftMagicInitia]{Initiation à la magie} et @UUID[Compendium.dnd-players-handbook.feats.Item.phbftElementalAd]{Adepte élémentaire} sont corrigées.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1431\">[1431]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixCRule]{Appendice C : Glossaire des règles} corrige les intégrations brisées dans l’appendice C.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1449\">[1449]</a></p></li><li><p>Correction des conditions d’incantation et de magie de pacte pour certains dons liés aux sorts : @UUID[Compendium.dnd-players-handbook.feats.Item.phbftElementalAd]{Adepte élémentaire}, @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSpellSniper]{Tireur de sorts} et @UUID[Compendium.dnd-players-handbook.feats.Item.phbftWarCaster00]{Incantateur de guerre}.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1451\">[1451]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplContagion0]{Contagion} corrige les dégâts infligés en cas de sauvegarde réussie : « aucun dégât ».<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1675\">[1675]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrdFontOfInsp]{Source d’inspiration} permet d’adapter l’activité de récupération au niveau de l’emplacement de sort.</p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbwlkGreatOldOn]{Protecteur du Grand Ancien} remplace l’identifiant de pacte « old-one » par « great-old-one » afin de le relier correctement à la liste de sorts.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1477\">[1477]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbftPolearmMast]{Maître des armes d’hast} ajoute le modificateur aux dégâts d’une frappe avec une arme d’hast.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1504\">[1504]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkvision]{Vision dans le noir} corrige la portée de vision dans le noir, de 120 à 150 pieds.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1505\">[1505]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbrgeAssasinate]{Assassinat} corrige l’orthographe de « assassinate ».<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1512\">[1512]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbwlkStepsOfThe]{Pas des fées} corrige l’omission erronée des composantes de sort.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1513\">[1513]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbscrFontOfMagi]{Source de magie} simplifie et corrige l’activité de récupération des points de sorcellerie.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1535\">[1535]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbmnvMenacingAt]{Attaque menaçante} et @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnvPushingAtt]{Attaque repoussante} ne comportent plus de notes Foundry inutiles.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1537\">[1437]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagArcaneFocus]{Focaliseur arcanique (variable)}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagDruidicFocu]{Focaliseur druidique (variable)} et @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolySymbolV]{Symbole sacré (variable)} reçoivent la propriété « focus » (focaliseurs arcaniques et druidiques, symboles sacrés et cartes stellaires).<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1285\">[1285]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplClairvoyan]{Clairvoyance} corrige la durée à 10 minutes.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1555\">[1555]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLock0000000]{Serrure} corrige la maîtrise utilisée pour crocheter la serrure, conformément à l’objet lui-même (et non aux outils de voleur).<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1562\">[1562]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAwaken0000]{Éveil} met à jour les liens des créatures éveillées vers les versions du Manuel des monstres (hors SRD).<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1567\">[1567]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbftrPsionicPow]{Pouvoir psionique} ajoute une récupération à Pouvoir psionique du guerrier psi.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1569\">[1569]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixCRule.JournalEntryPage.f4fZHwBvpbpzRyn4]{Attaque} corrige la sous-entrée « se déplacer entre les attaques » dans l’appendice consacré aux attaques.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1573\">[1573]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.actors.Actor.phbelsFumingFeyS]{Esprit féerique fulminant}, @UUID[Compendium.dnd-players-handbook.actors.Actor.phbelsMirthfulFe]{Esprit féerique joyeux} et @UUID[Compendium.dnd-players-handbook.actors.Actor.phbelsTricksyFey]{Esprit féerique facétieux} ont leurs modificateurs d’attaque corrigés. Aucun changement fonctionnel.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1578\">[1578]</a></p></li><li><p>La valeur d’échelle du nombre de rages du @UUID[Compendium.dnd-players-handbook.classes.Item.phbbrbBarbarian0]{Barbare} passe à 6 au niveau 17 au lieu du niveau 16.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1581\">[1581]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.feats.Item.phbBoonofFate000]{Don de la destinée} et @UUID[Compendium.dnd-players-handbook.feats.Item.phbBoonofIrresis]{Don d’offensive irrésistible} exigent désormais le niveau 19 pour les dons épiques.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1596\">[1596]</a></p></li><li><p>La formule de soins de @UUID[Compendium.dnd-players-handbook.classes.Item.phbclcBlessedHea]{Guérisseur béni} est corrigée : le bonus est ajouté au lieu d’être multiplié.<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1482\">[1482]</a></p></li><li><p>@UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkMonksFocus]{Concentration du moine} transforme l’activité Déluge de coups d’une attaque en activité utilitaire.</p></li></ul>"
+        },
+        "3.0.0": {
+          "name": "3.0.0",
+          "text": "<h2>Améliorations</h2><ul><li><p>Mise à jour de la classe Barbare</p><ul><li><p>Modification pour fixer à 0 la limite de concentration dans l’effet actif de Rage</p></li><li><p>Déplacement de l’avancement Maîtrise des armes dans l’aptitude</p></li><li><p>Renommage de la valeur d’échelle Maîtrise des armes pour correspondre au tableau</p></li><li><p>Ajout d’une condition empêchant l’effet Sens du danger de s’activer en état Incapable d’agir</p></li><li><p>Ajout de l’avantage aux attaques et d’un événement d’expiration au début du tour à l’effet Attaque téméraire</p></li><li><p>Déplacement de l’avancement Connaissance primordiale dans l’aptitude</p></li><li><p>Ajustement de l’effet actif Déplacement rapide pour utiliser le champ de bonus de déplacement</p></li><li><p>Ajustement de l’effet actif Frappe brutale pour utiliser le champ de bonus de déplacement et l’événement d’expiration au début du tour</p></li><li><p>Déplacement des activités Frappe brutale améliorée dans l’objet Frappe brutale, avec une condition de niveau</p></li><li><p>Ajout de l’activation au début de l’initiative à l’activité Rage persistante</p></li><li><p>Mise à jour de la sous-classe Voie du berserker</p><ul><li><p>Identifiant modifié en `path-berserker`</p></li><li><p>Ajout à Rage aveugle d’une activité appliquant l’effet et sa durée dans l’effet actif</p></li><li><p>Correction de la durée de l’effet Présence intimidante</p></li></ul></li><li><p>Mise à jour de la sous-classe Voie du cœur sauvage</p><ul><li><p>Identifiant modifié en `path-wild-heart`</p></li><li><p>Déplacement des avancements Parleur des bêtes et Parleur de la nature dans les aptitudes</p></li><li><p>Ajout de descriptions d’activité à Rage des étendues sauvages</p></li><li><p>Correction de la clé d’effet actif erronée pour Aspect du hibou dans Aspect des étendues sauvages</p></li><li><p>Ajout de l’expiration à la fin d’un repos long à l’activité Aspect des étendues sauvages</p></li><li><p>Ajout d’un effet de vitesse de vol à Pouvoir des étendues sauvages</p></li></ul></li><li><p>Mise à jour de la sous-classe Voie de l’arbre-monde</p><ul><li><p>Identifiant modifié en `path-world-tree`</p></li><li><p>Ajout de descriptions d’activité à Vitalité de l’arbre et Voyage à travers l’arbre</p></li></ul></li><li><p>Mise à jour de la sous-classe Voie du zélote</p><ul><li><p>Identifiant modifié en `path-zealot`</p></li><li><p>Ajustement de la progression de Guerrier des dieux</p></li><li><p>Modification de l’effet actif Présence zélée pour accorder l’avantage aux attaques et expirer au début du tour</p></li><li><p>Ajout des utilisations manquantes à Rage des dieux</p></li><li><p>Ajout d’une description d’activité à Revivification dans Rage des dieux</p></li><li><p>Revivification devient une activité de soins</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Barde</p><ul><li><p>Renommage des valeurs d’échelle Dé de barde, Tours de magie et Sorts préparés pour correspondre au tableau</p></li><li><p>Mise à jour d’Inspiration bardique : la récupération passe à un repos court lorsque Source d’inspiration est acquise</p></li><li><p>Déplacement de l’avancement Expertise sur l’aptitude</p></li><li><p>Ajout d’une indication à l’avancement de sous-classe</p></li><li><p>Ajout à Inspiration bardique d’une activité conditionnée par le niveau pour gérer la récupération d’Inspiration supérieure</p></li><li><p>Mise à jour de la sous-classe Collège de la danse</p><ul><li><p>Identifiant modifié en `college-dance`</p></li><li><p>Déplacement de l’avancement Jeu de jambes éblouissant dans l’aptitude</p></li><li><p>Activation de l’activité Jeu de jambes coordonné déplacée au début de la rencontre</p></li></ul></li><li><p>Mise à jour de la sous-classe Collège du glamour</p><ul><li><p>Identifiant modifié en `college-glamour`</p></li><li><p>Déplacement des avancements Magie envoûtante et Manteau de majesté dans les aptitudes</p></li><li><p>Correction de l’activité de sauvegarde de Magie envoûtante : elle consomme les utilisations de cet objet, et non celles d’Inspiration bardique</p></li><li><p>Ajout de descriptions d’activité à Magie envoûtante, Manteau de majesté et Majesté inébranlable</p></li><li><p>Mise à jour de toutes les activités pour exiger la magie</p></li></ul></li><li><p>Mise à jour de la sous-classe Collège du savoir</p><ul><li><p>Identifiant modifié en `college-lore`</p></li><li><p>Déplacement de l’avancement Maîtrises supplémentaires dans l’aptitude</p></li><li><p>Ajout à l’aptitude Découvertes magiques d’un avancement permettant de choisir des sorts</p></li></ul></li><li><p>Mise à jour de la sous-classe Collège de la vaillance</p><ul><li><p>Identifiant modifié en `college-valor`</p></li><li><p>Déplacement de l’avancement Entraînement martial dans l’aptitude</p></li><li><p>Ajout à Magie de combat d’une activité indiquant qu’elle accorde une action bonus</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Clerc</p><ul><li><p>Renommage des valeurs d’échelle Tours de magie, Sorts préparés et Conduit divin pour correspondre au livre</p></li><li><p>Modification du type de la valeur d’échelle Conduit divin en « utilisations »</p></li><li><p>Déplacement de l’avancement Ordre divin dans l’aptitude</p></li><li><p>Ajout de descriptions d’activité à Étincelle divine et Renvoi des morts-vivants</p></li><li><p>Déplacement de l’activité de Renvoi des morts-vivants dans Conduit divin avec une condition de niveau</p></li><li><p>Déplacement de l’avancement Frappes bénies dans l’aptitude</p></li><li><p>Implémentation de Tour de magie puissant à l’aide d’une modification de règle</p></li><li><p>Suppression de la valeur d’échelle Frappe divine au profit d’activités conditionnées par le niveau</p></li><li><p>Déplacement de l’activité de soins de Frappes bénies améliorées vers Incantation puissante, avec une condition de niveau</p></li><li><p>Modification de Intervention divine supérieure pour inclure une activité d’incantation</p></li><li><p>Mise à jour de la sous-classe Domaine de la vie</p><ul><li><p>Identifiant de sous-classe modifié pour inclure « life-domain »</p></li><li><p>Déplacement de l’avancement Sorts de domaine dans l’aptitude</p></li><li><p>Remplacement de l’activité de soins de Disciple de la vie par un bonus de règle automatique</p></li></ul></li><li><p>Mise à jour de la sous-classe Domaine de la lumière</p><ul><li><p>Identifiant de sous-classe modifié pour inclure « light-domain »</p></li><li><p>Ajout d’une description d’activité à Flamboiement protecteur</p></li><li><p>Ajout d’une valeur d’échelle d’utilisations à Flamboiement protecteur afin que la récupération passe d’un repos long à un repos court</p></li><li><p>Déplacement de l’activité Soins de Flamboiement protecteur amélioré vers Flamboiement protecteur, avec une condition de niveau</p></li><li><p>Ajout de l’éclairage du jeton à l’effet Couronne de lumière</p></li></ul></li><li><p>Mise à jour de la sous-classe Domaine de la tromperie</p><ul><li><p>Identifiant de sous-classe modifié pour inclure « trickery-domain »</p></li><li><p>Mise à jour de l’effet Bénédiction du trompeur afin qu’il expire après un repos long</p></li><li><p>Ajout de descriptions d’activité à Invocation de duplicité et Duplicité améliorée</p></li></ul></li><li><p>Mise à jour de la sous-classe Domaine de la guerre</p><ul><li><p>Identifiant de sous-classe modifié pour inclure « war-domain »</p></li><li><p>Ajustement de certaines descriptions</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Druide</p><ul><li><p>Renommage des valeurs d’échelle Forme sauvage, Tours de magie connus et Sorts préparés pour correspondre au tableau</p></li><li><p>Modification du type de la valeur d’échelle Forme sauvage en « utilisations »</p></li><li><p>Déplacement des avancements Druidiques, Ordre primordial et Fureur élémentaire dans les aptitudes</p></li><li><p>Correction du ciblage de l’effet actif de Tours de magie connus dans l’Ordre primordial Magicien</p></li><li><p>Déplacement des valeurs d’échelle FP de Forme sauvage et Formes connues dans l’aptitude Forme sauvage</p></li><li><p>Mise à jour de la description de Forme sauvage pour renvoyer aux acteurs du Manuel des monstres</p></li><li><p>Modification de Compagnon sauvage pour utiliser une activité d’incantation au lieu de s’invoquer lui-même</p></li><li><p>Ajout d’une description à l’avancement de sous-classe</p></li><li><p>Ajout d’un effet à Incantation puissante avec bonus de règle</p></li><li><p>Modification de Frappe primordiale pour utiliser une activité conditionnée par le niveau pour la progression, plutôt qu’une valeur d’échelle</p></li><li><p>Ajout de descriptions d’activité à Archidruide</p></li><li><p>Mise à jour de la sous-classe Cercle de la terre</p><ul><li><p>Identifiant modifié en `circle-land`</p></li><li><p>Création d’aptitudes distinctes pour chaque type de terrain afin d’accorder les sorts préparés</p></li><li><p>Déplacement de la valeur d’échelle Aide de la terre dans l’aptitude</p></li><li><p>Ajout de la récupération après un repos court à Récupération naturelle</p></li><li><p>Déplacement des effets actifs de Gardien de la nature vers les aptitudes propres à chaque type de terrain</p></li><li><p>Remaniement de Sanctuaire de la nature pour utiliser le comportement de région afin d’appliquer les effets actifs</p></li></ul></li><li><p>Mise à jour de la sous-classe Cercle de la lune</p><ul><li><p>Identifiant modifié en `circle-moon`</p></li><li><p>Déplacement de l’avancement de sorts dans l’aptitude</p></li><li><p>Ajout de l’avantage aux attaques à l’effet actif Pas lunaire</p></li><li><p>Ajout de descriptions d’activité à Forme lunaire</p></li><li><p>Ajout à Forme lunaire d’une activité de téléportation pour Clair de lune partagé</p></li></ul></li><li><p>Mise à jour de la sous-classe Cercle de la mer</p><ul><li><p>Identifiant modifié en `circle-sea`</p></li><li><p>Déplacement de l’avancement de sorts dans l’aptitude</p></li><li><p>Suppression de la valeur d’échelle Colère de la mer au profit d’une formule</p></li><li><p>Suppression de l’effet actif de suivi inutile de Colère de la mer</p></li><li><p>Modification de l’activité Manifestation de Colère de la mer en activité Utiliser (fonctionne mieux avec Don océanique ensuite)</p></li><li><p>Modification de l’activité de sauvegarde secondaire de Colère de la mer afin qu’elle ne place pas de gabarit</p></li><li><p>Déplacement de l’effet de Né des tempêtes vers Colère de la mer, avec une condition de niveau</p></li><li><p>Déplacement des activités de Don océanique vers Colère de la mer, avec une condition de niveau</p></li></ul></li><li><p>Mise à jour de la sous-classe Cercle des étoiles</p><ul><li><p>Identifiant modifié en `circle-stars`</p></li><li><p>Déplacement de l’avancement Carte stellaire dans l’aptitude</p></li><li><p>Reconstruction de Forme étoilée pour utiliser une activité d’enchantement de soi selon les formes et automatiser le changement de lumière</p></li><li><p>La vitesse scintillante en Forme de dragon dépend désormais d’une condition de niveau au lieu d’un effet distinct</p></li><li><p>Ajout de descriptions d’activité à Présage cosmique</p></li><li><p>Remplacement de l’effet de Plein d’étoiles par des modifications conditionnelles de l’effet actif de Forme étoilée</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Guerrier</p><ul><li><p>Modification du type de la valeur d’échelle Second souffle en type d’utilisation et ajout d’un identifiant fixe</p></li><li><p>Renommage de la valeur d’échelle Maîtrise des armes pour correspondre au tableau</p></li><li><p>Déplacement des avancements Style de combat et Maîtrise des armes dans les aptitudes</p></li><li><p>Mise à jour de l’avancement Style de combat pour qu’il n’accorde pas de remplacement au niveau 1</p></li><li><p>Déplacement de la valeur d’échelle des utilisations d’Action survoltée dans l’aptitude</p></li><li><p>Renommage de l’activité Esprit tactique</p></li><li><p>Correction du coût d’activation de l’activité Indomptable et ajout de sa consommation</p></li><li><p>Déplacement de la valeur d’échelle des utilisations d’Indomptable dans l’aptitude</p></li><li><p>Mise à jour de la sous-classe Maître de guerre</p><ul><li><p>Déplacement des avancements Élève de la guerre et Supériorité au combat dans l’aptitude</p></li><li><p>Ajout de limites de niveau aux effets actifs de Feinte et diversion selon la taille du dé de supériorité ; déplacement dans le compendium et ajout d’un événement d’expiration</p></li><li><p>Ajout de l’événement d’expiration au début du tour à l’effet actif Frappe distrayante</p></li><li><p>Ajout à Jeu de jambes évasif d’effets actifs distincts de bonus de CA provenant du compendium</p></li><li><p>Retrait des dégâts de l’activité de sauvegarde d’Attaque provocatrice et ajout de l’événement d’expiration à la fin du prochain tour</p></li><li><p>Mise à jour de Fente pour permettre aux dégâts supplémentaires d’être critiques</p></li><li><p>Ajout de l’expiration à la fin du prochain tour à Attaque menaçante et remplacement par l’effet actif Effrayé du compendium</p></li><li><p>Ajout de la portée manquante à l’activité Ralliement</p></li></ul></li><li><p>Mise à jour de la sous-classe Champion</p><ul><li><p>Déplacement de l’avancement Style de combat supplémentaire dans l’aptitude</p></li><li><p>Ajout d’une description d’activité à Survivant</p></li></ul></li><li><p>Mise à jour de la sous-classe Chevalier occulte</p><ul><li><p>Ajout d’un identifiant fixe à la valeur d’échelle Tours de magie et renommage de Sorts préparés pour correspondre au tableau</p></li><li><p>Ajout de l’événement d’expiration à la fin du prochain tour à l’effet actif Frappe occulte et d’une activité pour l’appliquer</p></li></ul></li><li><p>Mise à jour de la sous-classe Guerrier psi</p><ul><li><p>Ajout de descriptions d’activité à Pouvoir psionique et Adepte télékinétique</p></li><li><p>Correction de la portée de l’activité Champ protecteur</p></li><li><p>Modification de l’événement d’expiration de l’effet actif Bond propulsé par la psyché pour qu’il expire à la fin du tour</p></li><li><p>Remplacement de l’effet actif de Poussée télékinétique par celui du compendium</p></li><li><p>Déplacement de l’avancement Esprit protégé dans l’aptitude</p></li><li><p>Correction de la capacité de recharge de Rempart de force pour restaurer correctement une utilisation de l’objet</p></li><li><p>Modification de Maître télékinétique pour utiliser une activité Incantation et déplacement de l’avancement dans l’aptitude</p></li><li><p>Ajout d’une activité Restaurer une utilisation à l’aptitude Maître télékinétique</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Moine</p><ul><li><p>Renommage de la valeur d’échelle Arts martiaux pour correspondre au tableau</p></li><li><p>Suppression de l’entrée de valeur d’échelle Points de concentration au niveau 1</p></li><li><p>Ajout d’une indication à l’avancement de sous-classe</p></li><li><p>Mise à jour de l’effet actif Défense sans armure pour ajouter une formule supplémentaire</p></li><li><p>Ajout de descriptions d’activité à Concentration du moine</p></li><li><p>Séparation de l’activité Pas du vent dans Concentration du moine afin de pouvoir dépenser un point de concentration ou non</p></li><li><p>Correction du ciblage de l’effet actif Déplacement sans armure vers le champ de bonus de déplacement</p></li><li><p>Modification de l’activité Métabolisme surnaturel pour utiliser le type d’activation Début de l’initiative</p></li><li><p>Définition de l’expiration au début du prochain tour de la source pour les effets actifs de Frappe étourdissante</p></li><li><p>Modification de l’implémentation de Frappes renforcées pour utiliser l’avancement Modifier l’objet</p></li><li><p>Déplacement des activités Concentration accrue vers Concentration du moine, avec des conditions de niveau</p></li><li><p>Correction de l’activité Défense patiente sous Concentration accrue afin qu’elle accorde des PV temporaires plutôt que des PV normaux</p></li><li><p>Ajout à Restauration personnelle d’un effet conférant l’immunité à la déshydratation et à la malnutrition</p></li><li><p>Déplacement des activités de Dévier l’énergie dans Dévier les attaques, avec une condition de niveau</p></li><li><p>Ajout de l’activation au début du tour à Défense supérieure</p></li><li><p>Mise à jour de la sous-classe Guerrier de la miséricorde</p><ul><li><p>Identifiant modifié en `warrior-mercy`</p></li><li><p>Déplacement de l’avancement Instruments de miséricorde dans l’aptitude</p></li><li><p>Déplacement des activités de Toucher du guérisseur vers Main de souffrance/guérison, avec une condition de niveau</p></li></ul></li><li><p>Mise à jour de la sous-classe Guerrier de l’ombre</p><ul><li><p>Identifiant modifié en `warrior-shadow`</p></li><li><p>Ajout de descriptions à l’activité, à l’avancement et à l’effet Arts de l’ombre</p></li><li><p>Déplacement de l’activité Pas de l’ombre amélioré vers Pas de l’ombre, avec une condition de niveau</p></li></ul></li><li><p>Mise à jour de la sous-classe Guerrier des éléments</p><ul><li><p>Identifiant modifié en `warrior-elements`</p></li><li><p>Déplacement de l’avancement Manipuler les éléments dans l’aptitude</p></li><li><p>Ajout de descriptions d’activité à Incarnation élémentaire</p></li></ul></li><li><p>Mise à jour de la sous-classe Guerrier de la main ouverte</p><ul><li><p>Identifiant modifié en `warrior-open-hand`</p></li><li><p>Ajout de descriptions d’activité à Technique de la main ouverte</p></li><li><p>Ajout de l’événement d’expiration au début du prochain tour de la cible à l’effet Affaiblir</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Paladin</p><ul><li><p>Renommage des valeurs d’échelle Conduit divin et Sorts préparés pour correspondre au tableau du livre</p></li><li><p>Modification du type de la valeur d’échelle Conduit divin en type d’utilisation</p></li><li><p>Déplacement de l’avancement Maîtrise des armes dans l’aptitude</p></li><li><p>Déplacement de l’avancement Style de combat dans l’aptitude et ajustement de sa description</p></li><li><p>Déplacement de l’avancement Châtiment du paladin dans l’aptitude</p></li><li><p>Déplacement de l’avancement Fidèle destrier dans l’aptitude</p></li><li><p>Ajout d’une description à l’avancement de sous-classe</p></li><li><p>Ajout d’une description d’activité à Sens divin</p></li><li><p>Mise à jour de l’effet Aura de protection pour utiliser le remplacement de valeur</p></li><li><p>Ajout de l’immunité à l’état Effrayé à l’effet Aura de courage</p></li><li><p>Mise à jour de la sous-classe Serment de dévotion</p><ul><li><p>Déplacement de l’avancement des sorts de sous-classe dans l’aptitude</p></li><li><p>Identifiant de sous-classe mis à jour pour inclure « oath-devotion »</p></li><li><p>Ajout d’un effet secondaire appliquant de la lumière à Arme sacrée</p></li><li><p>Ajout de l’immunité à l’état Charmé à l’effet Aura de dévotion</p></li><li><p>Ajout de l’éclairage du jeton à l’effet Nimbus sacré</p></li></ul></li><li><p>Mise à jour de la sous-classe Serment de gloire</p><ul><li><p>Identifiant de sous-classe mis à jour pour inclure « oath-glory »</p></li><li><p>Mise à jour de l’effet Aura d’empressement pour utiliser le bonus de déplacement</p></li></ul></li><li><p>Mise à jour de la sous-classe Serment des anciens</p><ul><li><p>Identifiant de sous-classe mis à jour pour inclure « oath-ancients »</p></li><li><p>Mise à jour de l’effet Vengeur implacable pour utiliser le multiplicateur de déplacement</p></li><li><p>Ajout d’une activité de réaction à Âme de vengeance</p></li><li><p>Ajout de l’icône d’effet manquante à Ange vengeur</p></li><li><p>Remplacement de l’effet Effrayé d’Ange vengeur par une activité de suppression d’effet</p></li></ul></li><li><p>Mise à jour de la sous-classe Serment de vengeance</p><ul><li><p>Identifiant de sous-classe mis à jour pour inclure « oath-vengeance »</p></li><li><p>Ajout de l’icône d’effet manquante à Défi diminué</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Rôdeur</p><ul><li><p>Suppression d’une description redondante et ajout d’un lien vers une page du journal</p></li><li><p>Déplacement des avancements Maîtrise des armes, Explorateur-né, Style de combat et Expertise dans les objets correspondants</p></li><li><p>Suppression de la valeur d’échelle inutilisée « Dégâts de Marque du chasseur »</p></li><li><p>Renommage de la valeur d’échelle « Sorts préparés » pour correspondre au tableau de classe</p></li><li><p>Ajustement de Infatigable : la magie est requise pour les PV temporaires et l’activation de la réduction de l’épuisement se fait à la fin d’un repos court</p></li><li><p>Suppression des notes Foundry inutiles</p></li><li><p>Ajout de quelques références supplémentaires</p></li><li><p>Mise à jour de la sous-classe Maître des bêtes</p><ul><li><p>Mise à jour de Compagnon primal pour inclure des blocs de statistiques intégrés</p></li></ul></li><li><p>Mise à jour de la sous-classe Vagabond féerique</p><ul><li><p>Mise à jour de l’identifiant des sous-classes Maître des bêtes, Vagabond féerique et Traqueur des ténèbres</p></li><li><p>Remplacement de la valeur d’échelle des dégâts de Frappes redoutables par deux activités limitées à certains niveaux</p></li><li><p>Déplacement de l’avancement vers Glamour surnaturel</p></li><li><p>Mise à jour de Torsion envoûtante pour appliquer les effets actifs Charmé et Effrayé</p></li><li><p>Mise à jour de Renforts féeriques pour modifier le sort Invocation de fées et ajout d’une activité d’incantation sans concentration</p></li><li><p>Mise à jour de Vagabond brumeux pour utiliser une activité Incantation</p></li></ul></li><li><p>Mise à jour de la sous-classe Traqueur des ténèbres</p><ul><li><p>Déplacement de l’avancement des sorts de Vagabond féerique et de Traqueur des ténèbres dans l’aptitude</p></li><li><p>Ajustement du Bond de l’embusqué dans Embuscade terrifiante : activation au début de la rencontre et utilisation du champ `movement.bonus` approprié par l’effet</p></li><li><p>Modification de Frappe terrifiante dans Embuscade terrifiante : les dégâts utilisent deux activités limitées par niveau plutôt qu’une valeur d’échelle</p></li><li><p>Déplacement de l’avancement Esprit de fer dans l’aptitude</p></li><li><p>Déplacement de l’activité Peur de masse de Fureur du traqueur vers l’objet Embuscade terrifiante et ajout d’une condition de niveau</p></li><li><p>Ajout d’un effet actif à Peur de masse et d’un événement d’expiration</p></li></ul></li><li><p>Mise à jour de la sous-classe Chasseur</p><ul><li><p>Modification de Défense supérieure du chasseur pour utiliser les effets actifs du compendium</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Roublard</p><ul><li><p>Déplacement des avancements Expertise, Argot des voleurs, Maîtrise des armes et Esprit fuyant dans les aptitudes</p></li><li><p>Ajout d’un identifiant stable à la valeur d’échelle Attaque sournoise</p></li><li><p>Ajout d’icônes d’activité aux activités Action rusée</p></li><li><p>Ajout à Visée assurée d’un effet actif fixant la vitesse à 0 jusqu’à la fin du tour</p></li><li><p>Ajout d’une indication à l’avancement de sous-classe</p></li><li><p>Déplacement de l’activité Attaque sournoise rusée de Frappe rusée vers Attaque sournoise, avec une condition de niveau</p></li><li><p>Utilisation des effets actifs du compendium pour Empoisonné et À terre dans Frappe rusée</p></li><li><p>Ajout de descriptions d’activité à Frappe rusée et Frappes fourbes</p></li><li><p>Utilisation des effets actifs du compendium pour Assommer et Obscurcir dans Frappes fourbes</p></li><li><p>Mise à jour de la sous-classe Bretteur arcanique</p><ul><li><p>Identifiant modifié en `arcane-trickster`</p></li><li><p>Renommage de la valeur d’échelle Sorts préparés pour correspondre au tableau</p></li><li><p>Déplacement de l’avancement Incantation dans l’aptitude et ajout d’un avancement Choisir des objets pour les autres tours de magie</p></li><li><p>Ajout à Tour de mage de main d’un avancement Modifier l’objet pour changer le coût d’activation et compléter la description</p></li></ul></li><li><p>Mise à jour de la sous-classe Assassin</p><ul><li><p>Déplacement de l’avancement Outils d’assassin dans l’aptitude</p></li><li><p>Ajout d’une description d’activité à Assassinat</p></li><li><p>Modification d’Envenimer les armes pour utiliser Modifier l’objet afin de modifier Frappe rusée</p></li><li><p>Ajout d’un effet actif Ignorer la résistance à Armes empoisonnées</p></li></ul></li><li><p>Mise à jour de la sous-classe Lame psionique</p><ul><li><p>Ajout de descriptions d’activité à Pouvoir psionique et Lames psychiques</p></li><li><p>Suppression des utilisations superflues de l’activité Murmures psychiques non gratuite</p></li><li><p>Déplacement de l’avancement Lames psychiques dans l’aptitude</p></li><li><p>Modification de Voile psychique et Déchirer l’esprit pour utiliser une activité Restaurer une utilisation plutôt qu’une activité gratuite</p></li></ul></li><li><p>Mise à jour de la sous-classe Voleur</p><ul><li><p>Ajout d’une description d’activité à Mains lestes</p></li><li><p>Fusion des deux activités de test de Mains lestes</p></li><li><p>Ajout à Expertise en infiltration d’un avancement Modifier l’objet pour modifier Visée assurée</p></li><li><p>Ajout d’une activité à Furtivité suprême</p></li><li><p>Ajout à Utilisation d’objets magiques d’une activité de test pour lancer un sort à partir d’un parchemin</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Ensorceleur</p><ul><li><p>Renommage des valeurs d’échelle Tours de magie et Sorts préparés pour correspondre au tableau</p></li><li><p>Déplacement de l’avancement Métamagie dans l’aptitude et activation du remplacement des options</p></li><li><p>Ajout du texte du livre à l’indication de l’avancement de sous-classe</p></li><li><p>Ajout de descriptions d’activité à Source de magie</p></li><li><p>Suppression de l’aptitude Don épique désormais inutilisée</p></li><li><p>Ajout de l’avantage aux attaques à Sorcellerie innée</p></li><li><p>Modification de l’activation de Restauration ensorcelée pour la faire intervenir à la fin d’un repos court</p></li><li><p>Ajustement des options de métamagie pour utiliser un identifiant plutôt qu’un UUID lors de la consommation</p></li><li><p>Mise à jour de la sous-classe Sorcellerie aberrante</p><ul><li><p>Identifiant mis à jour en « aberrant-sorcery »</p></li><li><p>Déplacement de l’avancement des sorts dans l’aptitude</p></li><li><p>Ajustement des icônes d’activité</p></li></ul></li><li><p>Mise à jour de la sous-classe Sorcellerie mécanique</p><ul><li><p>Identifiant mis à jour en « clockwork-sorcery »</p></li><li><p>Déplacement de l’avancement des sorts dans l’aptitude</p></li><li><p>Correction de la portée de Bastion de la loi</p></li><li><p>Ajout de la récupération d’utilisation manquante à Transe de l’ordre</p></li><li><p>Ajout d’une valeur minimale de jet à l’effet actif de Transe de l’ordre</p></li><li><p>Modification de Transe de l’ordre et Cavalcade mécanique pour utiliser une activité Restaurer une utilisation plutôt que deux activités d’activation</p></li></ul></li><li><p>Mise à jour de la sous-classe Sorcellerie draconique</p><ul><li><p>Identifiant mis à jour en « draconic-sorcery »</p></li><li><p>Déplacement de l’avancement des sorts dans l’aptitude</p></li><li><p>Fusion des effets Résilience draconique et mise à jour de la modification d’armure pour utiliser la formule correcte sans armure</p></li><li><p>Remaniement d’Affinité élémentaire afin d’utiliser des objets distincts pour chaque type de dégâts et ajout d’une règle appliquant les dégâts supplémentaires</p></li><li><p>Ajout d’une activité Incantation à l’aptitude Compagnon draconique</p></li><li><p>Mise à jour des icônes d’activité</p></li></ul></li><li><p>Mise à jour de la sous-classe Magie sauvage</p><ul><li><p>Identifiant mis à jour en « wild-magic-sorcery »</p></li><li><p>Mise à jour des icônes d’activité</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Occultiste</p><ul><li><p>Renommage des valeurs d’échelle Invocations occultes, Tours de magie et Sorts préparés pour correspondre au tableau</p></li><li><p>Déplacement des avancements Invocations occultes et Contacter le protecteur dans les aptitudes</p></li><li><p>Mise à jour de l’avancement Invocations occultes afin qu’il n’accorde pas de remplacement au niveau 1</p></li><li><p>Ajout à Arcanum mystique d’un avancement permettant de choisir un sort</p></li><li><p>Déplacement de l’activité de Maître occulte vers Ruse magique, avec une condition de niveau</p></li><li><p>Mise à jour des invocations occultes</p><ul><li><p>Mise à jour des descriptions pour utiliser la classe `item-entry-tag` et suppression des descriptions de sorts intégrées</p></li><li><p>Ajout des prérequis d’objet à Lame dévorante, Don des protecteurs, Buveur de vie et Lame assoiffée</p></li><li><p>Ajout de l’effet À terre à Châtiment occulte</p></li><li><p>Modification de l’enchantement Pacte de la lame pour utiliser `system.damage.types`</p></li><li><p>Ajout de descriptions d’activité à Investissement du maître des chaînes et Buveur de vie</p></li><li><p>Ajout d’une description aux enchantements appliqués par Décharge agonisante, Lance occulte et Décharge répulsive</p></li></ul></li><li><p>Mise à jour de la sous-classe Protecteur archifée</p><ul><li><p>Identifiant modifié en `archfey-patron`</p></li><li><p>Déplacement de l’avancement des sorts de sous-classe dans l’aptitude</p></li><li><p>Ajout de descriptions d’activité à Pas des fées</p></li><li><p>Ajout à l’effet actif Provocation de Pas des fées d’un événement d’expiration au début du prochain tour</p></li><li><p>Déplacement des activités de Évasion brumeuse vers Pas des fées, avec une condition de niveau, et suppression de l’avancement</p></li><li><p>Déplacement de l’avancement Défenses envoûtantes dans l’aptitude</p></li><li><p>Ajout de la consommation et d’une activité Restaurer une utilisation à Défenses envoûtantes</p></li></ul></li><li><p>Mise à jour de la sous-classe Protecteur céleste</p><ul><li><p>Identifiant modifié en `celestial-patron`</p></li><li><p>Déplacement de l’avancement des sorts de sous-classe dans l’aptitude</p></li><li><p>Déplacement de l’avancement Âme radieuse dans l’aptitude</p></li><li><p>Ajout de descriptions d’activité à Résilience céleste</p></li><li><p>Modification de Vengeance brûlante pour utiliser l’effet actif du compendium</p></li></ul></li><li><p>Mise à jour de la sous-classe Protecteur fiélon</p><ul><li><p>Identifiant modifié en `fiend-patron`</p></li><li><p>Déplacement de l’avancement des sorts de sous-classe dans l’aptitude</p></li><li><p>Ajout à Projection en enfer de l’expiration à la fin du prochain tour et de l’effet Incapacité</p></li></ul></li><li><p>Mise à jour de la sous-classe Grand Ancien</p><ul><li><p>Identifiant modifié en `great-old-one-patron`</p></li><li><p>Déplacement de l’avancement des sorts de sous-classe dans l’aptitude</p></li><li><p>Modification de Bouclier de pensée : la résistance est désormais accordée par un avancement plutôt que par un effet</p></li><li><p>Déplacement de l’avancement Créer un thrall dans l’aptitude</p></li><li><p>Ajout à Créer un thrall d’une activité Incantation ne nécessitant pas de concentration</p></li></ul></li></ul></li><li><p>Mise à jour de la classe Magicien</p><ul><li><p>Renommage des valeurs d’échelle Tours de magie et Sorts préparés pour correspondre au tableau</p></li><li><p>Déplacement de l’avancement Érudit dans l’aptitude</p></li><li><p>Ajout d’une description à l’avancement de sous-classe</p></li><li><p>Ajout à Mémoriser un sort d’une activité indiquant son utilisation à la fin d’un repos court</p></li><li><p>Correction des enchantements Maîtrise des sorts et Sorts emblématiques pour cibler `system.prepared`</p></li><li><p>Mise à jour de la sous-classe Abjurateur</p><ul><li><p>Ajout de descriptions d’activité à Égide arcanique</p></li><li><p>Correction du coût d’activation de « Dépenser un emplacement de sort pour l’égide »</p></li><li><p>Déplacement de l’avancement Briseur de sorts dans l’aptitude</p></li></ul></li><li><p>Mise à jour de la sous-classe Devin</p><ul><li><p>Modification de l’icône de Présage afin qu’elle soit distincte de Divination experte</p></li><li><p>Correction de la progression des emplacements pour la récupération de Divination experte</p></li><li><p>Ajout d’événements d’expiration à la fin d’un repos court à Troisième œil</p></li><li><p>Ajout d’une activité d’incantation de Vision invisible à Troisième œil</p></li></ul></li><li><p>Mise à jour de la sous-classe Évocateur</p><ul><li><p>Fusion des activités Surpuissance en une seule et inversion de la logique des utilisations</p></li></ul></li><li><p>Mise à jour de la sous-classe Illusionniste</p><ul><li><p>Déplacement des avancements Illusions améliorées et Créatures fantasmagoriques dans les aptitudes</p></li></ul></li></ul></li><li><p>Mise à jour de l’espèce Aasimar</p><ul><li><p>Déplacement des avancements Résistance céleste et Porteur de lumière dans les aptitudes</p></li><li><p>Ajout de descriptions d’activité à Révélation céleste</p></li><li><p>Ajout des changements d’éclairage du jeton à l’effet Rayonnement intérieur de Révélation céleste</p></li></ul></li><li><p>Mise à jour de l’espèce Drakéide</p><ul><li><p>Création d’un objet pour chaque ascendance afin d’appliquer la résistance aux dégâts et de modifier leur type</p></li><li><p>Remaniement des dés de dégâts de Souffle draconique pour utiliser `@details.tier`</p></li><li><p>Définition du type de dégâts de Souffle draconique par l’enchantement appliqué par l’ascendance</p></li></ul></li><li><p>Mise à jour de l’espèce Nain</p><ul><li><p>Déplacement de l’avancement Résilience naine dans l’aptitude</p></li></ul></li><li><p>Mise à jour de l’espèce Elfe</p><ul><li><p>Fusion des lignées en une seule espèce</p></li><li><p>Déplacement des avancements Lignée et Sens aiguisés dans les aptitudes</p></li></ul></li><li><p>Mise à jour de l’espèce Gnome</p><ul><li><p>Remaniement en une seule espèce avec des aptitudes de lignée</p></li><li><p>Ajout d’une activité Incantation au Gnome des roches pour créer un gadget</p></li></ul></li><li><p>Mise à jour de l’espèce Goliath</p><ul><li><p>Déplacement de l’avancement Ascendance dans l’aptitude</p></li><li><p>Modification de l’activité Périple des nuages pour en faire une téléportation</p></li><li><p>Mise à jour de l’événement d’expiration et de la modification de l’effet actif Froid mordant</p></li><li><p>Mise à jour de l’effet Grande stature pour modifier la taille et utiliser le bonus de déplacement</p></li></ul></li><li><p>Mise à jour de l’espèce Halfelin</p></li><li><p>Mise à jour de l’espèce Humain</p><ul><li><p>Déplacement des avancements Habile et Polyvalent dans les aptitudes</p></li></ul></li><li><p>Mise à jour de l’espèce Orc</p></li><li><p>Mise à jour de l’espèce Tieffelin</p><ul><li><p>Fusion en une seule espèce avec des lignées distinctes</p></li><li><p>Déplacement de l’avancement Présence surnaturelle dans l’aptitude</p></li></ul></li><li><p>Suppression de la durée de <em>Vision invisible</em> de l’effet actif afin que le sort puisse la définir</p></li><li><p>Ajout du comportement antimagie au sort <em>Champ antimagie</em></p></li><li><p>Mise à jour des identifiants des listes de sorts des sous-classes pour correspondre aux nouveaux identifiants de sous-classe</p></li></ul><h2>Corrections</h2><ul><li><p><strong>Disciple de la vie :</strong> Remplacement de l’activité Soins distincte par une activité Enchantement qui ajoute 2 plus le niveau de l’emplacement de sort aux sorts de soins concernés, y compris lorsque ceux-ci sont lancés à un niveau supérieur. [1286]</p></li><li><p><strong>Sorts divergents :</strong> Correction des divergences d’activités entre le Manuel du joueur et le SRD pour les sorts suivants : Porte dimensionnelle, Mur de feu, Force fantasmagorique, Formes animales, Appel de la foudre, Déguisement, Bouclier de feu, Terrain hallucinatoire, Nuage incendiaire, Image majeure, Illusion mineure, Métamorphose, Illusion programmée, Image projetée, Apparence trompeuse, Métamorphose, Gourdin magique, *Image silencieuse, Gardiens spirituels, Nuage nauséabond, Métamorphose suprême et Frappe véritable. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1579\">1579</a> et <a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1801\">1801</a>]</p></li><li><p><strong>Dons épiques :</strong> Augmentation à 30 du score de caractéristique maximal pour tous les dons épiques du Manuel du joueur, permettant ainsi de dépasser 20. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1690\">1690</a>]</p></li><li><p><strong>Don télékinétique :</strong> Ajout d’un avancement d’attribution d’objet accordant Main du mage et permettant au joueur de choisir l’Intelligence, la Sagesse ou le Charisme comme caractéristique d’incantation. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1695\">1695</a>]</p></li><li><p><strong>Sac de l’explorateur :</strong> Correction de la capacité de poids du contenant à 30 lb. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1717\">1717</a>]</p></li><li><p><strong>Personnages exemples :</strong>Correction de la préparation des sorts, des sorts attribués et des tours de magie manquants sur les personnages pré-générés pour correspondre à leurs aptitudes de classe, traits d’espèce et dons. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1721\">1721</a>]</p></li><li><p><strong>Invocation d’animaux :</strong>Correction de la configuration du jet de sauvegarde du sort afin qu’une sauvegarde réussie n’inflige aucun dégât plutôt que des dégâts réduits de moitié. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1737\">1737</a>]</p></li><li><p><strong>Chevalier occulte :</strong>Correction du nombre de sorts préparés au niveau 16. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1774\">1774</a>]</p></li><li><p><strong>Frappe brutale :</strong>Correction de la portée de l’activité Dégâts supplémentaires pour préciser que les dégâts s’appliquent à la créature touchée. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1816\">1816</a>]</p></li><li><p><strong>Pied-de-biche :</strong>Mise à jour de l’icône. [<a href=\"https://github.com/foundryvtt/foundryvtt-premium-content/issues/1858\">1858</a>]</p></li></ul>"
         }
       }
     },
@@ -2373,6 +2376,9 @@
         "Illusionist": {
           "name": "Illusionniste",
           "src": "modules/dnd-players-handbook/assets/journal-art/illusionist.webp"
+        },
+        "jmcZttoCPWV91sB1": {
+          "name": "Credo de la Paume"
         }
       }
     },
@@ -2449,61 +2455,61 @@
           "src": "modules/dnd-players-handbook/assets/journal-art/wayfarer.webp"
         },
         "Aasimar Working": {
-          "name": "Aasimar Working",
+          "name": "Aasimar au travail",
           "src": "modules/dnd-players-handbook/assets/journal-art/aasimar-working.webp"
         },
         "Dragonborn Meeting": {
-          "name": "Dragonborn Meeting",
+          "name": "Rencontre de drakéides",
           "src": "modules/dnd-players-handbook/assets/journal-art/dragonborn-meeting.webp"
         },
         "Dwarves Working": {
-          "name": "Dwarves Working",
+          "name": "Nains au travail",
           "src": "modules/dnd-players-handbook/assets/journal-art/dwarves-working.webp"
         },
         "Elves Socializing": {
-          "name": "Elves Socializing",
+          "name": "Des elfes en conversation",
           "src": "modules/dnd-players-handbook/assets/journal-art/elves-socializing.webp"
         },
         "Ship Departs City": {
-          "name": "Ship Departs City",
-          "caption": "A ship departs from a city built by High Elves.",
+          "name": "Un navire quitte la cité",
+          "caption": "Un navire quitte une cité bâtie par les hauts-elfes.",
           "src": "modules/dnd-players-handbook/assets/journal-art/ship-departs-city.webp"
         },
         "Gnomes Working on Armor": {
-          "name": "Gnomes Working on Armor",
+          "name": "Des gnomes travaillent sur une armure",
           "src": "modules/dnd-players-handbook/assets/journal-art/gnomes-working-on-armor.webp"
         },
         "Goliaths Moving Stone": {
-          "name": "Goliaths Moving Stone",
+          "name": "Des goliaths déplacent une pierre",
           "src": "modules/dnd-players-handbook/assets/journal-art/goliaths-transporting-stone.webp"
         },
         "Halflings Dining": {
-          "name": "Halflings Dining",
+          "name": "Halfelins à table",
           "src": "modules/dnd-players-handbook/assets/journal-art/halflings-dining.webp"
         },
         "Humans Celebrating": {
-          "name": "Humans Celebrating",
+          "name": "Des humains en fête",
           "src": "modules/dnd-players-handbook/assets/journal-art/humans-celebrate.webp"
         },
         "Orcs Riding": {
-          "name": "Orcs Riding",
+          "name": "Orcs à cheval",
           "src": "modules/dnd-players-handbook/assets/journal-art/orcs-riding.webp"
         },
         "Cards, Map, and Knife": {
-          "name": "Cards, Map, and Knife",
+          "name": "Cartes à jouer, carte et couteau",
           "src": "modules/dnd-players-handbook/assets/journal-art/cards-knife-map.webp"
         },
         "Tiefling": {
-          "name": "Tiefling",
+          "name": "Tieffelin",
           "src": "modules/dnd-players-handbook/assets/journal-art/tiefling.webp"
         },
         "Tiefling Types": {
-          "name": "Tiefling Types",
-          "caption": "Infernal Tiefling, Chthonic Tiefling, and Abyssal Tiefling",
+          "name": "Types de tieffelins",
+          "caption": "Tieffelin infernal, tieffelin chtonien et tieffelin abyssal.",
           "src": "modules/dnd-players-handbook/assets/journal-art/tiefling-types.webp"
         },
         "Tieflings Playing Cards": {
-          "name": "Tieflings Playing Cards",
+          "name": "Des tieffelins jouent aux cartes",
           "src": "modules/dnd-players-handbook/assets/journal-art/tieflings-playing-cards.webp"
         }
       }
@@ -2512,43 +2518,43 @@
       "name": "Illustrations",
       "pages": {
         "Fighting to Escape the Horrors of Castle Ravenloft": {
-          "name": "Fighting to Escape the Horrors of Castle Ravenloft",
+          "name": "Affronter les horreurs du château de Ravenloft pour s’enfuir",
           "src": "modules/dnd-players-handbook/assets/journal-art/fighting-to-escape-castle-ravenloft.webp"
         },
         "Herbs and Bandages": {
-          "name": "Herbs and Bandages",
+          "name": "Herbes et bandages",
           "src": "modules/dnd-players-handbook/assets/journal-art/herbs-and-bandages.webp"
         },
         "Book and Potions": {
-          "name": "Book and Potions",
+          "name": "Livre et potions",
           "src": "modules/dnd-players-handbook/assets/journal-art/book-and-potions.webp"
         },
         "Mushroom, leaf, acorn, butterfly": {
-          "name": "Mushroom, leaf, acorn, butterfly",
+          "name": "Champignon, feuille, gland et papillon",
           "src": "modules/dnd-players-handbook/assets/journal-art/mushroom-leaf-acorn-butterfly.webp"
         },
         "Shackles, Necklace, Orb": {
-          "name": "Shackles, Necklace, Orb",
+          "name": "Menottes, collier et orbe",
           "src": "modules/dnd-players-handbook/assets/journal-art/shackles-necklace-orb.webp"
         },
         "Bowl, candle, necklace": {
-          "name": "Bowl, candle, necklace",
+          "name": "Bol, bougie et collier",
           "src": "modules/dnd-players-handbook/assets/journal-art/bowl-candle-necklace.webp"
         },
         "Arrows, banner, sheath": {
-          "name": "Arrows, banner, sheath",
+          "name": "Flèches, bannière et fourreau",
           "src": "modules/dnd-players-handbook/assets/journal-art/arrows-banner-sheath.webp"
         },
         "Ax and Sword Stack": {
-          "name": "Ax and Sword Stack",
+          "name": "Amas de haches et d’épées",
           "src": "modules/dnd-players-handbook/assets/journal-art/ax-sword-stack.webp"
         },
         "Paladin Sword, Napkin, and Star": {
-          "name": "Paladin Sword, Napkin, and Star",
+          "name": "Épée de paladin, serviette et étoile",
           "src": "modules/dnd-players-handbook/assets/journal-art/paladin-sword-napkin-star.webp"
         },
         "Helmet, belt, necklace": {
-          "name": "Helmet, belt, necklace",
+          "name": "Casque, ceinture et collier",
           "src": "modules/dnd-players-handbook/assets/journal-art/helmet-belt-necklace.webp"
         }
       }
@@ -2557,30 +2563,30 @@
       "name": "Illustrations",
       "pages": {
         "Vi Escapes the Lord of Blades": {
-          "name": "Vi Escapes the Lord of Blades",
-          "caption": "In the skies of Eberron, the inventor Vi and her Fixers escape the Lord of Blades and a plumetting airship that burns with green flame!",
+          "name": "Vi échappe au Seigneur des Lames",
+          "caption": "Dans le ciel d’Eberron, l’inventrice Vi et ses réparateurs échappent au Seigneur des Lames et à un aéronef en chute libre, dévoré par des flammes vertes.",
           "src": "modules/dnd-players-handbook/assets/journal-art/vi-escapes-lord-of-blades.webp"
         },
         "Glasses and Tools": {
-          "name": "Glasses and Tools",
+          "name": "Lunettes et outils",
           "src": "modules/dnd-players-handbook/assets/journal-art/glasses-tools.webp"
         },
         "Dragonborn Warlock Channels Magic": {
-          "name": "Dragonborn Warlock Channels Magic",
-          "caption": "A Warlock channels magic through an Arcane Focus.",
+          "name": "Un occultiste drakéide canalise sa magie",
+          "caption": "Un occultiste canalise sa magie à travers un focaliseur arcanique.",
           "src": "modules/dnd-players-handbook/assets/journal-art/dragonborn-warlock-channels-magic.webp"
         },
         "Lantern and Net": {
-          "name": "Lantern and Net",
+          "name": "Lanterne et filet",
           "src": "modules/dnd-players-handbook/assets/journal-art/lantern-net.webp"
         },
         "Dragonborn Exploring with Lantern": {
-          "name": "Dragonborn Exploring with Lantern",
+          "name": "Un drakéide explore à la lanterne",
           "src": "modules/dnd-players-handbook/assets/journal-art/dragonborn-exploring-with-lantern.webp"
         },
         "Wizard and Familiar Shopping": {
-          "name": "Wizard and Familiar Shopping",
-          "caption": "A Wizard and her Familiar spend an afternoon shopping.",
+          "name": "Une magicienne et son familier font leurs emplettes",
+          "caption": "Une magicienne et son familier passent l’après-midi à faire des emplettes.",
           "src": "modules/dnd-players-handbook/assets/journal-art/wizard-familiar-shopping.webp"
         }
       }
@@ -2589,220 +2595,220 @@
       "name": "Illustrations",
       "pages": {
         "Otiluke Casts Cone of Cold": {
-          "name": "Otiluke Casts Cone of Cold",
-          "caption": "The icy Wizard Otiluke blasts monsters with Cone of Cold.",
+          "name": "Otiluke lance Cône de froid",
+          "caption": "Le glacial magicien Otiluke frappe des monstres avec un Cône de froid.",
           "src": "modules/dnd-players-handbook/assets/journal-art/otiluke-uses-cone-of-cold.webp"
         },
         "Archmages Prepare their Magic": {
-          "name": "Archmages Prepare their Magic",
-          "caption": "Archmages of Greyhawk—Jallarzi, Mordenkainen, and Bigby—prepare their magic as they open a gate to another plane.",
+          "name": "Des archimages préparent leur magie",
+          "caption": "Les archimages de Faucongris, Jallarzi, Mordenkainen et Bigby, préparent leur magie en ouvrant un passage vers un autre plan.",
           "src": "modules/dnd-players-handbook/assets/journal-art/archmages-prepare-magic.webp"
         },
         "Aasimar Wizard Casts Cone of Cold": {
-          "name": "Aasimar Wizard Casts Cone of Cold",
-          "caption": "An Aasimar Wizard uses a crystal material component to focus the magic of Cone of Cold.",
+          "name": "Un magicien aasimar lance Cône de froid",
+          "caption": "Un magicien aasimar utilise un cristal comme composante matérielle pour focaliser la magie de Cône de froid.",
           "src": "modules/dnd-players-handbook/assets/journal-art/aasimar-wizard-casts-cone-of-cold.webp"
         },
         "Point of Origin Chalk Board": {
-          "name": "Point of Origin Chalk Board",
+          "name": "Schéma du point d’origine",
           "src": "modules/dnd-players-handbook/assets/journal-art/point-of-origin-chalk-board.webp"
         },
         "Animated Brazier": {
-          "name": "Animated Brazier",
-          "caption": "A Brazier affected by the spell Animate Objects",
+          "name": "Brasero animé",
+          "caption": "Un brasero animé par le sort Animation d’objets.",
           "src": "modules/dnd-players-handbook/assets/journal-art/animated-brazier.webp"
         },
         "Goliath Warlock Casts Armor of Agathys": {
-          "name": "Goliath Warlock Casts Armor of Agathys",
-          "caption": "A Goliath Warlock calls on Armor of Agathys and Arms of Hadar to battle foes from the deep.",
+          "name": "Un occultiste goliath lance Armure d’Agathys",
+          "caption": "Un occultiste goliath fait appel à Armure d’Agathys et Bras de Hadar pour combattre des créatures venues des profondeurs.",
           "src": "modules/dnd-players-handbook/assets/journal-art/goliath-warlock-armor-agathys.webp"
         },
         "Bigby's Hand Holds Minotaur": {
-          "name": "Bigby's Hand Holds Minotaur",
-          "caption": "The Wizard Bigby uses his signature spell, Bigby's Hand, to prevent interruptions to his research.",
+          "name": "La Main de Bigby retient un minotaure",
+          "caption": "Le magicien Bigby utilise son sort emblématique, Main de Bigby, pour poursuivre ses recherches sans être interrompu.",
           "src": "modules/dnd-players-handbook/assets/journal-art/bigbys-hand-holds-minotaur.webp"
         },
         "Sorcerer Chastises Ghouls": {
-          "name": "Sorcerer Chastises Ghouls",
-          "caption": "A human Sorcerer chastises ghouls with the unpredictable energy of a Chromatic Orb.",
+          "name": "Un ensorceleur frappe des goules",
+          "caption": "Un ensorceleur humain frappe des goules avec l’énergie imprévisible d’un Orbe chromatique.",
           "src": "modules/dnd-players-handbook/assets/journal-art/sorcerer-chastises-ghouls.webp"
         },
         "Brass Dragon Casts Control Weather": {
-          "name": "Brass Dragon Casts Control Weather",
-          "caption": "A brass dragon casts Control Weather to save a community from a destructive storm.",
+          "name": "Un dragon d’airain lance Contrôle du climat",
+          "caption": "Un dragon d’airain lance Contrôle du climat pour sauver une communauté d’une tempête destructrice.",
           "src": "modules/dnd-players-handbook/assets/journal-art/brass-dragon-casts-control-weather.webp"
         },
         "Elf Cleric Casts Daylight": {
-          "name": "Elf Cleric Casts Daylight",
-          "caption": "An elf Cleric uses the spell Daylight to bring the light of dawn to a vampire court.",
+          "name": "Un clerc elfe lance Lumière du jour",
+          "caption": "Un clerc elfe lance Lumière du jour pour faire entrer la clarté de l’aube dans une cour de vampires.",
           "src": "modules/dnd-players-handbook/assets/journal-art/elf-cleric-casts-daylight.webp"
         },
         "Tiefling Cleric Casts Dispel Evil and Good": {
-          "name": "Tiefling Cleric Casts Dispel Evil and Good",
-          "caption": "A tiefling Cleric casts Dispel Evil and Good to expel an evil spirit from a possessed innocent.",
+          "name": "Un clerc tieffelin lance Dissipation du bien et du mal",
+          "caption": "Un clerc tieffelin lance Dissipation du bien et du mal pour chasser un esprit maléfique du corps d’un innocent.",
           "src": "modules/dnd-players-handbook/assets/journal-art/tiefling-cleric-casts-dispel-evil-and-good.webp"
         },
         "Dwarf Paladin Uses Divine Smite": {
-          "name": "Dwarf Paladin Uses Divine Smite",
-          "caption": "A dwarf Paladin empowers her weapon with Divine Smite, unleashing holy wrath on fiendish mezzoloths.",
+          "name": "Une paladine naine utilise Châtiment divin",
+          "caption": "Une paladine naine imprègne son arme de Châtiment divin et déchaîne sa colère sacrée sur des mezzoloths.",
           "src": "modules/dnd-players-handbook/assets/journal-art/dwarf-paladin-uses-divine-smite.webp"
         },
         "Sprite Casts Druidcraft": {
-          "name": "Sprite Casts Druidcraft",
-          "caption": "A sprite casts Druidcraft to make flowers blossom.",
+          "name": "Un esprit follet lance Druidisme",
+          "caption": "Un esprit follet lance Druidisme pour faire éclore des fleurs.",
           "src": "modules/dnd-players-handbook/assets/journal-art/sprite-casts-druidcraft.webp"
         },
         "Dragonborn Druid Uses Entangle": {
-          "name": "Dragonborn Druid Uses Entangle",
-          "caption": "A dragonborn Druid uses Entangle to stop rampaging gnolls.",
+          "name": "Un druide drakéide lance Enchevêtrement",
+          "caption": "Un druide drakéide utilise Enchevêtrement pour arrêter des gnolls déchaînés.",
           "src": "modules/dnd-players-handbook/assets/journal-art/dragonborn-druid-uses-entangle.webp"
         },
         "Evard's Black Tentacles": {
-          "name": "Evard's Black Tentacles",
-          "caption": "The Wizard Evard calls on his infamous spell, Evard's Black Tentacles, to teach reckless bandits a lesson.",
+          "name": "Tentacules Noirs d'Evard",
+          "caption": "Le magicien Évard lance ses célèbres Tentacules noirs d’Évard pour donner une leçon à des bandits imprudents.",
           "src": "modules/dnd-players-handbook/assets/journal-art/evards-black-tentacles.webp"
         },
         "Summoned Familiars": {
-          "name": "Summoned Familiars",
-          "caption": "Spirits summoned by Find Familiar take forms inspired by the mages who conjure them.",
+          "name": "Familiers invoqués",
+          "caption": "Les esprits invoqués par Appel de familier prennent des formes inspirées des mages qui les appellent.",
           "src": "modules/dnd-players-handbook/assets/journal-art/familiar-spirits.webp"
         },
         "Elf Wizard Casts Fireball": {
-          "name": "Elf Wizard Casts Fireball",
-          "caption": "An elf Wizard demonstrates the problem-solving potential of the spell Fireball.",
+          "name": "Un magicien elfe lance Boule de feu",
+          "caption": "Un magicien elfe montre comment résoudre un problème avec une Boule de feu.",
           "src": "modules/dnd-players-handbook/assets/journal-art/elf-wizard-casts-fireball.webp"
         },
         "Otto Casts Gate to the Outlands": {
-          "name": "Otto Casts Gate to the Outlands",
-          "caption": "Otto the Bard casts Gate to open a portal to the Outlands.",
+          "name": "Otto ouvre un portail vers les Terres Extérieures",
+          "caption": "Le barde Otto lance Portail pour ouvrir un passage vers les Terres Extérieures.",
           "src": "modules/dnd-players-handbook/assets/journal-art/otto-casts-gate-to-outlands.webp"
         },
         "Halfling Cleric Casts Guardian of Faith": {
-          "name": "Halfling Cleric Casts Guardian of Faith",
-          "caption": "A halfling Cleric casts Guardian of Faith to fend off a ravenous worg.",
+          "name": "Un clerc halfelin lance Gardien de la foi",
+          "caption": "Un clerc halfelin lance Gardien de la foi pour repousser un worg affamé.",
           "src": "modules/dnd-players-handbook/assets/journal-art/halfling-cleric-casts-guardian-of-faith.webp"
         },
         "Heroes Feast": {
-          "name": "Heroes Feast",
-          "caption": "The spell Heroes' Feast prepares adventurers for greatness.",
+          "name": "Festin des héros",
+          "caption": "Le sort Festin des héros prépare les aventuriers à de grandes prouesses.",
           "src": "modules/dnd-players-handbook/assets/journal-art/heroes-feast.webp"
         },
         "Aasimar Warlock Casts Hunger of Hadar": {
-          "name": "Aasimar Warlock Casts Hunger of Hadar",
-          "caption": "An aasimar Warlock exposes foes to the all-consuming Hunger of Hadar.",
+          "name": "Un occultiste aasimar lance Faim de Hadar",
+          "caption": "Un occultiste aasimar expose ses ennemis à la dévorante Faim de Hadar.",
           "src": "modules/dnd-players-handbook/assets/journal-art/aasimar-warlock-casts-hunger-of-hadar.webp"
         },
         "Ice Knife": {
-          "name": "Ice Knife",
+          "name": "Couteau de glace",
           "src": "modules/dnd-players-handbook/assets/journal-art/ice-knife.webp"
         },
         "Jallarzi's Storm of Radiance": {
-          "name": "Jallarzi's Storm of Radiance",
-          "caption": "With her spell, Jallarzi's Storm of Radiance, the Warlock Jallarzi makes vrocks regret leaving the abyss.",
+          "name": "Tempête radieuse de Jallarzi",
+          "caption": "L’occultiste Jallarzi lance sa Tempête radieuse de Jallarzi et fait regretter aux vrocks d’avoir quitté les Abysses.",
           "src": "modules/dnd-players-handbook/assets/journal-art/jallarzis-storm-of-radiance.webp"
         },
         "Human Druid Casts Lesser Restoration": {
-          "name": "Human Druid Casts Lesser Restoration",
-          "caption": "A human Druid casts Lesser Restoration to ease the suffering of a friend who was poisoned in battle.",
+          "name": "Un druide humain lance Restauration partielle",
+          "caption": "Un druide humain lance Restauration partielle pour soulager un ami empoisonné au combat.",
           "src": "modules/dnd-players-handbook/assets/journal-art/human-druid-casts-lesser-restoration.webp"
         },
         "Human Wizard Fends Off Peril": {
-          "name": "Human Wizard Fends Off Peril",
-          "caption": "A human Wizard fends off peril with Mage Armor and the unerring bolts of Magic Missile.",
+          "name": "Un magicien humain repousse le danger",
+          "caption": "Un magicien humain écarte le danger grâce à Armure du mage et aux projectiles infaillibles de Projectile magique.",
           "src": "modules/dnd-players-handbook/assets/journal-art/human-wizards-fends-off-peril.webp"
         },
         "Melf Takes Aim at a Rampaging Troll": {
-          "name": "Melf Takes Aim at a Rampaging Troll",
-          "caption": "The daring Wizard Melf takes aim at a rampaging troll with Melf's Acid Arrow.",
+          "name": "Melf vise un troll déchaîné",
+          "caption": "L’audacieux magicien Melf vise un troll déchaîné avec sa Flèche acide de Melf.",
           "src": "modules/dnd-players-handbook/assets/journal-art/melf-takes-aim.webp"
         },
         "Mordenkainen Welcomes Guests": {
-          "name": "Mordenkainen Welcomes Guests",
-          "caption": "The Wizard Mordenkainen welcomes guests to his magical dwelling. Mordenkainen's Magnificent Mansion.",
+          "name": "Mordenkainen accueille ses invités",
+          "caption": "Le magicien Mordenkainen accueille ses invités dans son Manoir somptueux de Mordenkainen.",
           "src": "modules/dnd-players-handbook/assets/journal-art/mordenkainen-welcomes-guests.webp"
         },
         "Phantom Steed": {
-          "name": "Phantom Steed",
+          "name": "Monture fantôme",
           "src": "modules/dnd-players-handbook/assets/journal-art/phantom-steed.webp"
         },
         "Dwarf Turned to Stone": {
-          "name": "Dwarf Turned to Stone",
-          "caption": "A dwarf had an unfortunate encounter with the indigo ray of Prismatic Spray.",
+          "name": "Nain pétrifié",
+          "caption": "Un nain a eu la malchance de croiser le rayon indigo d’un sort de Projection prismatique.",
           "src": "modules/dnd-players-handbook/assets/journal-art/dwarf-turned-to-stone.webp"
         },
         "Programmed Illusion": {
-          "name": "Programmed Illusion",
-          "caption": "A spellcaster could use Programmed Illusion to cause a watchdog to appear and kindly ask intruders to leave.",
+          "name": "Illusion programmée",
+          "caption": "Avec Illusion programmée, on pourrait faire apparaître un chien de garde et inviter poliment les intrus à partir.",
           "src": "modules/dnd-players-handbook/assets/journal-art/programmed-illusion.webp"
         },
         "Human Cleric Casts Raise Dead": {
-          "name": "Human Cleric Casts Raise Dead",
-          "caption": "A human Cleric casts Raise Dead to return a fallen comrade to life.",
+          "name": "Un clerc humain lance Rappel à la vie",
+          "caption": "Un clerc humain lance Rappel à la vie pour ramener un camarade tombé au combat.",
           "src": "modules/dnd-players-handbook/assets/journal-art/human-cleric-casts-raise-dead.webp"
         },
         "Gnome Bard Casts Scrying Spell": {
-          "name": "Gnome Bard Casts Scrying Spell",
-          "caption": "The Scrying spell helps a gnome Bard keep in touch with friends and family around the world.",
+          "name": "Un barde gnome lance Scrutation",
+          "caption": "Grâce au sort Scrutation, un barde gnome garde le contact avec ses proches aux quatre coins du monde.",
           "src": "modules/dnd-players-handbook/assets/journal-art/gnome-bard-casts-scrying-spell.webp"
         },
         "Rival Mages Use Shapechange": {
-          "name": "Rival Mages Use Shapechange",
-          "caption": "Rival mages use Shapechange to transform into a Beholder and a Behir during a magical duel.",
+          "name": "Des mages rivaux changent de forme",
+          "caption": "Au cours d’un duel magique, deux mages rivaux utilisent Changement de forme pour se transformer en tyrannœil et en béhir.",
           "src": "modules/dnd-players-handbook/assets/journal-art/rival-mages-battle-in-shapechange.webp"
         },
         "Silent Image Illusion": {
-          "name": "Silent Image Illusion",
-          "caption": "Silent Image can concoct illusions of the mundane and the whimsical.",
+          "name": "Illusion créée par Image silencieuse",
+          "caption": "Image silencieuse permet de créer des illusions aussi bien ordinaires que fantaisistes.",
           "src": "modules/dnd-players-handbook/assets/journal-art/silent-image-illusion.webp"
         },
         "Human Druid with Bear": {
-          "name": "Human Druid with Bear",
-          "caption": "A human Druid uses Speak with Animals to chat with his best bear friend.",
+          "name": "Un druide humain avec un ours",
+          "caption": "Un druide humain utilise Communication avec les animaux pour bavarder avec son meilleur ami, un ours.",
           "src": "modules/dnd-players-handbook/assets/journal-art/human-druid-with-bear.webp"
         },
         "Goliath Cleric Casts Spiritual Weapon": {
-          "name": "Goliath Cleric Casts Spiritual Weapon",
-          "caption": "A goliath Cleric casts Spiritual Weapon in battle with an umber hulk.",
+          "name": "Un clerc goliath lance Arme spirituelle",
+          "caption": "Un clerc goliath lance Arme spirituelle en combattant un mastodonte des ombres.",
           "src": "modules/dnd-players-handbook/assets/journal-art/goliath-cleric-casts-spiritual-weapon.webp"
         },
         "Ranger Casts Summon Fey": {
-          "name": "Ranger Casts Summon Fey",
-          "caption": "A Ranger casts Summon Fey, conjuring a fuming fey spirit to confront a marauding merrow.",
+          "name": "Un rôdeur lance Invocation de fée",
+          "caption": "Un rôdeur lance Invocation de fée et fait apparaître un esprit féerique furieux pour affronter un merrow qui rôde.",
           "src": "modules/dnd-players-handbook/assets/journal-art/ranger-casts-summon-fey.webp"
         },
         "Tasha Casts Tasha's Bubbling Cauldron": {
-          "name": "Tasha Casts Tasha's Bubbling Cauldron",
-          "caption": "The legendary witch Tasha uses her spell, Tasha's Bubbling Cauldron, to produce a magic potion.",
+          "name": "Tasha lance Chaudron bouillonnant de Tasha",
+          "caption": "La légendaire sorcière Tasha concocte une potion magique avec son Chaudron bouillonnant de Tasha.",
           "src": "modules/dnd-players-handbook/assets/journal-art/tashas-casts-bubbling-cauldron.webp"
         },
         "Red Wizard Orders Skeletal Servants": {
-          "name": "Red Wizard Orders Skeletal Servants",
-          "caption": "A red Wizard of Thay orders skeletal servants to heap riches on the disk of Tenser's Floating Disk.",
+          "name": "Un magicien rouge commande à ses serviteurs squelettiques",
+          "caption": "Un magicien rouge de Thay ordonne à ses serviteurs squelettiques d’entasser des richesses sur le Disque flottant de Tenser.",
           "src": "modules/dnd-players-handbook/assets/journal-art/red-wizard-orders-skeletal-servants.webp"
         },
         "Trees as a Transportation Network": {
-          "name": "Trees as a Transportation Network",
-          "caption": "Transport via Plants and Tree Stride turn trees into a transportation network.",
+          "name": "Un réseau de transport par les arbres",
+          "caption": "Transport par les plantes et Passage par les arbres transforment les arbres en réseau de transport.",
           "src": "modules/dnd-players-handbook/assets/journal-art/trees-are-a-transportation-network.webp"
         },
         "Gnome Bard Casts Vicious Mockery": {
-          "name": "Gnome Bard Casts Vicious Mockery",
-          "caption": "A gnome Bard casts Vicious Mockery to skewer a kobold with magical insults.",
+          "name": "Un barde gnome lance Moquerie cruelle",
+          "caption": "Un barde gnome lance Moquerie cruelle pour accabler un kobold d’insultes magiques.",
           "src": "modules/dnd-players-handbook/assets/journal-art/gnome-bard-casts-vicious-mockery.webp"
         },
         "Tiefling Sorcerer Unleashes Vitriolic Sphere": {
-          "name": "Tiefling Sorcerer Unleashes Vitriolic Sphere",
-          "caption": "A tiefling Sorcerer unleashes Vitriolic Sphere on nothics.",
+          "name": "Un ensorceleur tieffelin lance Sphère vitriolique",
+          "caption": "Un ensorceleur tieffelin lance Sphère vitriolique sur des nothics.",
           "src": "modules/dnd-players-handbook/assets/journal-art/tiefling-sorcerer-unleashes-vitriolic-sphere.webp"
         },
         "Visit Aquatic Realms": {
-          "name": "Visit Aquatic Realms",
-          "caption": "Spells like Water Breathing and Water Walk assist visits to aquatic realms.",
+          "name": "Visite des royaumes aquatiques",
+          "caption": "Des sorts comme Respiration aquatique et Marche sur l’eau facilitent les visites dans les royaumes aquatiques.",
           "src": "modules/dnd-players-handbook/assets/journal-art/visit-aquatic-realms.webp"
         },
         "Halfling Warlock Zaps Zombie": {
-          "name": "Halfling Warlock Zaps Zombie",
-          "caption": "A halfling Warlock zaps a zombie with the grasping lightning of Witch Bolt.",
+          "name": "Un occultiste halfelin foudroie un zombie",
+          "caption": "Un occultiste halfelin frappe un zombie avec la foudre persistante d’un Éclair ensorcelé.",
           "src": "modules/dnd-players-handbook/assets/journal-art/halfling-warlock-zaps-zombie.webp"
         }
       }

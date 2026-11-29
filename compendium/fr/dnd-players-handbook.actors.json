@@ -1,24 +1,5 @@
 {
-  "label": "Actors",
-  "mapping": {
-    "movement": {
-      "path": "system.attributes.movement",
-      "converter": "movement"
-    },
-    "token": {
-      "path": "prototypeToken.sight.range",
-      "converter": "sightRange"
-    },
-    "items": {
-      "path": "items",
-      "converter": "items"
-    },
-    "effects": {
-      "path": "effects",
-      "converter": "effects"
-    },
-    "tokenName": "prototypeToken.name"
-  },
+  "label": "Acteurs",
   "folders": {
     "Aberrant Spirits": "Esprits Aberrants",
     "Animated Objects": "Objets Animés",
@@ -90,6 +71,36 @@
         "Psychic Slam": {
           "name": "Coup Psychique",
           "description": "<p><em>Jet d'attaque au corps à corps :</em> Bonus égal à votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché : </em>1d8 + 3 + le niveau du sort dégâts psychiques.</p>"
+        },
+        "phbaoiClawSlaadO": {
+          "description": "<p> <em>Jet d'attaque au corps à corps :</em> Bonus égal à votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché :</em> 1d10 + 3 + le niveau du sort dégâts tranchants, et la cible ne peut pas récupère points de vie until the start of the spirc'est next turn.</p>",
+          "requirements": "Slaad uniquement"
+        },
+        "phbaoiEyeRayBeho": {
+          "description": "<p> <em>Jet d'attaque à distance :</em> Bonus égal à votre modificateur d'attaque de sort, portée 45 m <em>Touché :</em> 1d8 + 3 + le niveau du sort dégâts psychiques.</p>",
+          "requirements": "Tyrannœil uniquement"
+        },
+        "phbaoiPsychicSla": {
+          "description": "<p><em>Jet d'attaque au corps à corps :</em> Bonus égal à votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché : </em>1d8 + 3 + le niveau du sort dégâts psychiques.</p>",
+          "requirements": "Flagelleur mental uniquement"
+        },
+        "phbaoiRegenerati": {
+          "description": "<p>L'esprit récupère [[/healing 5]]{5 points de vie} au début de son tour si elle a au moins 1 point de vie.</p>",
+          "requirements": "Slaad uniquement",
+          "activities": {
+            "dnd5eactivity000": {
+              "condition": "au début de son tour, s’il lui reste au moins 1 point de vie"
+            }
+          }
+        },
+        "phbaoiWhispering": {
+          "description": "<p> At the start of each of ses tours, l'esprit émet de l'énergie psionique if it n'a pas l'état neutralisé. <em>Jet de sauvegarde de Sagesse :</em> DD égal à votre DD de sauvegarde de sort, chaque créature (other than you) dans un rayon de 1,50 m of l'esprit. <em>Échec :</em> 2d6 dégâts psychiques.</p>",
+          "requirements": "Flagelleur mental uniquement",
+          "activities": {
+            "dnd5eactivity000": {
+              "condition": "au début de son tour"
+            }
+          }
         }
       }
     },
@@ -147,11 +158,11 @@
       "description": "<p>@Embed[Compendium.dnd-players-handbook.spells.Item.phbsplArcaneEye0 caption=false]</p>",
       "items": {
         "Move": {
-          "name": "Move",
+          "name": "Déplacement",
           "description": "<p>En tant qu'action bonus, vous pouvez déplacer l'œil jusqu\\'à 9 m dans n'importe quelle direction. Un obstacle solide blocks the eye’s movement, but l'œil peut passer through an opening aussi petite que 2,5 cm in diameter.</p>",
           "activities": {
             "utility": {
-              "condition": "Bonus Action used by summoner"
+              "condition": "Action bonus de l’invocateur"
             }
           }
         }
@@ -194,12 +205,52 @@
     "Barbarian": {
       "name": "Barbare",
       "tokenName": "Barbare",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbBarbarian0000]{Barbarian}</td><td>Battle</td><td>Strength</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgSailor00000]{Sailor}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspGoliath0000]{Goliath}</td><td>Giant, Goblin</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrbBarbarian0]{Barbarian}</td><td>15</td><td>13</td><td>14</td><td>10</td><td>12</td><td>8</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Chaotic</td><td>Rebellious</td></tr><tr><td>Evil</td><td>Vengeful</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbBarbarian0000]{Barbarian}</td><td>Battle</td><td>Strength</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgSailor00000]{Sailor}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspGoliath0000]{Goliath}</td><td>Giant, Goblin</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrbBarbarian0]{Barbarian}</td><td>15</td><td>13</td><td>14</td><td>10</td><td>12</td><td>8</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Chaotic</td><td>Rebellious</td></tr><tr><td>Evil</td><td>Vengeful</td></tr></tbody></table>",
+      "items": {
+        "EvGUbT0GwNyKtr2d": {
+          "activities": {
+            "Z288a0QXgaNbdZmP": {
+              "name": "Agripper/Pousser",
+              "chatFlavor": "Tentative d’agripper ou de bousculer"
+            }
+          }
+        },
+        "GvhSNlhQ3d55IeYu": {
+          "name": "Tonnerre des tempêtes",
+          "description": "<p>Lorsque vous subissez des dégâts de la part d’une créature dans un rayon de 18 m, vous pouvez jouer votre Réaction pour lui infliger 1d8 dégâts de tonnerre.</p>",
+          "requirements": "Goliath (géant des tempêtes)",
+          "activities": {
+            "3eWfDnXfYJVJqT1z": {
+              "name": "Tonnerre des tempêtes",
+              "condition": "Lorsque vous subissez des dégâts de la part d’une créature dans un rayon de 18 m"
+            }
+          }
+        },
+        "k37mMSY3YgT1crFI": {
+          "activities": {
+            "dnd5eactivity000": {
+              "name": "Dépenser une utilisation de Rage"
+            }
+          }
+        }
+      }
     },
     "Bard": {
       "name": "Barde",
       "tokenName": "Bard",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbBard000000000]{Bard}</td><td>Performing</td><td>Charisma</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgEntertainer]{Entertainer}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspChthonicTie]{Tiefling, Chthonic}</td><td>Halfling, Giant</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrdBard000000]{Bard}</td><td>8</td><td>14</td><td>12</td><td>13</td><td>10</td><td>15</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Selfish</td></tr><tr><td>Evil</td><td>Greedy</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbBard000000000]{Bard}</td><td>Performing</td><td>Charisma</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgEntertainer]{Entertainer}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspChthonicTie]{Tiefling, Chthonic}</td><td>Halfling, Giant</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbbrdBard000000]{Bard}</td><td>8</td><td>14</td><td>12</td><td>13</td><td>10</td><td>15</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Selfish</td></tr><tr><td>Evil</td><td>Greedy</td></tr></tbody></table>",
+      "items": {
+        "I4eCE9B2a6cmgpVG": {
+          "name": "Artiste",
+          "description": "<p><strong>Valeurs de caractéristique.</strong> Force, Dextérité, Charisme</p><p><strong>Don.</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftMusician000]{Musicien}</p><p><strong>Maîtrises de compétence.</strong> Acrobaties et Représentation</p><p><strong>Maîtrise d'outils.</strong> <em>Choisissez un </em> <em>Instrument de musique</em></p><p><strong>Équipement.</strong> <em>Choississez A ou B : </em> (A) Instrument de musique (identique à ci-dessus), 2  @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{Costumes},  @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMirror00000]{Miroir},  @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{Parfum},  @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Tenue de voyage}, 11 po ; ou (B) 50 po</p><p>Vous avez passé le plus clair de votre jeunesse à suivre les foires et carnavals itinérants, effectuant de menus travaux pour les musiciens et acrobates en échange de leçons. Vous avez peu être appris à marcher sur une corde raide, à jouer du luth dans un style particulier ou à réciter des poèmes avec une diction impécable. Aujourd'hui encore, vous aimez être applaudi et rêvez de remonter sur scène.</p>"
+        },
+        "ZmfJDR72A3RoT5ln": {
+          "requirements": "Tieffelin"
+        },
+        "x7y7AlnILNsqdGRZ": {
+          "requirements": "Barde"
+        }
+      }
     },
     "Bat": {
       "name": "Chauve-souris",
@@ -226,7 +277,7 @@
           "activities": {
             "Charge": {
               "name": "Charge",
-              "condition": "has moved at least 20 feet straight toward the target"
+              "condition": "s’est déplacé d’au moins 6 m en ligne droite vers la cible"
             }
           },
           "effects": {
@@ -256,7 +307,7 @@
           "activities": {
             "Escape Check": {
               "name": "Test d'évasion",
-              "condition": "Taken by Grappled creature to Escape"
+              "condition": "Effectuée par la créature agrippée pour se libérer"
             }
           },
           "effects": {
@@ -343,7 +394,8 @@
       "items": {
         "Pack Tactics": {
           "name": "Tactiques de Meute",
-          "description": "<p> L'esprit a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>"
+          "description": "<p> L'esprit a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>",
+          "requirements": "Un allié à 1,50 m ou moins de la cible"
         },
         "Multiattack": {
           "name": "Attaques Multiples",
@@ -389,6 +441,18 @@
         "Rend": {
           "name": "Lacération",
           "description": "<p> <em>Jet d'attaque au corps à corps :</em> Bonus égal à votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché :</em> 1d8 + 4 + le niveau du sort dégâts perforants.</p>"
+        },
+        "phbaoiFlybyAirOn": {
+          "description": "<p> L'esprit ne provoque pas d'attaque d'opportunité lorsqu'il s'éloigne hors de portée d'un ennemi en volant.</p>",
+          "requirements": "Air uniquement"
+        },
+        "phbaoiPackTactic": {
+          "description": "<p> L'esprit a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>",
+          "requirements": "Terre et eau uniquement"
+        },
+        "phbaoiWaterBreat": {
+          "description": "<p> L'esprit peut respirer uniquement sous l'eau.</p>",
+          "requirements": "Eau uniquement"
         }
       }
     },
@@ -399,7 +463,8 @@
       "items": {
         "Pack Tactics": {
           "name": "Tactiques de Meute",
-          "description": "<p> L'esprit a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>"
+          "description": "<p> L'esprit a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>",
+          "requirements": "Un allié à 1,50 m ou moins de la cible"
         },
         "Water Breathing": {
           "name": "Respiration Aquatique",
@@ -434,7 +499,7 @@
           "description": "<p>La main push a Très grande taille ou inférieure creature dans un rayon de 1,50 m of it. La cible must succeed on a Strength jet de sauvegarde, or the hand pushes la cible jusqu\\'à 1,50 m plus a number of feet equal to five times votre modificateur de caractéristique d'incantation. The hand moves with la cible, remaining dans un rayon de 1,50 m of it.</p>",
           "activities": {
             "save": {
-              "chatFlavor": "[[5 + 5 * @flags.dnd5e.summon.mod]] foot push"
+              "chatFlavor": "Repoussement de [[5 + 5 * @flags.dnd5e.summon.mod]] pieds"
             }
           }
         },
@@ -447,7 +512,7 @@
             },
             "Crush": {
               "name": "Écraser",
-              "condition": "has a creature grappled"
+              "condition": "a agrippé une créature"
             }
           }
         },
@@ -586,6 +651,16 @@
         "Healing Touch": {
           "name": "Toucher Guérisseur",
           "description": "<p> L'esprit touche une autre créature. La cible récupère des points de vie égaux à 2d8 + le niveau du sort.</p>"
+        },
+        "phbaoiRadiantMac": {
+          "description": "<p><em>Jet d'attaque au corps à corps :</em> Bonus égal à votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché :</em> 1d10 + 3 + le niveau du sort dégâts radiants, and l'esprit peut choisir itself or another creature qu'il peut voir dans un rayon de 3 m de la cible. The chosen creature gains [[/healing 1d10 type=temphp]]{1d10 Temporary points de vie}.</p>",
+          "uname": "Arme non identifiée",
+          "activities": {
+            "tSzyBPqojqmyiakj": {
+              "name": "Soin temporaire",
+              "range": "portée déterminée par la cible de l’attaque"
+            }
+          }
         }
       }
     },
@@ -596,7 +671,8 @@
       "items": {
         "Life Bond": {
           "name": "Lien Vital",
-          "description": "<p> When you récupère points de vie from un sort de niveau 1 ou plus, la monture récupère the same number of points de vie if vous êtes dans un rayon de 1,50 m of it.</p>"
+          "description": "<p> When you récupère points de vie from un sort de niveau 1 ou plus, la monture récupère the same number of points de vie if vous êtes dans un rayon de 1,50 m of it.</p>",
+          "requirements": "Vous récupérez des points de vie grâce à un sort"
         },
         "Otherworldly Slam": {
           "name": "Coup d'un Autre Monde",
@@ -631,21 +707,48 @@
           "description": "<p><em>Déclencheur :</em> L'esprit subit des dégâts infligés par une créature. <em>Réponse :</em> L'esprit effectue a [[/item Slam]] attack against cette créature si possible, ou l'esprit moves jusqu'à la moitié de sa Vitesse toward cette créature without provoking attaque(s) d'opportunité.</p>",
           "activities": {
             "utility": {
-              "condition": "the spirit takes damage from a creature"
+              "condition": "l’esprit subit des dégâts infligés par une créature"
             }
-          }
+          },
+          "requirements": "Subit des dégâts infligés par une créature"
         }
       }
     },
     "Cleric": {
       "name": "Clerc",
       "tokenName": "Cleric",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCleric0000000]{Cleric}</td><td>Gods</td><td>Wisdom</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgGuard000000]{Guard}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDwarf000000]{Dwarf}</td><td>Common Sign Language, Dwarvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbclcCleric0000]{Cleric}</td><td>14</td><td>8</td><td>13</td><td>10</td><td>15</td><td>12</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Loyal</td></tr><tr><td>Good</td><td>Helpful</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCleric0000000]{Cleric}</td><td>Gods</td><td>Wisdom</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgGuard000000]{Guard}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDwarf000000]{Dwarf}</td><td>Common Sign Language, Dwarvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbclcCleric0000]{Cleric}</td><td>14</td><td>8</td><td>13</td><td>10</td><td>15</td><td>12</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Loyal</td></tr><tr><td>Good</td><td>Helpful</td></tr></tbody></table>",
+      "items": {
+        "q083H1sLlwNIzcYH": {
+          "requirements": "Clerc"
+        },
+        "wCm876rs73aLspi8": {
+          "activities": {
+            "LPW3NsIFCn3pYMjY": {
+              "target": "agrippée, neutralisée ou entravée"
+            }
+          }
+        }
+      }
     },
     "Conjured Air Elemental": {
       "name": "Élémentaire d'Air Conjuré",
       "tokenName": "Conjured Air Elemental",
-      "description": "<p>@Embed[Compendium.dnd-players-handbook.spells.Item.phbsplConjureEle caption=false]</p>"
+      "description": "<p>@Embed[Compendium.dnd-players-handbook.spells.Item.phbsplConjureEle caption=false]</p>",
+      "items": {
+        "1sm4KQqflaDX7MEu": {
+          "activities": {
+            "dnd5eactivity000": {
+              "name": "Jet de sauvegarde initial",
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
+            },
+            "OeBjTLqhK4uDBBuD": {
+              "name": "Jet de sauvegarde entravé",
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
+            }
+          }
+        }
+      }
     },
     "Conjured Animals": {
       "name": "Animaux Conjurés",
@@ -657,7 +760,16 @@
           "description": "<p>Whenever the pack se déplace dans un rayon de 3 m of une créature que vous pouvez voir et whenever une créature que vous pouvez voir enters a space dans un rayon de 3 m of the pack ou y termine son tour, vous pouvez forcer cette créature à make a Dexterity jet de sauvegarde. En cas de jet de sauvegarde raté, la créature subit 3d10 dégâts tranchants. A creature makes this save only once per turn.</p>",
           "activities": {
             "save": {
-              "condition": "visible creature moves or ends its turn within 10 feet of the pack"
+              "condition": "une créature visible se déplace ou termine son tour à 3 m ou moins de la meute"
+            }
+          }
+        },
+        "mIZgvTKkVZYLRyr3": {
+          "activities": {
+            "yUqAwXvHHTP4NVjE": {
+              "name": "Accorder l’effet",
+              "duration": "tant que la cible est à 1,50 m ou moins de la meute",
+              "target": "l’invocateur"
             }
           }
         }
@@ -674,11 +786,11 @@
           "activities": {
             "Initial Save": {
               "name": "Jet de sauvegarde initial",
-              "condition": "a creature you can see enters the spirit’s space or starts its turn within 5 feet of the spirit"
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
             },
             "Save while Restrained": {
               "name": "Jet de sauvegarde entravé",
-              "condition": "a creature you can see enters the spirit’s space or starts its turn within 5 feet of the spirit"
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
             }
           },
           "effects": {
@@ -700,7 +812,7 @@
           "description": "<p>@Embed[Compendium.dnd-players-handbook.spells.Item.phbsplConjureFey caption=false]</p>",
           "activities": {
             "attack": {
-              "condition": "upon appearing"
+              "condition": "à son apparition"
             },
             "Teleport and Attack": {
               "name": "Téléportation et Attaque"
@@ -726,11 +838,11 @@
           "activities": {
             "Initial Save": {
               "name": "Jet de sauvegarde initial",
-              "condition": "a creature you can see enters the spirit’s space or starts its turn within 5 feet of the spirit"
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
             },
             "Save while Restrained": {
               "name": "Jet de sauvegarde entravé",
-              "condition": "a creature you can see enters the spirit’s space or starts its turn within 5 feet of the spirit"
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
             }
           },
           "effects": {
@@ -753,11 +865,11 @@
           "activities": {
             "Initial Save": {
               "name": "Jet de sauvegarde initial",
-              "condition": "a creature you can see enters the spirit’s space or starts its turn within 5 feet of the spirit"
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
             },
             "Save while Restrained": {
               "name": "Jet de sauvegarde entravé",
-              "condition": "a creature you can see enters the spirit’s space or starts its turn within 5 feet of the spirit"
+              "condition": "une créature que vous voyez entre dans l’espace de l’esprit ou commence son tour à 1,50 m ou moins de lui"
             }
           },
           "effects": {
@@ -779,7 +891,12 @@
         },
         "Constrict": {
           "name": "Constriction",
-          "description": "<p><em>Jet de sauvegarde de Force :</em> DD 12, une créature de Taille Moyenne ou inférieure que la créature peut voir dans un rayon de 1,50 m. <em>Échec :</em> 7 (3d4) dégâts contondants, et la cible a l'état &amp;Reference[grappled] (escape DD 12).</p>"
+          "description": "<p><em>Jet de sauvegarde de Force :</em> DD 12, une créature de Taille Moyenne ou inférieure que la créature peut voir dans un rayon de 1,50 m. <em>Échec :</em> 7 (3d4) dégâts contondants, et la cible a l'état &amp;Reference[grappled] (escape DD 12).</p>",
+          "activities": {
+            "dnd5eactivity000": {
+              "target": "créature de taille M ou inférieure"
+            }
+          }
         }
       }
     },
@@ -829,6 +946,29 @@
               "condition": "The spirit takes damage from a creature."
             }
           }
+        },
+        "phbaoiBerserkLas": {
+          "description": "<p><em>Déclencheur :</em> L'esprit subit des dégâts infligés par une créature. <em>Réponse :</em> L'esprit effectue a [[/item Slam]] attack against cette créature si possible, ou l'esprit moves jusqu'à la moitié de sa Vitesse toward cette créature without provoking attaque(s) d'opportunité.</p>",
+          "requirements": "Argile uniquement",
+          "activities": {
+            "dnd5eactivity000": {
+              "name": "Attaquer ou se déplacer",
+              "condition": "L’esprit subit des dégâts infligés par une créature."
+            }
+          }
+        },
+        "phbaoiHeatedBody": {
+          "description": "<p> Une créature qui touche l'esprit avec une attaque au corps à corps or that starts its turn in a agripper l'esprit subit 1d10 dégâts de feu.</p>",
+          "requirements": "Métal uniquement",
+          "activities": {
+            "dnd5eactivity000": {
+              "name": "Dégâts au contact"
+            }
+          }
+        },
+        "phbaoiStonyLetha": {
+          "description": "<p> Quand une créature commence son tour dans un rayon de 3 m de l'esprit, l'esprit peut le cibler avec de l'énergie magique if the spirqu'il peut voir it. <em>Jet de sauvegarde de Sagesse :</em> DD égal à votre DD de sauvegarde de sort, la cible. <em>Échec :</em> Jusqu'au début de son prochain tour, la cible ne peut pas make attaque(s) d'opportunité, and its Vitesse est réduite de moitié.</p>",
+          "requirements": "Pierre uniquement"
         }
       }
     },
@@ -896,9 +1036,11 @@
           "activities": {
             "Temporary Healing": {
               "name": "Soin temporaire",
-              "condition": "on hit with Radiant Mace"
+              "condition": "lors d’une attaque réussie avec la Masse radiante",
+              "range": "portée déterminée par la cible de l’attaque"
             }
-          }
+          },
+          "uname": "Arme non identifiée"
         },
         "Healing Touch": {
           "name": "Toucher Guérisseur",
@@ -917,7 +1059,7 @@
           "activities": {
             "Explode": {
               "name": "Exploser",
-              "condition": "when the spirit drops to 0 Hit Points or the spell ends"
+              "condition": "quand l’esprit tombe à 0 point de vie ou que le sort prend fin"
             }
           }
         },
@@ -946,7 +1088,7 @@
       "description": "<p>@Embed[Compendium.dnd-players-handbook.spells.Item.phbsplSummonFien caption=false]</p>",
       "items": {
         "Devil’s Sight": {
-          "name": "Devil’s Sight",
+          "name": "Vue du diable",
           "description": "<p> L'obscurité magique n'entrave pas la Vision dans le noir de l'esprit..</p>"
         },
         "Magic Resistance": {
@@ -982,7 +1124,8 @@
       "items": {
         "Pack Tactics": {
           "name": "Tactiques de Meute",
-          "description": "<p>Le loup a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>"
+          "description": "<p>Le loup a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>",
+          "requirements": "Un allié à 1,50 m ou moins de la cible"
         },
         "Bite": {
           "name": "Morsure",
@@ -1000,19 +1143,24 @@
           "description": "<p>Lorsque vous invoquez l'esprit, choisissez l'une de ses Résistances. Vous avez la Résistance au type de dégâts choisi jusqu'à la fin du sort.</p><section id=\"secret-FlNLM1mGXlBLAFfA\" class=\"secret\"><p><strong>Note Foundry</strong></p><p>Active effects et activities applying those effects on this item are provided for optional application of the chosen résistance.</p></section>",
           "activities": {
             "Share Acid Resistance": {
-              "name": "Partager la résistance à l'acide"
+              "name": "Partager la résistance à l'acide",
+              "target": "l’invocateur de l’esprit"
             },
             "Share Cold Resistance": {
-              "name": "Partager la résistance au froid"
+              "name": "Partager la résistance au froid",
+              "target": "l’invocateur de l’esprit"
             },
             "Share Fire Resistance": {
-              "name": "Partager la résistance au feu"
+              "name": "Partager la résistance au feu",
+              "target": "l’invocateur de l’esprit"
             },
             "Share Lightning Resistance": {
-              "name": "Partager la résistance à la foudre"
+              "name": "Partager la résistance à la foudre",
+              "target": "l’invocateur de l’esprit"
             },
             "Share Poison Resistance": {
-              "name": "Partager la résistance au poison"
+              "name": "Partager la résistance au poison",
+              "target": "l’invocateur de l’esprit"
             }
           },
           "effects": {
@@ -1065,7 +1213,36 @@
     "Druid": {
       "name": "Druide",
       "tokenName": "Druide",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbDruid00000000]{Druid}</td><td>Nature</td><td>Wisdom</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgFarmer00000]{Farmer}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspHuman000000]{Human}</td><td>Elvish, Halfling</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbdrdDruid00000]{Druid}</td><td>8</td><td>12</td><td>14</td><td>13</td><td>15</td><td>10</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Disinterested</td></tr><tr><td>Good</td><td>Honest</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbDruid00000000]{Druid}</td><td>Nature</td><td>Wisdom</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgFarmer00000]{Farmer}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspHuman000000]{Human}</td><td>Elvish, Halfling</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbdrdDruid00000]{Druid}</td><td>8</td><td>12</td><td>14</td><td>13</td><td>15</td><td>10</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Disinterested</td></tr><tr><td>Good</td><td>Honest</td></tr></tbody></table>",
+      "effects": {
+        "dnd5ebloodied000": {
+          "name": "Ensanglanté"
+        }
+      },
+      "items": {
+        "4YSgR9yn3RM5kodt": {
+          "requirements": "Druide"
+        },
+        "6X4XUT3pNmsX4Nh0": {
+          "requirements": "Druide"
+        },
+        "91Kq8hxlfAuThyal": {
+          "requirements": "Druide"
+        },
+        "rYrIKSgZ5ZQdCXYX": {
+          "requirements": "Druide"
+        },
+        "rqZ1UportFs86WHw": {
+          "materials": "la tige d’une plante épineuse"
+        },
+        "r3In5XDSF6eolBuL": {
+          "activities": {
+            "bsWqOT06BB3Vb2hg": {
+              "target": "Inconscient"
+            }
+          }
+        }
+      }
     },
     "Duplicate": {
       "name": "Duplicata",
@@ -1112,6 +1289,10 @@
         "Slam": {
           "name": "Coup",
           "description": "<p> <em>Jet d'attaque au corps à corps :</em> Bonus égal à votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché :</em> 1d10 + 4 + le niveau du sort Bludgeoning (Terre uniquement), Cold (Eau uniquement), Lightning (Air uniquement), or Fire (Feu uniquement) damage.</p>"
+        },
+        "phbaoiAmorphousF": {
+          "description": "<p> L'esprit peut traverser un espace aussi étroit que de largeur 2,5 cm sans que cela compte comme terrain difficile.</p>",
+          "requirements": "Air, feu et eau uniquement"
         }
       }
     },
@@ -1134,7 +1315,13 @@
         },
         "Trample": {
           "name": "Piétinement",
-          "description": "<p> <em>Jet de sauvegarde de Dextérité :</em> DD 16, une créature dans un rayon de 1,50 m qui a l'état à terre. <em>Échec :</em> 17 (2d10 + 6) dégâts contondants. <em>Réussite :</em> Moitié des dégâts.</p>"
+          "description": "<p> <em>Jet de sauvegarde de Dextérité :</em> DD 16, une créature dans un rayon de 1,50 m qui a l'état à terre. <em>Échec :</em> 17 (2d10 + 6) dégâts contondants. <em>Réussite :</em> Moitié des dégâts.</p>",
+          "requirements": "La cible est à terre",
+          "activities": {
+            "dnd5eactivity000": {
+              "target": "est à terre"
+            }
+          }
         }
       }
     },
@@ -1163,7 +1350,7 @@
           "description": "<p>Au début de chacun de vos tours, le chien tente de mordre un ennemi dans un rayon de 1,50 m of it. That enemy must succeed on a Dexterity jet de sauvegarde or subit 4d8 dégâts de force.</p>",
           "activities": {
             "save": {
-              "condition": "start of your turn"
+              "condition": "Au début de votre tour"
             }
           }
         }
@@ -1219,7 +1406,8 @@
       "items": {
         "Life Bond": {
           "name": "Lien Vital",
-          "description": "<p> When you récupère points de vie from un sort de niveau 1 ou plus, la monture récupère the same number of points de vie if vous êtes dans un rayon de 1,50 m of it.</p>"
+          "description": "<p> When you récupère points de vie from un sort de niveau 1 ou plus, la monture récupère the same number of points de vie if vous êtes dans un rayon de 1,50 m of it.</p>",
+          "requirements": "Vous récupérez des points de vie grâce à un sort"
         },
         "Otherworldly Slam": {
           "name": "Coup d'un Autre Monde",
@@ -1243,7 +1431,8 @@
       "items": {
         "Life Bond": {
           "name": "Lien Vital",
-          "description": "<p> When you récupère points de vie from un sort de niveau 1 ou plus, la monture récupère the same number of points de vie if vous êtes dans un rayon de 1,50 m of it.</p>"
+          "description": "<p> When you récupère points de vie from un sort de niveau 1 ou plus, la monture récupère the same number of points de vie if vous êtes dans un rayon de 1,50 m of it.</p>",
+          "requirements": "Vous récupérez des points de vie grâce à un sort"
         },
         "Otherworldly Slam": {
           "name": "Coup d'un Autre Monde",
@@ -1316,13 +1505,36 @@
               "name": "Attaque à distance"
             }
           }
+        },
+        "phbaoiDeathThroe": {
+          "description": "<p>Quand l'esprit tombe à 0 point de vie ou que le sort prend fin, l'esprit explose. <em>Jet de sauvegarde de Dextérité :</em> DD égal à votre DD de sauvegarde de sort, chaque créature dans une Émanation de 3 m émanant de l'esprit. <em>Échec :</em> 2d10 plus le niveau de ce sort dégâts de feu. <em>Réussite :</em> Moitié des dégâts.</p>",
+          "requirements": "Démon uniquement",
+          "activities": {
+            "km4w1U42sS4DQpCz": {
+              "name": "Exploser",
+              "condition": "quand l’esprit tombe à 0 point de vie ou que le sort prend fin"
+            }
+          }
+        },
+        "phbaoiDevilsSigh": {
+          "description": "<p> L'obscurité magique n'entrave pas la Vision dans le noir de l'esprit..</p>",
+          "requirements": "Diable uniquement"
         }
       }
     },
     "Fighter": {
       "name": "Guerrier",
       "tokenName": "Guerrier",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbFighter000000]{Fighter}</td><td>Weapons</td><td>Strength or Dexterity</td><td>Low</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgSoldier0000]{Soldier}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDwarf000000]{Dwarf}</td><td>Orc, Dwarvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbftrFighter000]{Fighter}</td><td>15</td><td>14</td><td>13</td><td>8</td><td>10</td><td>12</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Pragmatic</td></tr><tr><td>Good</td><td>Kind</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbFighter000000]{Fighter}</td><td>Weapons</td><td>Strength or Dexterity</td><td>Low</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgSoldier0000]{Soldier}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDwarf000000]{Dwarf}</td><td>Orc, Dwarvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbftrFighter000]{Fighter}</td><td>15</td><td>14</td><td>13</td><td>8</td><td>10</td><td>12</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Pragmatic</td></tr><tr><td>Good</td><td>Kind</td></tr></tbody></table>",
+      "items": {
+        "OSZBNNthKHbRP7jG": {
+          "activities": {
+            "bsWqOT06BB3Vb2hg": {
+              "target": "Inconscient"
+            }
+          }
+        }
+      }
     },
     "Fire Elemental Spirit": {
       "name": "Esprit Élémentaire de Feu",
@@ -1358,7 +1570,7 @@
           "description": "<p>You create une sphère de 1,50 m de diamètre of fire in an espace inoccupé au sol à portée. It lasts pendant toute la durée. Any creature that ends its turn dans un rayon de 1,50 m of the sphere makes a Dexterity jet de sauvegarde, taking 2d6 dégâts de feu en cas de jet de sauvegarde raté or la moitié des dégâts en cas de réussiteful one.</p>",
           "activities": {
             "save": {
-              "condition": "Any creature ends its turn within range"
+              "condition": "Une créature termine son tour à portée"
             }
           }
         },
@@ -1580,6 +1792,14 @@
               "description": "<p>La cible a l'état &amp;Reference[Poisoned apply=false] until the start of the insect’s next turn.</p>"
             }
           }
+        },
+        "phbaoiVenomousSp": {
+          "description": "<p><em>Jet de sauvegarde de Constitution :</em> DD de votre sort, une créature the insect peut voir dans un rayon de 3 m. <em>Échec :</em> La cible a l'état &amp;Reference[Poisoned apply=false] until the start of the insect’s next turn.</p>",
+          "requirements": "Mille-pattes uniquement"
+        },
+        "phbaoiWebBoltSpi": {
+          "description": "<p> <em>Jet d'attaque à distance :</em> Bonus égal à votre modificateur d'attaque de sort, portée 18 m <em>Touché :</em> 1d10 + 3 plus le niveau du sort dégâts contondants, et la cible’s Vitesse is réduit à 0 until the start of the insect’s next turn.</p>",
+          "requirements": "Araignée uniquement"
         }
       }
     },
@@ -1775,6 +1995,9 @@
           "activities": {
             "Changer de forme": {
               "name": "Changer de forme"
+            },
+            "dnd5eactivity000": {
+              "name": "Changer de forme"
             }
           },
           "effects": {
@@ -1811,16 +2034,16 @@
       "tokenName": "Capteur Invisible",
       "effects": {
         "Active Sense: Sight": {
-          "name": "Active Sense: Sight"
+          "name": "Sens actif : vue"
         },
         "Active Sense: Hearing": {
-          "name": "Active Sense: Hearing"
+          "name": "Sens actif : ouïe"
         }
       }
     },
     "Keelboat": {
-      "name": "Keelboat",
-      "tokenName": "Keelboat",
+      "name": "Bateau à quille",
+      "tokenName": "Bateau à quille",
       "description": "<p><strong>Vitesse:</strong> 1 mph</p><p><strong>Crew:</strong> 1</p><p><strong>Passengers:</strong> —</p><p><strong>Cargo (Tons):</strong> 1/2</p><p><strong>AC:</strong> 15</p><p><strong>HP:</strong> 100</p><p><strong>Damage Threshold:</strong> 10</p><p><strong>Cost:</strong> 3,000 GP</p>"
     },
     "Large Animated Object": {
@@ -1844,7 +2067,8 @@
       "items": {
         "Pack Tactics": {
           "name": "Tactiques de Meute",
-          "description": "<p>Le lion a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>"
+          "description": "<p>Le lion a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>",
+          "requirements": "Un allié à 1,50 m ou moins de la cible"
         },
         "Running Leap": {
           "name": "Bond en Course",
@@ -1900,8 +2124,8 @@
       "description": "<p>@Embed[Compendium.dnd-players-handbook.spells.Item.phbsplMageHand00 caption=false]</p>"
     },
     "Mastiff": {
-      "name": "Mastiff",
-      "tokenName": "Mastiff",
+      "name": "Molosse",
+      "tokenName": "Molosse",
       "items": {
         "Bite": {
           "name": "Morsure",
@@ -1930,9 +2154,10 @@
           "description": "<p> Une créature qui touche l'esprit avec une attaque au corps à corps or that starts its turn in a agripper l'esprit subit 1d10 dégâts de feu.</p>",
           "activities": {
             "damage": {
-              "condition": "A creature that hits the spirit with a melee attack or that starts its turn in a grapple with the spirit"
+              "condition": "Une créature touche l’esprit avec une attaque de corps à corps ou commence son tour agrippée par l’esprit"
             }
-          }
+          },
+          "requirements": "La créature établit un contact physique"
         },
         "Multiattack": {
           "name": "Attaques Multiples",
@@ -1959,9 +2184,10 @@
           "description": "<p> At the start of each of ses tours, l'esprit émet de l'énergie psionique if it n'a pas l'état neutralisé. <em>Jet de sauvegarde de Sagesse :</em> DD égal à votre DD de sauvegarde de sort, chaque créature (other than you) dans un rayon de 1,50 m of l'esprit. <em>Échec :</em> 2d6 dégâts psychiques.</p>",
           "activities": {
             "save": {
-              "condition": "start of its turn"
+              "condition": "au début de son tour"
             }
-          }
+          },
+          "requirements": "N’est pas neutralisé"
         },
         "Multiattack": {
           "name": "Attaques Multiples",
@@ -2016,7 +2242,34 @@
     "Monk": {
       "name": "Moine",
       "tokenName": "Moine",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbMonk000000000]{Monk}</td><td>Unarmed combat</td><td>Dexterity et Wisdom</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgGuide000000]{Guide}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDragonborn0]{Dragonborn}</td><td>Dwarvish, Draconic</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkMonk000000]{Monk}</td><td>12</td><td>15</td><td>13</td><td>10</td><td>14</td><td>8</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Methodical</td></tr><tr><td>Neutral</td><td>Laconic</td></tr></tbody></table><p></p>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbMonk000000000]{Monk}</td><td>Unarmed combat</td><td>Dexterity et Wisdom</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgGuide000000]{Guide}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDragonborn0]{Dragonborn}</td><td>Dwarvish, Draconic</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkMonk000000]{Monk}</td><td>12</td><td>15</td><td>13</td><td>10</td><td>14</td><td>8</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Methodical</td></tr><tr><td>Neutral</td><td>Laconic</td></tr></tbody></table><p></p>",
+      "items": {
+        "YZAl7DkYcMj5q8QH": {
+          "activities": {
+            "Sl673lS0oweTsTHf": {
+              "name": "Agripper/Pousser",
+              "chatFlavor": "Tentative d’agripper ou de bousculer"
+            }
+          }
+        },
+        "ciG7VYlRwNT5wJ0V": {
+          "activities": {
+            "dxCRYmNSSGp6L2yh": {
+              "name": "Souffle (cône)"
+            },
+            "iyK44COq6gbdbkc2": {
+              "name": "Souffle (ligne)"
+            }
+          }
+        },
+        "lOvtJoM4OyW6JlIN": {
+          "activities": {
+            "5n8tS8p5xGcR2j2y": {
+              "name": "Sauvegarde (incantation gratuite)"
+            }
+          }
+        }
+      }
     },
     "Mordenkainen’s Sword": {
       "name": "Épée de Mordenkainen",
@@ -2039,7 +2292,8 @@
         },
         "Hooves": {
           "name": "Sabots",
-          "description": "<p><em>Jet d'attaque au corps à corps :</em> +4, allonge 1,50 m <em>Touché : </em>4 (1d4 + 2) dégâts contondants.</p>"
+          "description": "<p><em>Jet d'attaque au corps à corps :</em> +4, allonge 1,50 m <em>Touché : </em>4 (1d4 + 2) dégâts contondants.</p>",
+          "uname": "Arme non identifiée"
         }
       }
     },
@@ -2061,7 +2315,7 @@
           "activities": {
             "Obscure Area": {
               "name": "Obscurcir la zone",
-              "condition": "a creature ends its turn within 5 feet of the octopus while underwater"
+              "condition": "une créature termine son tour sous l’eau à 1,50 m ou moins de la pieuvre"
             }
           }
         },
@@ -2105,6 +2359,22 @@
         "Healing Touch": {
           "name": "Toucher Guérisseur",
           "description": "<p> Une créature dans un rayon de 1,50 m of la monture récupère a number of points de vie égal à 2d8 plus le niveau du sort.</p>"
+        },
+        "phbaoiFellGlareF": {
+          "requirements": "Fiélon uniquement"
+        },
+        "phbaoiFeyStepFey": {
+          "description": "<p> La monture teleports, ainsi que son cavalier, vers un espace inoccupé de votre choix jusqu\\'à 18 m away from itself.</p>",
+          "requirements": "Fée uniquement",
+          "activities": {
+            "dnd5eactivity000": {
+              "name": "Téléportation"
+            }
+          }
+        },
+        "phbaoiHealingTou": {
+          "description": "<p> Une créature dans un rayon de 1,50 m of la monture récupère a number of points de vie égal à 2d8 plus le niveau du sort.</p>",
+          "requirements": "Céleste uniquement"
         }
       }
     },
@@ -2118,14 +2388,20 @@
         },
         "Talons": {
           "name": "Serres",
-          "description": "<p><em>Jet d'attaque au corps à corps :</em> +3, allonge 1,50 m <em>Touché : </em>1 dégâts tranchants.</p>"
+          "description": "<p><em>Jet d'attaque au corps à corps :</em> +3, allonge 1,50 m <em>Touché : </em>1 dégâts tranchants.</p>",
+          "uname": "Arme non identifiée"
         }
       }
     },
     "Paladin": {
       "name": "Paladin",
       "tokenName": "Paladin",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbPaladin000000]{Paladin}</td><td>Defense</td><td>Strength et Charisma</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgNoble000000]{Noble}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspOrc00000000]{Orc}</td><td>Dwarvish, Orc</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnPaladin000]{Paladin}</td><td>15</td><td>10</td><td>13</td><td>8</td><td>12</td><td>14</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Judgmental</td></tr><tr><td>Good</td><td>Honest</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbPaladin000000]{Paladin}</td><td>Defense</td><td>Strength et Charisma</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgNoble000000]{Noble}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspOrc00000000]{Orc}</td><td>Dwarvish, Orc</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbpdnPaladin000]{Paladin}</td><td>15</td><td>10</td><td>13</td><td>8</td><td>12</td><td>14</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Judgmental</td></tr><tr><td>Good</td><td>Honest</td></tr></tbody></table>",
+      "items": {
+        "x883jK1yIrh86Ywx": {
+          "condition": "immédiatement après avoir touché une cible avec une arme de corps à corps ou une frappe à mains nues"
+        }
+      }
     },
     "Panther": {
       "name": "Panthère",
@@ -2158,6 +2434,13 @@
               "name": "Déplacer et se cacher"
             }
           }
+        },
+        "WPYOASQsAeqc5wOx": {
+          "activities": {
+            "CcMi6Alf0pup7o81": {
+              "name": "Dépenser une utilisation"
+            }
+          }
         }
       }
     },
@@ -2178,7 +2461,8 @@
       "items": {
         "Hooves": {
           "name": "Sabots",
-          "description": "<p><em>Jet d'attaque au corps à corps :</em> +4, allonge 1,50 m <em>Touché : </em>4 (1d4 + 2) dégâts contondants.</p>"
+          "description": "<p><em>Jet d'attaque au corps à corps :</em> +4, allonge 1,50 m <em>Touché : </em>4 (1d4 + 2) dégâts contondants.</p>",
+          "uname": "Arme non identifiée"
         }
       }
     },
@@ -2229,7 +2513,8 @@
           "description": "<p><em>Jet de sauvegarde de Constitution :</em> DD égal à votre DD de sauvegarde de sort, toute créature (autre que vous) qui commence son tour dans un rayon de une Émanation de 1,50 m émanant de l'esprit. <em>Échec :</em> The creature has l'état &amp;Reference[Poisoned apply=false] jusqu'au début de son prochain tour.</p>",
           "activities": {
             "save": {
-              "condition": "any other creature that starts its turn within range"
+              "condition": "toute autre créature commençant son tour à portée",
+              "target": "autre que vous"
             }
           },
           "effects": {
@@ -2337,7 +2622,39 @@
     "Ranger": {
       "name": "Rôdeur",
       "tokenName": "Rôdeur",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbRanger0000000]{Ranger}</td><td>Survival</td><td>Dexterity et Wisdom</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgWayfarer000]{Wayfarer}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspWoodElf0000]{Elf, Wood}</td><td>Gnomish, Elvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbrgrRanger0000]{Ranger}</td><td>12</td><td>15</td><td>13</td><td>8</td><td>14</td><td>10</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Chaotic</td><td>Self-absorbed</td></tr><tr><td>Good</td><td>Honest</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbRanger0000000]{Ranger}</td><td>Survival</td><td>Dexterity et Wisdom</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgWayfarer000]{Wayfarer}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspWoodElf0000]{Elf, Wood}</td><td>Gnomish, Elvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbrgrRanger0000]{Ranger}</td><td>12</td><td>15</td><td>13</td><td>8</td><td>14</td><td>10</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Chaotic</td><td>Self-absorbed</td></tr><tr><td>Good</td><td>Honest</td></tr></tbody></table>",
+      "effects": {
+        "dnd5ebloodied000": {
+          "name": "Ensanglanté"
+        }
+      },
+      "items": {
+        "M0IA93A01ggxj8r8": {
+          "requirements": "Elfe"
+        },
+        "XFgJl9PfZbxUGDpk": {
+          "condition": "immédiatement après avoir touché une créature avec une arme"
+        },
+        "XHBzVOPt25E7dQ1V": {
+          "requirements": "Elfe (sylvestre)"
+        },
+        "izIQozlC7oAKscet": {
+          "activities": {
+            "NQtVK0T5uwfMPGQL": {
+              "name": "Déplacer la marque",
+              "condition": "quand la cible marquée tombe à 0 point de vie"
+            }
+          }
+        },
+        "j7QbREAOqlCHgyhq": {
+          "activities": {
+            "NQtVK0T5uwfMPGQL": {
+              "name": "Déplacer la marque",
+              "condition": "quand la cible marquée tombe à 0 point de vie"
+            }
+          }
+        }
+      }
     },
     "Rat": {
       "name": "Rat",
@@ -2373,7 +2690,8 @@
       "items": {
         "Pack Tactics": {
           "name": "Tactiques de Meute",
-          "description": "<p>Le requin a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>"
+          "description": "<p>Le requin a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>",
+          "requirements": "Un allié à 1,50 m ou moins de la cible"
         },
         "Water Breathing": {
           "name": "Respiration Aquatique",
@@ -2469,9 +2787,10 @@
           "description": "<p>L'esprit récupère [[/healing 5]]{5 points de vie} au début de son tour si elle a au moins 1 point de vie.</p>",
           "activities": {
             "heal": {
-              "condition": "start of its turn"
+              "condition": "au début de son tour"
             }
-          }
+          },
+          "requirements": "A au moins 1 point de vie"
         },
         "Multiattack": {
           "name": "Attaques Multiples",
@@ -2494,20 +2813,6 @@
         }
       }
     },
-    "Têtard de slaad": {
-      "name": "Têtard slaad",
-      "tokenName": "Têtard slaad",
-      "items": {
-        "Résistance à la magie": {
-          "name": "Résistance à la magie",
-          "description": "<p>Le slaad a l'Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.</p>"
-        },
-        "Morsure": {
-          "name": "Morsure",
-          "description": "<p> <em>corps à corps :</em> +4, allonge 1,5m. <em>Touché :</em> 5 (1d6 + 2) dégâts perforants.</p>"
-        }
-      }
-    },
     "Small Animated Object": {
       "name": "Petit Objet Animé",
       "tokenName": "Animated Object",
@@ -2522,7 +2827,22 @@
     "Sorcerer": {
       "name": "Ensorceleur",
       "tokenName": "Ensorceleur",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSorcerer00000]{Sorcerer}</td><td>Power</td><td>Charisma</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgCharlatan00]{Charlatan}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDrow0000000]{Elf, Drow}</td><td>Giant, Elvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbscrSorcerer00]{Sorcerer}</td><td>10</td><td>13</td><td>14</td><td>8</td><td>12</td><td>15</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Chaotic</td><td>Impulsive</td></tr><tr><td>Neutral</td><td>Laconic</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSorcerer00000]{Sorcerer}</td><td>Power</td><td>Charisma</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgCharlatan00]{Charlatan}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspDrow0000000]{Elf, Drow}</td><td>Giant, Elvish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbscrSorcerer00]{Sorcerer}</td><td>10</td><td>13</td><td>14</td><td>8</td><td>12</td><td>15</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Chaotic</td><td>Impulsive</td></tr><tr><td>Neutral</td><td>Laconic</td></tr></tbody></table>",
+      "items": {
+        "6A6U6VA4cPzyLER0": {
+          "activities": {
+            "mh49lCJGuCDeiyB8": {
+              "name": "Sorcellerie innée"
+            }
+          }
+        },
+        "AciqqU0p1CCjb115": {
+          "requirements": "Elfe"
+        },
+        "yf0NOnbXIij8oBtv": {
+          "requirements": "Elfe (drow)"
+        }
+      }
     },
     "Sphinx of Wonder": {
       "name": "Sphinx des Merveilles",
@@ -2541,8 +2861,8 @@
           "description": "<p> <em>Déclencheur :</em> The sphinx or another creature dans un rayon de 9 m makes an test de caractéristique or a jet de sauvegarde. <em>Réponse :</em> The sphinx adds 2 to the roll.</p>",
           "activities": {
             "utility": {
-              "roll": "Roll Bonus",
-              "condition": "the sphinx or another creature within 30 feet makes an ability check or a saving throw"
+              "roll": "Bonus",
+              "condition": "le sphinx ou une autre créature à 9 m ou moins effectue un test de caractéristique ou un jet de sauvegarde"
             }
           }
         }
@@ -2638,7 +2958,8 @@
               "name": "Léthargie de pierre",
               "description": "<p><span style=\"font-family:Signika, sans-serif\">Jusqu'au début de son prochain tour, la cible ne peut pas make attaque(s) d'opportunité, and its Vitesse est réduite de moitié.</span></p>"
             }
-          }
+          },
+          "requirements": "Une créature commence son tour à portée"
         },
         "Multiattack": {
           "name": "Attaques Multiples",
@@ -2684,6 +3005,13 @@
           "activities": {
             "Move and Hide": {
               "name": "Déplacer et se cacher"
+            }
+          }
+        },
+        "pf3PDGh40olHVQqI": {
+          "activities": {
+            "CcMi6Alf0pup7o81": {
+              "name": "Dépenser une utilisation"
             }
           }
         }
@@ -2785,6 +3113,30 @@
               "description": "<p>If la cible a l'état &amp;Reference[poisoned apply=false], it has l'état &amp;Reference[paralyzed apply=false] jusqu'à la fin de son prochain tour.</p>"
             }
           }
+        },
+        "phbaoiDeathlyTou": {
+          "description": "<p><em>Jet d'attaque au corps à corps :</em> Bonus égal à votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché :</em> 1d8 + 3 + le niveau du sort dégâts nécrotiques, et la cible a l'état &amp;Reference[frightened apply=false] jusqu'à la fin de son prochain tour.</p>",
+          "requirements": "Fantomatique uniquement"
+        },
+        "phbaoiFesteringA": {
+          "description": "<p><em>Jet de sauvegarde de Constitution :</em> DD égal à votre DD de sauvegarde de sort, toute créature (autre que vous) qui commence son tour dans un rayon de une Émanation de 1,50 m émanant de l'esprit. <em>Échec :</em> The creature has l'état &amp;Reference[Poisoned apply=false] jusqu'au début de son prochain tour.</p>",
+          "requirements": "Putride uniquement",
+          "activities": {
+            "dnd5eactivity000": {
+              "condition": "toute autre créature commençant son tour à portée"
+            }
+          }
+        },
+        "phbaoiGraveBoltS": {
+          "description": "<p><em>Jet d'attaque à distance :</em> Bonus égal à votre modificateur d'attaque de sort, portée 45 m <em>Touché :</em> 2d4 + 3 + le niveau du sort dégâts nécrotiques.</p>",
+          "requirements": "Squelettique uniquement"
+        },
+        "phbaoiIncorporea": {
+          "description": "<p>L'esprit peut traverser other creatures et objects as if they were &amp;Reference[difficultterrain]. S'il termine son tour à l'intérieur d'un objet, it est repoussé vers the nearest espace inoccupé et takes [[/damage 1d10 type=force]] damage for every 1,50 m traveled.</p>",
+          "requirements": "Fantomatique uniquement"
+        },
+        "phbaoiRottingCla": {
+          "description": "<p><em>Jet d'attaque au corps à corps :</em> Bonus: equals votre modificateur d'attaque de sort, allonge 1,50 m <em>Touché :</em> 1d6 + 3 + le niveau du sort dégâts tranchants. If la cible a l'état &amp;Reference[poisoned apply=false], it has l'état &amp;Reference[paralyzed apply=false] jusqu'à la fin de son prochain tour.</p>"
         }
       }
     },
@@ -2821,7 +3173,40 @@
     "Warlock": {
       "name": "Occultiste",
       "tokenName": "Occultiste",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbWarlock000000]{Warlock}</td><td>Occult lore</td><td>Charisma</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgAcolyte0000]{Acolyte}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspRockGnome00]{Gnome, Rock}</td><td>Dwarvish, Gnomish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbwlkWarlock000]{Warlock}</td><td>8</td><td>14</td><td>13</td><td>12</td><td>10</td><td>15</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Laconic et Disinterested</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbWarlock000000]{Warlock}</td><td>Occult lore</td><td>Charisma</td><td>High</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgAcolyte0000]{Acolyte}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspRockGnome00]{Gnome, Rock}</td><td>Dwarvish, Gnomish</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbwlkWarlock000]{Warlock}</td><td>8</td><td>14</td><td>13</td><td>12</td><td>10</td><td>15</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Neutral</td><td>Laconic et Disinterested</td></tr></tbody></table>",
+      "items": {
+        "PRxCAwMvbu5oWsdD": {
+          "activities": {
+            "LFXYm5sLg6D3ZilN": {
+              "target": "créature indemne"
+            },
+            "w9KUTNVoj3K8XSlv": {
+              "target": "créature à laquelle il manque des points de vie"
+            }
+          }
+        },
+        "UDndwHP4vQwIpmsZ": {
+          "activities": {
+            "E3f3Y8ULb3t5mBQu": {
+              "name": "Maudire une autre créature"
+            }
+          }
+        },
+        "V8YaKyYgUXWuJpiE": {
+          "activities": {
+            "bJqSryXUsOrsZzzg": {
+              "name": "Sauvegarde (incantation gratuite)"
+            }
+          }
+        },
+        "f17PM7u2GeCroeL9": {
+          "activities": {
+            "lw35fEVbZZCAR086": {
+              "description": "<p>Vous pouvez passer 10 minutes à lancer <em>Prestidigitation</em> pour créer un mécanisme d’horlogerie de taille TP (CA 5, 1 PV), par exemple un jouet, un allume-feu ou une boîte à musique. À sa création, choisissez un effet de <em>Prestidigitation</em>. Le mécanisme produit cet effet quand vous ou une autre créature l’activez en le touchant par une action bonus. Si l’effet peut avoir plusieurs résultats, choisissez-en un à la création. Par exemple, un mécanisme qui allume ou éteint un feu ne fait qu’une de ces choses. Vous pouvez en avoir trois à la fois. Chacun se désagrège après 8 heures ou si vous le démontez en le touchant par une action &amp;Reference[Utilize].</p>"
+            }
+          }
+        }
+      }
     },
     "Warship": {
       "name": "Navire de Guerre",
@@ -2865,7 +3250,22 @@
     "Wizard": {
       "name": "Magicien",
       "tokenName": "Magicien",
-      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbWizard0000000]{Wizard}</td><td>Spellbooks</td><td>Intelligence</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgScribe00000]{Scribe}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspAasimar0000]{Aasimar}</td><td>Draconic, Common Sign Language</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbwzdWizard0000]{Wizard}</td><td>8</td><td>12</td><td>13</td><td>15</td><td>14</td><td>10</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Methodical</td></tr><tr><td>Neutral</td><td>Selfish</td></tr></tbody></table>"
+      "description": "<table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.5ay66aAVgkgRH7qH]{Step 1: Choose a Class}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Likes</th><th scope=\"col\">Primary Ability</th><th scope=\"col\">Complexity</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbWizard0000000]{Wizard}</td><td>Spellbooks</td><td>Intelligence</td><td>Average</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw]{Step 2: Determine Origin}</caption><thead><tr><th scope=\"col\">Background</th><th scope=\"col\">Species</th><th scope=\"col\">Choose Languages</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbbgScribe00000]{Scribe}</td><td>@UUID[Compendium.dnd-players-handbook.origins.Item.phbspAasimar0000]{Aasimar}</td><td>Draconic, Common Sign Language</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.9o8NbQ1Ph2xCxlQh]{Step 3: Determine Ability Scores}</caption><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Str.</th><th scope=\"col\">Dex.</th><th scope=\"col\">Con.</th><th scope=\"col\">Int.</th><th scope=\"col\">Wis.</th><th scope=\"col\">Cha.</th></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.classes.Item.phbwzdWizard0000]{Wizard}</td><td>8</td><td>12</td><td>13</td><td>15</td><td>14</td><td>10</td></tr></tbody></table><table><caption>@UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbCreatingAChar.JournalEntryPage.6ThVICG0QSRy7L0F]{Step 4: Choose an Alignment}</caption><thead><tr><th scope=\"col\">Alignment</th><th scope=\"col\">Personality</th></tr></thead><tbody><tr><td>Lawful</td><td>Methodical</td></tr><tr><td>Neutral</td><td>Selfish</td></tr></tbody></table>",
+      "items": {
+        "2QqxQoTrWEhPvgkZ": {
+          "name": "Porte-lumière"
+        },
+        "CZbTKVtkerzWAlCW": {
+          "condition": "quand vous ou une créature que vous voyez à 18 m ou moins chutez"
+        },
+        "RppeR1KrWE5ubJX1": {
+          "name": "Mains guérisseuses"
+        },
+        "VjtAktHbNSqQddXT": {
+          "name": "Résistance céleste",
+          "description": "<p>Vous bénéficiez de la &amp;Reference[Resistance] aux dégâts nécrotiques et radiants.</p>"
+        }
+      }
     },
     "Wolf": {
       "name": "Loup",
@@ -2873,7 +3273,8 @@
       "items": {
         "Pack Tactics": {
           "name": "Tactiques de Meute",
-          "description": "<p> Le loup a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>"
+          "description": "<p> Le loup a l'Avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve dans un rayon de 1,50 m de la cible et l'allié n'a pas l'état neutralisé.</p>",
+          "requirements": "Un allié à 1,50 m ou moins de la cible"
         },
         "Bite": {
           "name": "Morsure",
@@ -2916,7 +3317,8 @@
       "items": {
         "Undead Fortitude": {
           "name": "Ténacité des Morts-Vivants",
-          "description": "<p> Si des dégâts réduisent le zombi à 0 point de vie, il doit réussir un jet de sauvegarde de Constitution de DD 5 + les dégâts subis, sauf si les dégâts sont radiants ou proviennent d'un coup critique. En cas de jet de sauvegarde réussi, the zombie drops to 1 point de vie à la place.</p>"
+          "description": "<p> Si des dégâts réduisent le zombi à 0 point de vie, il doit réussir un jet de sauvegarde de Constitution de DD 5 + les dégâts subis, sauf si les dégâts sont radiants ou proviennent d'un coup critique. En cas de jet de sauvegarde réussi, the zombie drops to 1 point de vie à la place.</p>",
+          "requirements": "Réduit à 0 point de vie"
         },
         "Slam": {
           "name": "Coup",
@@ -2943,6 +3345,20 @@
         "Web": {
           "name": "Toile",
           "description": "<p><em>Jet de sauvegarde de Dextérité :</em> DD 13, une créature the spider peut voir dans un rayon de 18 m. <em>Échec :</em> La cible a l'état &amp;Reference[restrained] until la toile est détruite (CA 10 ; HP 5; Vulnerability to dégâts de feu; Immunity to Poison et dégâts psychiques).</p>"
+        }
+      }
+    },
+    "phbmobSlaadTadpo": {
+      "name": "Têtard slaad",
+      "tokenName": "Têtard slaad",
+      "items": {
+        "Résistance à la magie": {
+          "name": "Résistance à la magie",
+          "description": "<p>Le slaad a l'Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.</p>"
+        },
+        "Morsure": {
+          "name": "Morsure",
+          "description": "<p> <em>corps à corps :</em> +4, allonge 1,5m. <em>Touché :</em> 5 (1d6 + 2) dégâts perforants.</p>"
         }
       }
     }

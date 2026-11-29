@@ -1,0 +1,94 @@
+{
+  "label": "Effets actifs",
+  "folders": {
+    "Dragonborn": "Drakéide",
+    "Classes": "Classes",
+    "Spells": "Sorts",
+    "Species": "Espèces",
+    "Fighter": "Guerrier"
+  },
+  "entries": {
+    "mhpftrAC10000000": {
+      "name": "CA +1"
+    },
+    "mhpftrAC10000002": {
+      "name": "CA +10"
+    },
+    "mhpftrAC11000000": {
+      "name": "CA +11"
+    },
+    "mhpftrAC12000000": {
+      "name": "CA +12"
+    },
+    "mhpftrAC20000000": {
+      "name": "CA +2"
+    },
+    "mhpftrAC30000000": {
+      "name": "CA +3"
+    },
+    "mhpftrAC40000000": {
+      "name": "CA +4"
+    },
+    "mhpftrAC50000000": {
+      "name": "CA +5"
+    },
+    "mhpftrAC60000000": {
+      "name": "CA +6"
+    },
+    "mhpftrAC70000000": {
+      "name": "CA +7"
+    },
+    "mhpftrAC80000000": {
+      "name": "CA +8"
+    },
+    "mhpftrAC90000000": {
+      "name": "CA +9"
+    },
+    "phbeffAuraLife00": {
+      "name": "Aura de vie",
+      "description": "<p>Dans l’aura, vous et vos alliés bénéficiez d’une résistance aux dégâts nécrotiques et votre maximum de points de vie ne peut pas être réduit. Un allié à 0 point de vie qui commence son tour dans l’aura récupère [[/healing 1 type=healing]]{1 point de vie}.</p>"
+    },
+    "phbeffAuraPurity": {
+      "name": "Aura de pureté",
+      "description": "<p>Dans l’aura, vous et vos alliés bénéficiez d’une résistance aux dégâts de poison et d’un avantage aux jets de sauvegarde pour éviter ou mettre fin aux effets qui infligent l’un de ces états : &amp;Reference[Blinded apply=false], &amp;Reference[Charmed apply=false], &amp;Reference[Deafened apply=false], &amp;Reference[Frightened apply=false], &amp;Reference[Paralyzed apply=false], &amp;Reference[Poisoned apply=false] ou &amp;Reference[Stunned apply=false].</p>"
+    },
+    "phbeffBreWeapAci": {
+      "name": "Souffle d’acide",
+      "description": "<p>Votre souffle inflige des dégâts d’acide.</p>"
+    },
+    "phbeffBreWeapCol": {
+      "name": "Souffle de froid",
+      "description": "<p>Votre souffle inflige des dégâts de froid.</p>"
+    },
+    "phbeffBreWeapFir": {
+      "name": "Souffle de feu",
+      "description": "<p>Votre souffle inflige des dégâts de feu.</p>"
+    },
+    "phbeffBreWeapLig": {
+      "name": "Souffle de foudre",
+      "description": "<p>Votre souffle inflige des dégâts de foudre.</p>"
+    },
+    "phbeffBreWeapPoi": {
+      "name": "Souffle de poison",
+      "description": "<p>Votre souffle inflige des dégâts de poison.</p>"
+    },
+    "phbeffCirclesPow": {
+      "name": "Pouvoir du cercle"
+    },
+    "phbeffCrusadersM": {
+      "name": "Manteau du croisé"
+    },
+    "phbeffFlyingStee": {
+      "name": "Monture volante",
+      "description": "<p>La monture a une vitesse de vol de 60 pieds lorsqu’elle est invoquée par un sort de niveau 4 ou supérieur.</p>"
+    },
+    "phbeffSensesOver": {
+      "name": "Sens submergés",
+      "description": "<p>Dans cette zone, les créatures subissent les états &amp;Reference[Blinded apply=false] et &amp;Reference[Deafened apply=false], et ne peuvent pas lancer de sorts à composante verbale.</p>"
+    },
+    "phbeffSilenced00": {
+      "name": "Sous silence",
+      "description": "<p>Toute créature ou tout objet entièrement dans la sphère bénéficie d’une immunité aux dégâts de tonnerre. Les créatures y sont assourdies tant qu’elles s’y trouvent entièrement. Il est impossible d’y lancer un sort à composante verbale.</p>"
+    }
+  }
+}
