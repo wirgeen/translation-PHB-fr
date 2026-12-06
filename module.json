@@ -1,7 +1,7 @@
 {
   "id": "translation-PHB-fr",
   "title": "D&D 5e - Traduction FR - Manuel du Joueur",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "compatibility": {
     "minimum": "14.367",
     "verified": "14"
@@ -54,5 +54,5 @@
     "translation-PHB-fr.js"
   ],
   "manifest": "https://raw.githubusercontent.com/wirgeen/translation-PHB-fr/master/module.json",
-  "download": "https://github.com/wirgeen/translation-PHB-fr/releases/download/v1.1.0/translation-PHB-fr.zip"
+  "download": "https://github.com/wirgeen/translation-PHB-fr/releases/download/v1.1.1/translation-PHB-fr.zip"
 }
